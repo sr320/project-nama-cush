@@ -114,12 +114,46 @@ data for this species.
 
 ## 4. Analyses
 
+### Two primary references
+
+Every read-based analysis is run on both, and results are reported on both. Changed 2026-12-05;
+before that the siscowet assembly was only a bias check.
+
+| | SaNama_1.0 (GCF_016432855.1) | Siscowet assembly (`siscowet.purged.fa`) |
+|---|---|---|
+| Source | Seneca Lake lean, doubled haploid | hifiasm on the four siscowet HiFi fish pooled, purged |
+| Contiguity | 42 chromosomes, linkage-map anchored | 8,159 contigs, 2.84 Gb |
+| Genes | RefSeq | Liftoff from RefSeq plus BRAKER3 (64,403 genes), from project-lake-trout |
+| Sees | Anything shared with lean | Siscowet-specific sequence and arrangement |
+| Blind to | Sequence absent from a lean genome | Sequence absent from these four siscowet |
+
+How the two are kept comparable:
+
+- **Coordinates.** Reads are mapped to the contigs as assembled. `siscowet.anchored.fa` (RagTag
+  against SaNama_1.0) only orders and orients those contigs, so it supplies chromosome positions
+  for display. It cannot be used as evidence about arrangement, because the order was copied
+  from the lean reference.
+- **Crossing between them.** A whole-genome alignment of the two (minimap2 asm5, chained) gives a
+  lift-over. Every result table carries both coordinates where the region aligns, and is flagged
+  where it does not.
+- **A result counts as reference-robust** when it appears on both. A result on one only is kept
+  and labelled: on siscowet only usually means sequence missing from SaNama_1.0; on SaNama_1.0
+  only usually means a collapsed or missing region in the siscowet contigs.
+- **Limits of the siscowet assembly.** It is a mosaic of up to eight haplotypes, so it carries one
+  arbitrary allele at each heterozygous site, and recent duplicates may be collapsed. It is
+  contig-level, so any rearrangement larger than a contig is invisible on it.
+- The lean assembly (`lean.purged.fa`) stays a secondary check. It adds little beyond SaNama_1.0,
+  which is also lean, except as a Lake Superior lean rather than a Seneca one.
+
+Alignments of all eight fish to both references already exist from project-lake-trout (pbmm2
+1.17, CCS preset, from the same BAMs) and are reused after a read-count check.
+
 ### Track A: runs on data available today
 
 **A1. Test the chr1/chr3 translocation and the three candidate genes with HiFi reads.** Quick, and
 decisive either way.
 
-- Map all 8 fish to SaNama_1.0 and to both ecotype assemblies (pbmm2, HiFi preset; keep MAPQ).
+- Map all 8 fish to both primary references and to the lean assembly (pbmm2, HiFi preset; keep MAPQ).
 - Locate the 25-gene block (list in the paper's Supplementary Table 4) on SaNama_1.0 by protein
   and gene-order alignment. Confirm it falls in chr1 60–80 Mb.
 - Look for reads spanning a chr1–chr3 junction, split alignments, and depth steps at the block
@@ -133,7 +167,8 @@ decisive either way.
 **A2. Per-fish variant calls.**
 
 - SNVs and indels: DeepVariant (PacBio model), joint genotyping with GLnexus.
-- SVs: Sniffles2 multi-sample and pbsv against SaNama_1.0, plus assembly-based calls from A3.
+- SVs: Sniffles2 multi-sample and pbsv against each primary reference, plus assembly-based calls
+  from A3. SNVs and indels likewise on both.
   Keep SVs supported by two methods, as the paper did, so the sets are comparable.
 - Phase with WhatsHap or HiPhase. Phasing feeds A5.
 - Flag variants in low-MAPQ and collapsed-homeolog regions rather than dropping them silently.
@@ -151,8 +186,7 @@ decisive either way.
 
 - modkit pileup, CpG, strands combined. Pin the modkit version: 0.6.4 rejected these reads and
   0.5.0 worked. Record the version in every manifest.
-- Call on SaNama_1.0 for the main result. Repeat on both ecotype assemblies to measure reference
-  bias, since SaNama_1.0 is a lean fish.
+- Call on both primary references. DMRs are called on each and matched through the lift-over.
 - Mask CpGs destroyed or created by SNVs in each fish (from A2), so sequence differences are not
   counted as methylation differences.
 - DMRs with DSS (handles low coverage by smoothing). Empirical FDR from all 35 ways of splitting
@@ -173,6 +207,8 @@ decisive either way.
 
 **A6. Ohnolog framework.**
 
+- The ohnolog partition needs chromosome-scale synteny, so it is built on SaNama_1.0 only and
+  carried to siscowet coordinates through the lift-over.
 - Rebuild early/late-diverging ohnolog pairs on SaNama_1.0 (self-synteny with MCScanX or
   GENESPACE, Ks per pair, the paper's thresholds) so results do not wait for their annotations.
 - Test whether ecotype SVs and DMRs are enriched or depleted in late-diverging regions, with
@@ -225,8 +261,8 @@ A locus is reported as a candidate only with evidence from at least two independ
   difference causes a phenotype.
 - **Duplicated genome.** Late-diverging regions are exactly where mapping and assembly collapse.
   Report MAPQ and depth alongside every result in those regions.
-- **Reference bias.** SaNama_1.0 is lean. Any siscowet-specific sequence is invisible on it,
-  hence the repeat on ecotype assemblies and later on the graph.
+- **Reference bias.** SaNama_1.0 is lean and the siscowet assembly is siscowet, so each favours
+  its own ecotype's reads. Running both, and later the graph, is how that is measured.
 
 ## 6. Compute and storage
 
@@ -254,7 +290,22 @@ Conventions follow project-red-whale, project-herring-copy and project-zostera-c
 |---|---|---|
 | **Raven** (48 threads, 247 GB) | HiFi mapping, modkit, DeepVariant, Sniffles2/pbsv, phasing, hifiasm, A1 locus work; nightly SRA-to-gannet mirror | 60 GB of BAMs fits one node easily; raven has write access to gannet |
 | **Klone** | Short-read mapping of the RAD, lcWGS and WGS sets (Nextflow; tasks on `srlab ckpt-all`, head job on `coenv compute`); PGGB / Minigraph-Cactus per chromosome and vg genotyping (`srlab cpu-g2-mem2x`, 503 GB); BRAKER3 if re-annotating | Many small parallel tasks, or memory beyond raven |
+| **Tillicum** (H200 GPUs, $0.90 per GPU-hour) | DeepVariant on both references through Parabricks; Helixer gene models on the siscowet assembly; GPU BWA-MEM for the public WGS sets; Dorado if ONT raw signal is released | The only steps here with a GPU implementation. Everything else is CPU-bound and stays on raven or klone |
 | **Desktops / Mac** | Metadata, statistics on per-region tables, DMR calling from bedMethyl, figures, Quarto site | Small inputs pulled from gannet over HTTPS |
+
+Tillicum specifics (from the UW docs and the account notice, 2026-12-05):
+
+- Account `srlab` has 100 free GPU-hours and a usage limit set at 100 hours. Track with `hyakusage`.
+- Login `tillicum.hyak.uw.edu` with Duo, so a person starts each session. Partition `gpu-h200`,
+  request with `--gres=gpu:N`; each GPU brings at most 8 CPUs and about 200 GB RAM. `normal` QOS
+  runs up to 24 h. `gpu-h200-mig` gives a one-seventh GPU slice at 0.143 of the rate.
+- Storage: `/gpfs/projects/srlab` is 100 GB, shared by the whole lab and purged at project end.
+  Working files go in `/gpfs/scrubbed/` (60-day purge). Nothing is kept there; inputs come from
+  gannet and results go back to gannet. Transfers run on the login node.
+- Parabricks and Helixer are not installed as modules. Both run as containers with
+  `apptainer run --nv`; keep the Apptainer cache out of the 10 GB home.
+- Budget: DeepVariant for 8 fish on 2 references and one Helixer run should fit well inside the
+  100 hours. That is an estimate; the first fish is the benchmark, run before the rest.
 
 Rules carried over from the sibling projects:
 
