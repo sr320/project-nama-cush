@@ -137,14 +137,23 @@ def findings():
         eco = {s["sample"]: s["ecotype"] for s in tsv(REPO / "metadata" / "hifi_samples.tsv")}
         samples.sort(key=lambda x: (eco[x], x))
         by = {(r["site"], r["sample"]): r for r in rows}
-        panel = {"title": panel["title"], "file": panel["file"],
+        panel = {"title": panel["title"], "file": panel["file"], "phase": str(panel.get("phase", "1")),
                  "samples": [{"sample": x, "ecotype": eco[x]} for x in samples],
                  "rows": [{"label": st["label"],
                            "cells": [{"alt": int(by[(st["site"], x)]["alt_reads"]),
                                       "n": int(by[(st["site"], x)]["alt_reads"]) + int(by[(st["site"], x)]["ref_reads"])}
                                      if (st["site"], x) in by else None for x in samples]}
                           for st in panel["sites"]]}
-    return {"phases": f.get("phases", []), "panel": panel}
+    phases = f.get("phases", [])
+    for ph in phases:
+        # optional per-phase table: {title, file, columns: [{key, label, num}]}
+        t = ph.get("table")
+        if t:
+            path_t = REPO / t["file"]
+            t["rows"] = tsv(path_t) if path_t.exists() else []
+            if not t["rows"]:
+                ph.pop("table")
+    return {"phases": phases, "panel": panel}
 
 
 def main():

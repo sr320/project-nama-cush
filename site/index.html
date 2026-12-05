@@ -185,12 +185,7 @@
 
   <section aria-labelledby="h-results" id="results-section" hidden>
     <h2 id="h-results">Results</h2>
-    <p class="lede" id="results-lede"></p>
-    <div class="findings" id="findings"></div>
-    <div class="card scroll" id="gt-card" style="margin-top:12px" hidden>
-      <table class="gt" id="gt"></table>
-    </div>
-    <p class="lede" id="gt-note" style="margin-top:8px" hidden></p>
+    <div id="results"></div>
   </section>
 
   <section aria-labelledby="h-hifi">
@@ -294,16 +289,9 @@
   if (F.phases.length) {
     $("results-section").hidden = false;
     const vlabel = { supported: "Supported", partly: "Partly supported", not_supported: "Not supported", open: "Open" };
-    const ph = F.phases[0];
-    $("results-lede").textContent = `${ph.title}. ${ph.summary} Updated ${ph.updated}. Each card takes a claim and says what the data show.`;
-    $("findings").innerHTML = ph.findings.map((f) => `<div class="card finding"><h3>${esc(f.claim)}</h3>` +
-      `<div class="verdict ${esc(f.verdict)}"><span class="dot"></span>${esc(vlabel[f.verdict] || f.verdict)}</div>` +
-      `<p>${esc(f.text)}</p><div class="ev">Evidence: ${esc(f.evidence)}</div></div>`).join("");
-    const P = F.panel;
-    if (P) {
-      $("gt-card").hidden = false; $("gt-note").hidden = false;
+    const panelHtml = (P) => {
       const nl = P.samples.filter((x) => x.ecotype === "lean").length;
-      $("gt").innerHTML = `<thead><tr><th class="grp"></th><th class="grp" colspan="${nl}"><span class="sp"><span class="sw lean"></span>Lean</span></th>` +
+      return `<div class="card scroll" style="margin-top:12px"><table class="gt"><thead><tr><th class="grp"></th><th class="grp" colspan="${nl}"><span class="sp"><span class="sw lean"></span>Lean</span></th>` +
         `<th class="grp sep" colspan="${P.samples.length - nl}"><span class="sp"><span class="sw siscowet"></span>Siscowet</span></th></tr>` +
         `<tr><th>Variant on chr1</th>${P.samples.map((x, i) => `<th class="${i === nl ? "sep" : ""}">${esc(x.sample)}</th>`).join("")}</tr></thead><tbody>` +
         P.rows.map((r) => `<tr><td>${esc(r.label)}</td>` + r.cells.map((c, i) => {
@@ -311,9 +299,23 @@
           const inner = !c || !c.n ? `<span class="muted">no reads</span>` :
             `<span class="cell"><span>${c.alt} of ${c.n}</span><span class="bar e-${esc(eco)}" role="img" aria-label="${c.alt} of ${c.n} reads"><span style="width:${(100 * c.alt / c.n).toFixed(0)}%"></span></span></span>`;
           return `<td class="${i === nl ? "sep" : ""}">${inner}</td>`;
-        }).join("") + "</tr>").join("") + "</tbody>";
-      $("gt-note").textContent = `${P.title}. A full bar means every read carries the variant. Depth is 4x to 16x per fish, so a fish with few reads and no variant reads may still be a carrier.`;
-    }
+        }).join("") + "</tr>").join("") + "</tbody></table></div>" +
+        `<p class="lede" style="margin-top:8px">${esc(P.title)}. A full bar means every read carries the variant. Depth is 4x to 16x per fish, so a fish with few reads and no variant reads may still be a carrier.</p>`;
+    };
+    const tableHtml = (T) => `<div class="card scroll" style="margin-top:12px"><table><thead><tr>` +
+      T.columns.map((c) => `<th class="${c.num ? "num" : ""}">${esc(c.label)}</th>`).join("") + "</tr></thead><tbody>" +
+      T.rows.map((r) => "<tr>" + T.columns.map((c) => c.key === "ecotype"
+        ? `<td><span class="sp"><span class="sw ${esc(r[c.key])}"></span>${esc(r[c.key])}</span></td>`
+        : `<td class="${c.num ? "num" : ""}">${esc(c.num && r[c.key] !== "" && r[c.key] != null && !isNaN(r[c.key]) ? fmt(Number(r[c.key]), c.digits || 0) : (r[c.key] ?? "—"))}</td>`).join("") + "</tr>").join("") +
+      `</tbody></table></div><p class="lede" style="margin-top:8px">${esc(T.title)}</p>`;
+    $("results").innerHTML = F.phases.map((ph, i) =>
+      `<h3 class="phase-h" style="margin:${i ? 28 : 0}px 0 4px;font-size:16px">${esc(ph.title)}</h3>` +
+      `<p class="lede">${esc(ph.summary)} Updated ${esc(ph.updated)}.${i ? "" : " Each card takes a claim and says what the data show."}</p>` +
+      `<div class="findings">` + (ph.findings || []).map((f) => `<div class="card finding"><h3>${esc(f.claim)}</h3>` +
+        `<div class="verdict ${esc(f.verdict)}"><span class="dot"></span>${esc(vlabel[f.verdict] || f.verdict)}</div>` +
+        `<p>${esc(f.text)}</p><div class="ev">Evidence: ${esc(f.evidence)}</div></div>`).join("") + "</div>" +
+      (ph.table ? tableHtml(ph.table) : "") +
+      (F.panel && String(F.panel.phase) === String(ph.id) ? panelHtml(F.panel) : "")).join("");
   }
   $("watch").innerHTML = `<div class="head">${data.watch.public ? "Some of the data are now public. Phase 5 can start." : "Not public yet."}</div><ul>` +
     data.watch.checked.map((c) => `<li>${esc(c.what)}: ${c.found == null ? "could not be checked" : c.found ? '<span class="ok">found</span>' : "not found"}</li>`).join("") + "</ul>";
