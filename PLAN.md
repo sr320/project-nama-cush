@@ -116,37 +116,54 @@ data for this species.
 
 ### Two primary references
 
-Every read-based analysis is run on both, and results are reported on both. Changed 2026-12-05;
-before that the siscowet assembly was only a bias check.
+Every read-based analysis is run on both, and results are reported on both. The siscowet
+assembly became a primary reference on 2026-12-05, and the pre-purge version was chosen the
+same day (reason below).
 
-| | SaNama_1.0 (GCF_016432855.1) | Siscowet assembly (`siscowet.purged.fa`) |
+| | SaNama_1.0 (GCF_016432855.1) | Siscowet pre-purge assembly (`pb-hifiasm-siscowet-assembly.fa`) |
 |---|---|---|
-| Source | Seneca Lake lean, doubled haploid | hifiasm on the four siscowet HiFi fish pooled, purged |
-| Contiguity | 42 chromosomes, linkage-map anchored | 8,159 contigs, 2.84 Gb |
-| Genes | RefSeq | Liftoff from RefSeq plus BRAKER3 (64,403 genes), from project-lake-trout |
+| Source | Seneca Lake lean, doubled haploid | hifiasm on the four siscowet HiFi fish pooled, as assembled |
+| Contiguity | 42 chromosomes, linkage-map anchored | 24,184 contigs, 4.01 Gb, N50 514 kb |
+| Genes | RefSeq | To be made: Liftoff from RefSeq, then Helixer or BRAKER3 |
 | Sees | Anything shared with lean | Siscowet-specific sequence and arrangement |
 | Blind to | Sequence absent from a lean genome | Sequence absent from these four siscowet |
 
-How the two are kept comparable:
+**Why pre-purge.** The purged assembly (`siscowet.purged.fa`, 8,159 contigs, 2.84 Gb) lacks about
+1.3 Mb around the candidate block (SaNama_1.0 chr1 58.87 to 60.22 Mb). The three pre-purge
+contigs that carry it (ptg001558l, ptg004907l, ptg001716l) were removed by purge_dups, most likely
+as copies of the chr30 homeolog. Siscowet reads from the block would then be forced onto the
+homeolog. The purge removed 1.17 Gb in all, so other late-diverging regions are probably
+affected too.
 
-- **Coordinates.** Reads are mapped to the contigs as assembled. `siscowet.anchored.fa` (RagTag
-  against SaNama_1.0) only orders and orients those contigs, so it supplies chromosome positions
-  for display. It cannot be used as evidence about arrangement, because the order was copied
-  from the lean reference.
+**What pre-purge costs.** The assembly is 4.01 Gb for a genome of about 2.4 Gb, so much of it is
+present twice as alternative haplotypes. Where that happens:
+
+- Reads split between the two copies and get mapping quality 0. A MAPQ filter would empty exactly
+  those regions, so depth and MAPQ are reported for every result and filters are applied per
+  region, not globally.
+- One locus can appear as two contigs. Results are collapsed to SaNama_1.0 position through the
+  lift-over before counting loci.
+- A haplotig map (which contigs are alternative copies of which) is built once, from the assembly
+  aligned to itself and to SaNama_1.0, and every table is annotated with it.
+
+How the two references are kept comparable:
+
+- **Coordinates.** Reads are mapped to the contigs as assembled. Chromosome positions for display
+  come from aligning contigs to SaNama_1.0. That placement cannot be used as evidence about
+  arrangement, because it is copied from the lean reference.
 - **Crossing between them.** A whole-genome alignment of the two (minimap2 asm5, chained) gives a
   lift-over. Every result table carries both coordinates where the region aligns, and is flagged
   where it does not.
 - **A result counts as reference-robust** when it appears on both. A result on one only is kept
-  and labelled: on siscowet only usually means sequence missing from SaNama_1.0; on SaNama_1.0
-  only usually means a collapsed or missing region in the siscowet contigs.
-- **Limits of the siscowet assembly.** It is a mosaic of up to eight haplotypes, so it carries one
-  arbitrary allele at each heterozygous site, and recent duplicates may be collapsed. It is
-  contig-level, so any rearrangement larger than a contig is invisible on it.
-- The lean assembly (`lean.purged.fa`) stays a secondary check. It adds little beyond SaNama_1.0,
-  which is also lean, except as a Lake Superior lean rather than a Seneca one.
+  and labelled.
+- **Limits of the siscowet assembly.** Each contig is a mosaic of the haplotypes of four fish. It
+  is contig-level, so any rearrangement larger than a contig is invisible on it. Contigs can be
+  chimeric: one purged contig joins chr4 to chr1 through a 5 kb repeat that reads do not span.
+- The purged siscowet assembly and the lean assemblies are secondary checks only.
 
 Alignments of all eight fish to both references already exist from project-lake-trout (pbmm2
-1.17, CCS preset, from the same BAMs) and are reused after a read-count check.
+1.17, CCS preset, from the same BAMs: `analyses/05-pacbio-align/` and `analyses/17-pacbio-align/`)
+and are reused after a read-count check.
 
 ### Track A: runs on data available today
 
