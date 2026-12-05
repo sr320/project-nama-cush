@@ -1,0 +1,9 @@
+sample	ecotype	reference	total	DEL	INS	DUP	INV	BND
+bc2041	lean	siscowet_prepurge	28736	16902	11164	115	91	464
+bc2068	lean	siscowet_prepurge	11827	6896	4601	67	49	214
+bc2069	lean	siscowet_prepurge	7410	4332	2900	45	28	105
+bc2070	lean	siscowet_prepurge	19530	11386	7581	94	80	389
+bc2071	siscowet	siscowet_prepurge	12835	7503	4951	65	69	247
+bc2072	siscowet	siscowet_prepurge	8889	5183	3483	45	47	131
+bc2073	siscowet	siscowet_prepurge	17648	10347	6789	74	71	367
+bc2096	siscowet	siscowet_prepurge	21829	12950	8275	106	96	402

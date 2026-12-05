@@ -6,8 +6,8 @@ phases:
     title: "Phase 2: variants and methylation, genome-wide"
     updated: "2026-12-05"
     summary: >-
-      Structural variants on SaNama_1.0 are done. Structural variants on the pre-purge siscowet
-      assembly, genome-wide methylation on both references and SNVs are still running.
+      Structural variants are done on both references. Genome-wide methylation is running on
+      raven and per-fish DeepVariant genotypes are being benchmarked on Tillicum.
     findings:
       - claim: Structural variants can be called from these HiFi reads
         verdict: supported
@@ -27,6 +27,16 @@ phases:
           360 are the siscowet allele and 90 the lean allele; siscowet has more depth and the
           reference is not a siscowet, so that asymmetry is not yet evidence of biology.
         evidence: analyses/02-sv/sv_splits.SaNama_1.0.tsv; gannet variants/sv/SaNama_1.0/sv_ecotype.SaNama_1.0.tsv
+      - claim: The SV result holds on the second reference
+        verdict: partly
+        text: >-
+          On the pre-purge siscowet assembly the joint call has 57,617 sites, a quarter of the
+          SaNama count, as expected where both haplotypes are in the reference. The ecotype
+          split again gives the most near-fixed sites of the 35 splits, 156 against 133 for the
+          next and a median of 72, a smaller margin than on SaNama. The direction reverses with
+          the reference - 127 of 156 are lean alleles here, 360 of 450 were siscowet alleles on
+          SaNama - so the excess in either direction is a reference effect.
+        evidence: analyses/02-sv/sv_splits.siscowet_prepurge.tsv, sv_summary.siscowet_prepurge.tsv
       - claim: The joint SV calls give reliable read counts at each site
         verdict: not_supported
         text: >-
@@ -61,8 +71,21 @@ phases:
     updated: "2026-12-05"
     summary: >-
       Read-level tests in the eight HiFi liver genomes, on SaNama_1.0 and on the siscowet
-      assemblies. The chr1 differentiation scan is still running.
+      assemblies, and an SNV scan along all of chr1.
     findings:
+      - claim: Lean and siscowet differ on chr1 between 60 and 80 Mb
+        verdict: supported
+        text: >-
+          Along chr1, 2,388 of 466,423 SNVs are near-fixed between the four lean and four
+          siscowet (pooled allele frequency differs by 0.9 or more). 1,976 of them lie in 65 to
+          71 Mb and 76 to 77 Mb, inside the window the paper cites; the 1 Mb window at 69 to
+          70 Mb alone has 954. No other 4 v 4 grouping of the fish comes close - the next best
+          has 399 on chr1 and none has more than 87 in those intervals. The 25-gene block at
+          59.1 to 60.1 Mb is not part of this, with 2 near-fixed SNVs. Peak 100 kb windows hold
+          sox6-like (76.7 Mb), cyld-like, nod2, nkd1-like, brd7-like and adcy2-like (69.6 to
+          69.9 Mb) and kif7-like and fibulin-7-like (65.8 Mb). Eight fish from one source; this
+          needs the population data in Phase 4.
+        evidence: analyses/01-chr1-block/chr1_daf_1Mb.tsv, chr1_daf_100kb.tsv, chr1_snv_splits.tsv
       - claim: The 25-gene block is on reference chr1
         verdict: supported
         text: >-

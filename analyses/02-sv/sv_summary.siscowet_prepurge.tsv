@@ -1,0 +1,11 @@
+reference	metric	value
+siscowet_prepurge	sites	57617
+siscowet_prepurge	testable	47377
+siscowet_prepurge	near_fixed	156
+siscowet_prepurge	near_fixed_siscowet	29
+siscowet_prepurge	near_fixed_lean	127
+siscowet_prepurge	sites_DEL	31957
+siscowet_prepurge	sites_INS	25066
+siscowet_prepurge	sites_DUP	325
+siscowet_prepurge	sites_INV	269
+siscowet_prepurge	sites_BND	0
