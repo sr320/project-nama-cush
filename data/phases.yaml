@@ -4,11 +4,11 @@ phases:
   - id: "0"
     title: Setup and inventory
     status: in_progress
-    note: Project tree made on gannet 2026-12-05. HiFi BAMs being copied there with SHA-256; bases per fish being counted on raven. SRA inventory done (3,268 runs). Sample metadata, public-read mirror and author contact still open.
+    note: Project tree on gannet 2026-12-05. All eight HiFi BAMs copied there and SHA-256 verified. 162.9 Gb in total, 3.8x to 15.6x per fish, read N50 4.5 to 8.3 kb. SRA inventory done (3,268 runs). Sample metadata, public-read mirror and author contact still open.
   - id: "1"
     title: Test the chr1/chr3 locus
-    status: not_started
-    note: Read-level check of the putative 938 kb translocation and of ankrd11, hp and taar13c in the eight HiFi fish.
+    status: in_progress
+    note: Started 2026-12-05. The 25-gene block is on reference chr1 at 59.11 to 60.09 Mb. The hp intron deletion is homozygous in all four siscowet and also present in three leans. No chr1-chr3 junction reads found so far. SNV calls across chr1 and the siscowet assembly check are running on raven.
   - id: "2"
     title: Variants and methylation
     status: not_started
