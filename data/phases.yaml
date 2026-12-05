@@ -8,11 +8,11 @@ phases:
   - id: "1"
     title: Test the chr1/chr3 locus
     status: in_progress
-    note: Started 2026-12-05. Read-level tests done on both references; see Results. The hp haplotype is fixed in the four siscowet and present in lean; no junction reads support an insertion into chr3; methylation does not differ. The purged siscowet assembly lacks the block, so the pre-purge assembly is now the siscowet reference. The chr1 differentiation scan is still running.
+    note: Started 2026-12-05. Read-level tests done on both references; see Results. The hp haplotype is fixed in the four siscowet and present in lean; no junction reads support an insertion into chr3; methylation does not differ. The purged siscowet assembly lacks the block, so the pre-purge assembly is now the siscowet reference. The chr1 differentiation scan is being rerun because the first SNV calls merged fish by sequencing pool (the BAM read-group sample name), which mixes ecotypes.
   - id: "2"
     title: Variants and methylation
-    status: not_started
-    note: SNVs, SVs and phasing per fish; CpG methylation recomputed from the BAMs; cis test within heterozygous fish.
+    status: in_progress
+    note: Started 2026-12-05 on both primary references (SaNama_1.0 and the pre-purge siscowet assembly). Running on raven - genome-wide CpG methylation from the BAMs (modkit), structural variants (Sniffles2, joint over the eight fish), chr1 SNVs (bcftools). Alignments and references are being copied to gannet. DeepVariant per-fish genotypes are scripted for Tillicum and wait for a login there. Phasing, the cis test and DMRs follow.
   - id: "3"
     title: Assemblies and ohnologs
     status: not_started
