@@ -314,7 +314,7 @@
       `<div class="findings">` + (ph.findings || []).map((f) => `<div class="card finding"><h3>${esc(f.claim)}</h3>` +
         `<div class="verdict ${esc(f.verdict)}"><span class="dot"></span>${esc(vlabel[f.verdict] || f.verdict)}</div>` +
         `<p>${esc(f.text)}</p><div class="ev">Evidence: ${esc(f.evidence)}</div></div>`).join("") + "</div>" +
-      (ph.table ? tableHtml(ph.table) : "") +
+      (ph.tables || []).map(tableHtml).join("") +
       (F.panel && String(F.panel.phase) === String(ph.id) ? panelHtml(F.panel) : "")).join("");
   }
   $("watch").innerHTML = `<div class="head">${data.watch.public ? "Some of the data are now public. Phase 5 can start." : "Not public yet."}</div><ul>` +

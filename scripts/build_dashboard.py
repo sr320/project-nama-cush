@@ -146,13 +146,15 @@ def findings():
                           for st in panel["sites"]]}
     phases = f.get("phases", [])
     for ph in phases:
-        # optional per-phase table: {title, file, columns: [{key, label, num}]}
-        t = ph.get("table")
-        if t:
+        # optional per-phase tables: [{title, file, columns: [{key, label, num}]}]
+        # (a single `table` is accepted too)
+        tables = ph.pop("tables", [])
+        if ph.get("table"):
+            tables.insert(0, ph.pop("table"))
+        for t in tables:
             path_t = REPO / t["file"]
             t["rows"] = tsv(path_t) if path_t.exists() else []
-            if not t["rows"]:
-                ph.pop("table")
+        ph["tables"] = [t for t in tables if t["rows"]]
     return {"phases": phases, "panel": panel}
 
 

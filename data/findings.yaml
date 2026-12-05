@@ -6,8 +6,9 @@ phases:
     title: "Phase 2: variants and methylation, genome-wide"
     updated: "2026-12-05"
     summary: >-
-      Structural variants are done on both references. Genome-wide methylation is running on
-      raven and per-fish DeepVariant genotypes are being benchmarked on Tillicum.
+      Structural variants are done on both references and per-fish DeepVariant genotypes on
+      SaNama_1.0. Genome-wide methylation is running on raven; DeepVariant on the siscowet
+      reference is next.
     findings:
       - claim: Structural variants can be called from these HiFi reads
         verdict: supported
@@ -53,8 +54,20 @@ phases:
           siscowet reads, 0 of 18 lean). Chr1 has 26 near-fixed sites, third among chromosomes
           after NC_052325.1 and NC_052324.1 with 29 each, so it is not an outlier by count alone.
         evidence: gannet variants/sv/SaNama_1.0/sv_ecotype.SaNama_1.0.tsv
-    table:
-      title: Structural variants called in each fish on its own, SaNama_1.0. Counts rise with depth.
+      - claim: Each fish can be genotyped for SNVs and indels from its HiFi reads
+        verdict: supported
+        text: >-
+          DeepVariant (PacBio model, run through Parabricks on Tillicum H200 GPUs) gives 1.7 to
+          3.0 million passing SNVs and 0.5 to 1.0 million passing indels per fish on the 42
+          chromosomes of SaNama_1.0, in 9 to 28 minutes per fish. Like the structural variants,
+          the counts follow depth, so they are not compared between ecotypes as they stand. Not
+          called - unplaced scaffolds in every fish, the mitochondrion in bc2071 and bc2096, and
+          the last 1 kb of chromosome NC_052314.1 in bc2071. Parabricks 4.8.0-1 stops when a variant lies in the last few
+          bases of a sequence, which happened three times. The ecotype scan across all
+          chromosomes has not been run yet.
+        evidence: analyses/02-deepvariant/stats.SaNama_1.0.tsv; gannet variants/deepvariant/SaNama_1.0/
+    tables:
+    - title: Structural variants called in each fish on its own, SaNama_1.0. Counts rise with depth.
       file: analyses/02-sv/sv_per_fish.SaNama_1.0.tsv
       columns:
         - {key: sample, label: Fish}
@@ -66,6 +79,16 @@ phases:
         - {key: DUP, label: Duplications, num: true}
         - {key: INV, label: Inversions, num: true}
         - {key: BND, label: Breakends, num: true}
+    - title: DeepVariant calls passing its filter in each fish, 42 chromosomes of SaNama_1.0. Counts rise with depth.
+      file: analyses/02-deepvariant/stats.SaNama_1.0.tsv
+      columns:
+        - {key: sample, label: Fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: depth_x, label: Depth (x), num: true, digits: 1}
+        - {key: pass_snvs, label: SNVs, num: true}
+        - {key: pass_indels, label: Indels, num: true}
+        - {key: pass_het, label: Heterozygous, num: true}
+        - {key: pass_hom_alt, label: Homozygous variant, num: true}
   - id: "1"
     title: "Phase 1: the chr1 candidate block from Osborne et al. 2026"
     updated: "2026-12-05"
