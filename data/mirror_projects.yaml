@@ -1,0 +1,16 @@
+# Public BioProjects in scope, in the order they are to be mirrored to gannet
+# (raw/<BIOPROJECT>/mirror_manifest.tsv is the ledger the dashboard reads).
+# Run counts and sizes come from metadata/sra_runs.tsv.
+projects:
+  - {accession: PRJNA1077361, kind: WGS, ecotypes: "lean, siscowet", use: "SNVs and SV genotyping; 6 Lake Superior fish at ~15x", priority: 1}
+  - {accession: PRJNA1565482, kind: RAD-seq, ecotypes: "lean, siscowet, humper", use: "Allele frequencies; the chr1 60-80 Mb signal", priority: 1}
+  - {accession: PRJNA359354, kind: GBS, ecotypes: "lean, siscowet, humper, redfin", use: "Allele frequencies across four ecotypes", priority: 1}
+  - {accession: PRJNA316738, kind: RNA-seq, ecotypes: "lean, siscowet", use: "Liver expression at candidates", priority: 1}
+  - {accession: PRJNA795963, kind: RAD-seq, ecotypes: "lean x siscowet families", use: "Common-garden trait association; library type to confirm", priority: 2}
+  - {accession: PRJNA682236, kind: RNA-seq, ecotypes: "", use: "Annotation evidence", priority: 2}
+  - {accession: PRJNA1188166, kind: lcWGS, ecotypes: "unknown", use: "Great Slave Lake; only if ecotype labels exist", priority: 3}
+# Not public yet; the dashboard checks each build.
+watch:
+  bioproject: PRJNA1453007
+  assembly_example: JBXUKS000000000
+  github: KrabbenhoftLab/Lake_Charr_Pangenome

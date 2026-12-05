@@ -1,0 +1,35 @@
+# Where each phase of PLAN.md section 7 stands, shown on the dashboard.
+# status: done | in_progress | not_started. Edit `note` and `status` as work moves.
+phases:
+  - id: "0"
+    title: Setup and inventory
+    status: in_progress
+    note: Project tree made on gannet 2026-12-05. HiFi BAMs being copied there with SHA-256; bases per fish being counted on raven. SRA inventory done (3,268 runs). Sample metadata, public-read mirror and author contact still open.
+  - id: "1"
+    title: Test the chr1/chr3 locus
+    status: not_started
+    note: Read-level check of the putative 938 kb translocation and of ankrd11, hp and taar13c in the eight HiFi fish.
+  - id: "2"
+    title: Variants and methylation
+    status: not_started
+    note: SNVs, SVs and phasing per fish; CpG methylation recomputed from the BAMs; cis test within heterozygous fish.
+  - id: "3"
+    title: Assemblies and ohnologs
+    status: not_started
+    note: Scaffolded ecotype assemblies, first Lake Superior graph, early and late-diverging ohnolog partition.
+  - id: "4"
+    title: Populations and expression
+    status: not_started
+    note: Ecotype allele frequencies from public RAD, GBS and WGS; expression at candidates.
+  - id: "5"
+    title: Pangenome integration
+    status: not_started
+    note: Waits on public release of the Osborne et al. 2026 assemblies and reads.
+  - id: "6"
+    title: Synthesis
+    status: not_started
+    note: Candidate ranking by independent lines of evidence; manuscript.
+open_decisions:
+  - Sample metadata for the eight HiFi fish (lake, site, tissue, sex, how ecotype was assigned) has not been found.
+  - Whether to ask the Buffalo / USGS group for early access to the pangenome assemblies.
+  - Whether humper or redfin fish, or a second tissue, will be sequenced.

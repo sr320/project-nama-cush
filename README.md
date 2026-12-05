@@ -1,1 +1,12 @@
 # project-nama-cush
+
+Genomic and epigenomic basis of lake trout (*Salvelinus namaycush*) ecotypes, from eight PacBio HiFi
+genomes with native methylation and from public data.
+
+- [Dashboard](https://sr320.github.io/project-nama-cush/): phases, HiFi fish, public reads on gannet and
+  whether the lake charr pangenome data have been released. Rebuilt by `scripts/build_dashboard.py`
+  (`.github/workflows/pages.yml`) on every push to `main` and every three hours. Preview locally with
+  `python3 scripts/build_dashboard.py` then `python3 -m http.server --directory site`.
+- [PLAN.md](PLAN.md): questions, data, analyses, compute and order of work.
+- `data/phases.yaml`: edit `status` and `note` here as work moves; the dashboard reads it.
+- `data/data_host.yaml`: where the large files live on gannet. Nothing large is committed.
