@@ -2,6 +2,60 @@
 # verdict: supported | partly | not_supported | open
 # Every statement here should be traceable to a file named in `evidence`.
 phases:
+  - id: "2"
+    title: "Phase 2: variants and methylation, genome-wide"
+    updated: "2026-12-05"
+    summary: >-
+      Structural variants on SaNama_1.0 are done. Structural variants on the pre-purge siscowet
+      assembly, genome-wide methylation on both references and SNVs are still running.
+    findings:
+      - claim: Structural variants can be called from these HiFi reads
+        verdict: supported
+        text: >-
+          Sniffles2, jointly over the eight fish on SaNama_1.0, gives 236,627 sites - 116,902
+          deletions, 114,728 insertions, 3,319 duplications and 1,678 inversions. The number
+          found in a single fish follows its depth, from 33,538 at 3.8x to 135,599 at 15.6x, so
+          per-fish counts are not comparable and ecotypes are compared on pooled reads.
+        evidence: analyses/02-sv/sv_per_fish.SaNama_1.0.tsv, sv_summary.SaNama_1.0.tsv
+      - claim: Structural variants separate lean from siscowet more than chance grouping does
+        verdict: partly
+        text: >-
+          At 221,174 sites with at least 8 reads per ecotype, 450 are near-fixed between lean
+          and siscowet (read fraction differs by 0.9 or more). The eight fish can be split 4 v 4
+          in 35 ways; the ecotype split gives the most near-fixed sites, the next best gives 257
+          and the median over all 35 is 112. With 35 splits the smallest possible p is 0.029. Of the 450,
+          360 are the siscowet allele and 90 the lean allele; siscowet has more depth and the
+          reference is not a siscowet, so that asymmetry is not yet evidence of biology.
+        evidence: analyses/02-sv/sv_splits.SaNama_1.0.tsv; gannet variants/sv/SaNama_1.0/sv_ecotype.SaNama_1.0.tsv
+      - claim: The joint SV calls give reliable read counts at each site
+        verdict: not_supported
+        text: >-
+          At the hp intron deletion (chr1:59,307,035) the joint call reports 0 of 19 lean reads
+          carrying it. Counting reads directly in Phase 1 found 5 of 18. Sniffles under-reports
+          support in fish where it did not call the variant, which inflates differences. The
+          near-fixed list is a list of candidates; each needs read-level genotyping before use.
+        evidence: analyses/01-chr1-block/genotypes.tsv against sv_ecotype.SaNama_1.0.tsv
+      - claim: The chr1 block carries siscowet-associated structural variants
+        verdict: supported
+        text: >-
+          Genome-wide calling recovers the Phase 1 variants around hp and taar13c without being
+          pointed at them, and adds a 4.4 kb deletion at chr1:59,316,032 to 59,320,421 (22 of 26
+          siscowet reads, 0 of 18 lean). Chr1 has 26 near-fixed sites, third among chromosomes
+          after NC_052325.1 and NC_052324.1 with 29 each, so it is not an outlier by count alone.
+        evidence: gannet variants/sv/SaNama_1.0/sv_ecotype.SaNama_1.0.tsv
+    table:
+      title: Structural variants called in each fish on its own, SaNama_1.0. Counts rise with depth.
+      file: analyses/02-sv/sv_per_fish.SaNama_1.0.tsv
+      columns:
+        - {key: sample, label: Fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: depth_x, label: Depth (x), num: true, digits: 1}
+        - {key: total, label: All SVs, num: true}
+        - {key: DEL, label: Deletions, num: true}
+        - {key: INS, label: Insertions, num: true}
+        - {key: DUP, label: Duplications, num: true}
+        - {key: INV, label: Inversions, num: true}
+        - {key: BND, label: Breakends, num: true}
   - id: "1"
     title: "Phase 1: the chr1 candidate block from Osborne et al. 2026"
     updated: "2026-12-05"

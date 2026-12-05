@@ -1,0 +1,11 @@
+reference	metric	value
+SaNama_1.0	sites	236627
+SaNama_1.0	testable	221174
+SaNama_1.0	near_fixed	450
+SaNama_1.0	near_fixed_siscowet	360
+SaNama_1.0	near_fixed_lean	90
+SaNama_1.0	sites_DEL	116902
+SaNama_1.0	sites_INS	114728
+SaNama_1.0	sites_DUP	3319
+SaNama_1.0	sites_INV	1678
+SaNama_1.0	sites_BND	0
