@@ -71,6 +71,18 @@ start=$(date +%s)
 
 # The read group sample name in these BAMs is the sequencing pool, not the
 # fish; the VCF sample column is renamed to the fish afterwards on gannet/raven.
+# SaNama_1.0: call the 42 chromosomes and the mitochondrion (NC_ records) only.
+# Parabricks 4.8.0-1 aborted the whole run on unplaced scaffold
+# NW_024057680.1:94342 ("Incomplete or invalid CallVariantsOutput group"),
+# after finishing every chromosome. Unplaced scaffolds therefore get no
+# DeepVariant calls on this reference.
+INTERVALS=()
+if [ "$REF_NAME" = SaNama_1.0 ]; then
+  awk -v OFS='\t' '$1 ~ /^NC_/ {print $1, 0, $2}' "ref/$FA.fai" > ref/chromosomes.bed
+  INTERVALS=(--interval-file ref/chromosomes.bed)
+fi
+rm -f "vcf/$s.g.vcf.gz" "vcf/$s.vcf.gz" "vcf/$s.time"
+
 apptainer exec --nv --bind "$W" "$SIF" \
   pbrun deepvariant \
     --mode pacbio \
@@ -78,6 +90,7 @@ apptainer exec --nv --bind "$W" "$SIF" \
     --in-bam "bam/$PRE$s.bam" \
     --gvcf \
     --out-variants "vcf/$s.g.vcf.gz" \
+    "${INTERVALS[@]}" \
     --num-gpus 1
 
 echo "$s $REF_NAME elapsed_s=$(( $(date +%s) - start ))" | tee "vcf/$s.time"
