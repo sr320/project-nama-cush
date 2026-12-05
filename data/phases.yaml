@@ -30,6 +30,6 @@ phases:
     status: not_started
     note: Candidate ranking by independent lines of evidence; manuscript.
 open_decisions:
-  - Sample metadata for the eight HiFi fish (lake, site, tissue, sex, how ecotype was assigned) has not been found.
+  - Sample metadata for the eight HiFi fish is incomplete. Tissue is liver and the fish came through the Goetz lab. Wild-caught or common-garden reared, lake, site, sex and how ecotype was assigned are not recorded.
   - Whether to ask the Buffalo / USGS group for early access to the pangenome assemblies.
   - Whether humper or redfin fish, or a second tissue, will be sequenced.

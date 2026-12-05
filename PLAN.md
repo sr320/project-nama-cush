@@ -83,8 +83,11 @@ Gaps to close before analysis:
 - **The BAMs have no checksums on gannet.** Only the FASTQs have `.md5` files. The directory is a
   backup mirror written by `bu.sh`, so a later rsync could change it. Copy the BAMs once into
   `project-nama-cush/raw/hifi/` with SHA-256 and treat that copy as fixed.
-- **No sample metadata** beyond ecotype: lake, site, depth, sex, tissue, length, age, lipid,
-  collector, how ecotype was assigned. Tissue matters most, because the paper's methylation is muscle.
+- **Sample metadata are incomplete.** Tissue is liver (from Steven, 2026-12-05). Lake, site, depth,
+  sex, length, age, lipid, collector and how ecotype was assigned are not recorded. The read-group
+  sample name in the BAMs is `AS-266_Goetz-Pool1`, and Steven confirmed the fish came through
+  the Goetz lab. Whether they were wild-caught or reared in a common garden is not yet known. The paper's methylation is from muscle, so its methylation results and ours are not
+  directly comparable; liver is the more relevant tissue for lipid metabolism and for *hp*.
 
 ### 3.2 Public data (NCBI, queried 2026-12-05)
 
@@ -215,8 +218,9 @@ A locus is reported as a candidate only with evidence from at least two independ
   be informative mainly in the deeper fish.
 - **n = 4 per ecotype, two ecotypes.** Enough to find and characterize variants and to run
   within-fish cis tests. Not enough to estimate allele frequencies; A7 and B5 do that.
-- **Unknown tissue, sex and collection site** for our fish until the metadata are found. A
-  methylation difference could be tissue or sex if these are unbalanced.
+- **Unknown sex and collection site** for our fish until the metadata are found. All eight are
+  liver, so tissue is not a confounder, but a methylation difference could reflect sex if that
+  is unbalanced.
 - **Methylation is one tissue at one time point.** It can show a difference, not that the
   difference causes a phenotype.
 - **Duplicated genome.** Late-diverging regions are exactly where mapping and assembly collapse.
@@ -280,8 +284,8 @@ downloads are the slow part.
 
 ## 8. Decisions needed from Steven
 
-1. **Sample metadata**: who collected the 8 fish, and where is the record of lake, tissue, sex and
-   ecotype assignment?
+1. **Sample metadata**: tissue is liver. Who collected the 8 fish, and where is the record of
+   lake, sex and ecotype assignment?
 2. **Contact with the Buffalo / USGS group**: ask for early access, or wait for release?
 3. **More sequencing**: humper and redfin fish, or a second tissue, would address the two largest
    limits. In scope or not?
