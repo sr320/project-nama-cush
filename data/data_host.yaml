@@ -1,0 +1,25 @@
+# Where large files live. Nothing large is committed; the repo holds manifests.
+host: gannet.fish.washington.edu
+path: /volume1/v1_web/project-nama-cush
+url_base: https://gannet.fish.washington.edu/v1_web/project-nama-cush
+upload_target: sr320@gannet.fish.washington.edu:/volume1/v1_web/project-nama-cush
+layout:
+  hifi: "raw/hifi/<run>/"            # manifest: raw/hifi/manifest.tsv
+  public_reads: "raw/<BIOPROJECT>/"  # ledger: raw/<BIOPROJECT>/mirror_manifest.tsv
+  references: "reference/<ASSEMBLY>/"
+  assemblies: "assemblies/"
+  alignments: "alignments/<REFERENCE>/<sample>/"
+  variants: "variants/"
+  methylation: "methylation/<REFERENCE>/<sample>/"
+  graph: "graph/"
+  popgen: "popgen/"
+  expression: "expression/"
+  logs: "logs/"
+access:
+  # Checked 2026-12-05.
+  raven: "key SSH to gannet works (read and write)"
+  lab_mac: "key SSH to gannet refused; reach gannet through raven, or read over HTTPS"
+  klone: "not tested for this project; red-whale and zostera notes disagree"
+working_dirs:
+  raven: /home/shared/16TB_HDD_01/sr320/nama-cush
+  klone: /gscratch/srlab/$USER/nama-cush
