@@ -4,7 +4,7 @@ phases:
   - id: "0"
     title: Setup and inventory
     status: in_progress
-    note: Project tree on gannet 2026-12-05. All eight HiFi BAMs copied there and SHA-256 verified. 162.9 Gb in total, 3.8x to 15.6x per fish, read N50 4.5 to 8.3 kb. SRA inventory done (3,268 runs). Sample metadata, public-read mirror and author contact still open.
+    note: Project tree on gannet 2026-12-05. All eight HiFi BAMs copied there and SHA-256 verified. 162.9 Gb in total, 3.8x to 15.6x per fish, read N50 4.5 to 8.3 kb. SRA inventory done (3,268 runs). Public-read mirror to gannet started 2026-12-05 (.sra files from AWS, MD5-checked, six BioProjects, 684 GB). Sample metadata and author contact still open.
   - id: "1"
     title: Test the chr1/chr3 locus
     status: in_progress
