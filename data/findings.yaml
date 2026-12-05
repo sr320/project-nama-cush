@@ -1,0 +1,69 @@
+# Results shown on the dashboard, newest phase first. Edit as analyses finish.
+# verdict: supported | partly | not_supported | open
+# Every statement here should be traceable to a file named in `evidence`.
+phases:
+  - id: "1"
+    title: "Phase 1: the chr1 candidate block from Osborne et al. 2026"
+    updated: "2026-12-05"
+    summary: >-
+      Read-level tests in the eight HiFi liver genomes, on SaNama_1.0 and on the siscowet
+      assemblies. The chr1 differentiation scan is still running.
+    findings:
+      - claim: The 25-gene block is on reference chr1
+        verdict: supported
+        text: >-
+          All 25 genes, ankrd11 through igdcc3, lie on SaNama_1.0 chr1 (NC_052307.1) at 59.11 to
+          60.09 Mb with no assembly gap. That is just below the 60 to 80 Mb window the paper cites.
+          The duplicated copy is on chr30 (NC_052336.1) near 21 Mb.
+        evidence: RefSeq annotation GCF_016432855.1
+      - claim: A deletion in a haptoglobin intron marks siscowet
+        verdict: partly
+        text: >-
+          A 320 bp intronic deletion at chr1:59,307,035 is real. All four siscowet are homozygous
+          for it (26 of 26 reads). It is not private to siscowet: three of four leans carry it
+          (5 of 18 reads). Three more variants within 14 kb, upstream of hp and in taar13c, show
+          the same pattern, so this is a haplotype fixed in these siscowet and segregating in lean.
+        evidence: analyses/01-chr1-block/genotypes.tsv
+      - claim: Two siscowet deletions in ankrd11
+        verdict: open
+        text: >-
+          ankrd11 carries many indels, none cleanly fixed by ecotype. A cluster at 59.170 to
+          59.174 Mb looks like a variable repeat with different alleles in different fish. Which
+          two deletions the paper means cannot be told without its coordinates.
+        evidence: analyses/01-chr1-block/genotypes.tsv
+      - claim: The block is inserted into chr3 in siscowet
+        verdict: not_supported
+        text: >-
+          No reads join the block edges to chr3 or to any single partner, and none join the two
+          flanks of the block on chr1. Depth across the block equals the flanks in every fish.
+          In the lean assembly the block is one contig with chr1 on both sides; in the pre-purge
+          siscowet assembly it is three contigs in chr1 order whose ends show no reads leading
+          elsewhere. This is weaker than it sounds: read N50 is 4.5 to 8.3 kb, too short to
+          cross the 15 kb repeat the paper describes at the breakpoint.
+        evidence: gannet variants/phase1-chr1-block/chr1_block/splits.tsv, asm/*.paf
+      - claim: Methylation differs between ecotypes at the block
+        verdict: not_supported
+        text: >-
+          Liver CpG methylation across the block is 80.0 % in lean and 79.4 % in siscowet. The
+          ankrd11 promoter is unmethylated in both. One 1 kb window near 59.453 Mb differs by
+          more than 30 points, driven by two of the four siscowet. The paper's ankrd11
+          observation was in muscle from one fish per morph, so this does not refute it.
+        evidence: analyses/01-chr1-block/windows_1kb.tsv
+      - claim: The purged siscowet assembly can serve as a reference here
+        verdict: not_supported
+        text: >-
+          About 1.3 Mb around the block (chr1 58.87 to 60.22 Mb) is absent from the purged
+          siscowet assembly; purge_dups removed the three contigs that carry it. The pre-purge
+          assembly is now the siscowet primary reference. A chr4 to chr1 join in one purged
+          contig runs through a 5 kb repeat that no read spans and is probably an assembly error.
+        evidence: gannet variants/phase1-chr1-block/*.paf
+genotype_panel:
+  title: Selected variants in the block, shown as reads supporting the variant out of reads covering it
+  file: analyses/01-chr1-block/genotypes.tsv
+  sites:
+    - {site: hp_upstream_del468, label: "468 bp deletion upstream of hp (59,310,447)"}
+    - {site: hp_intron_del320, label: "320 bp deletion in hp intron (59,307,035)"}
+    - {site: taar13c_ins178, label: "178 bp insertion in taar13c (59,315,634)"}
+    - {site: taar13c_del66, label: "66 bp deletion in taar13c (59,320,904)"}
+    - {site: ankrd11_del64, label: "64 bp deletion in ankrd11 (59,208,002)"}
+    - {site: ankrd11_del280, label: "280 bp deletion in ankrd11 (59,217,750)"}

@@ -145,6 +145,23 @@
   .watch ul, .decisions ul { margin: 6px 0 0; padding-left: 18px; font-size: 14px; color: var(--text-secondary); }
   .watch .head { font-weight: 600; }
   .decisions { padding: 14px 16px; }
+  .findings { display: grid; gap: 12px; }
+  .finding { padding: 14px 16px; }
+  .finding h3 { margin: 0; font-size: 15px; }
+  .finding p { margin: 6px 0 0; font-size: 14px; color: var(--text-secondary); max-width: 860px; }
+  .finding .ev { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+  .verdict { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; margin-top: 4px; color: var(--text-secondary); }
+  .verdict .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--track); }
+  .verdict.supported .dot { background: var(--done); }
+  .verdict.partly .dot { background: linear-gradient(90deg, var(--done) 50%, var(--track) 50%); }
+  .verdict.not_supported .dot { background: var(--text-muted); }
+  .verdict.open .dot { background: transparent; border: 2px solid var(--text-muted); }
+  .gt td, .gt th { text-align: center; padding: 8px 8px; }
+  .gt td:first-child, .gt th:first-child { text-align: left; white-space: normal; min-width: 220px; }
+  .gt .cell { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; font-variant-numeric: tabular-nums; font-size: 13px; }
+  .gt .cell .bar { width: 44px; height: 6px; }
+  .gt th.grp { border-bottom: 0; padding-bottom: 0; }
+  .gt .sep { border-left: 1px solid var(--border); }
   footer { margin-top: 40px; font-size: 13px; color: var(--text-muted); }
 </style>
 </head>
@@ -164,6 +181,16 @@
     <h2 id="h-phases">Phases</h2>
     <p class="lede">From the plan. Phases 1 and 2 need only the HiFi data in hand; phase 5 waits on the public release of the lake charr pangenome.</p>
     <div class="phases" id="phases"></div>
+  </section>
+
+  <section aria-labelledby="h-results" id="results-section" hidden>
+    <h2 id="h-results">Results</h2>
+    <p class="lede" id="results-lede"></p>
+    <div class="findings" id="findings"></div>
+    <div class="card scroll" id="gt-card" style="margin-top:12px" hidden>
+      <table class="gt" id="gt"></table>
+    </div>
+    <p class="lede" id="gt-note" style="margin-top:8px" hidden></p>
   </section>
 
   <section aria-labelledby="h-hifi">
@@ -262,6 +289,32 @@
       `<span class="txt">${fmt(p.mirrored_runs)} of ${fmt(p.runs)} runs</span></div></td><td class="note">${esc(p.use)}</td></tr>`;
   }).join("");
 
+
+  const F = data.findings || { phases: [] };
+  if (F.phases.length) {
+    $("results-section").hidden = false;
+    const vlabel = { supported: "Supported", partly: "Partly supported", not_supported: "Not supported", open: "Open" };
+    const ph = F.phases[0];
+    $("results-lede").textContent = `${ph.title}. ${ph.summary} Updated ${ph.updated}. Each card takes a claim and says what the data show.`;
+    $("findings").innerHTML = ph.findings.map((f) => `<div class="card finding"><h3>${esc(f.claim)}</h3>` +
+      `<div class="verdict ${esc(f.verdict)}"><span class="dot"></span>${esc(vlabel[f.verdict] || f.verdict)}</div>` +
+      `<p>${esc(f.text)}</p><div class="ev">Evidence: ${esc(f.evidence)}</div></div>`).join("");
+    const P = F.panel;
+    if (P) {
+      $("gt-card").hidden = false; $("gt-note").hidden = false;
+      const nl = P.samples.filter((x) => x.ecotype === "lean").length;
+      $("gt").innerHTML = `<thead><tr><th class="grp"></th><th class="grp" colspan="${nl}"><span class="sp"><span class="sw lean"></span>Lean</span></th>` +
+        `<th class="grp sep" colspan="${P.samples.length - nl}"><span class="sp"><span class="sw siscowet"></span>Siscowet</span></th></tr>` +
+        `<tr><th>Variant on chr1</th>${P.samples.map((x, i) => `<th class="${i === nl ? "sep" : ""}">${esc(x.sample)}</th>`).join("")}</tr></thead><tbody>` +
+        P.rows.map((r) => `<tr><td>${esc(r.label)}</td>` + r.cells.map((c, i) => {
+          const eco = P.samples[i].ecotype;
+          const inner = !c || !c.n ? `<span class="muted">no reads</span>` :
+            `<span class="cell"><span>${c.alt} of ${c.n}</span><span class="bar e-${esc(eco)}" role="img" aria-label="${c.alt} of ${c.n} reads"><span style="width:${(100 * c.alt / c.n).toFixed(0)}%"></span></span></span>`;
+          return `<td class="${i === nl ? "sep" : ""}">${inner}</td>`;
+        }).join("") + "</tr>").join("") + "</tbody>";
+      $("gt-note").textContent = `${P.title}. A full bar means every read carries the variant. Depth is 4x to 16x per fish, so a fish with few reads and no variant reads may still be a carrier.`;
+    }
+  }
   $("watch").innerHTML = `<div class="head">${data.watch.public ? "Some of the data are now public. Phase 5 can start." : "Not public yet."}</div><ul>` +
     data.watch.checked.map((c) => `<li>${esc(c.what)}: ${c.found == null ? "could not be checked" : c.found ? '<span class="ok">found</span>' : "not found"}</li>`).join("") + "</ul>";
   $("decisions").innerHTML = data.open_decisions.length ? "<ul>" + data.open_decisions.map((d) => `<li>${esc(d)}</li>`).join("") + "</ul>" : "None.";

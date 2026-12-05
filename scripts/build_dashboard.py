@@ -8,6 +8,7 @@ Modelled on project-herring-copy. Nothing on the page is typed in; it is assembl
 * metadata/hifi_samples.tsv     the eight HiFi fish
 * metadata/hifi_bases.tsv       reads and bases per fish (absent until counted)
 * metadata/sra_runs.tsv         the committed SRA run table
+* data/findings.yaml            results per phase, and the genotype table they point to
 * gannet (data/data_host.yaml)  raw/hifi/manifest.tsv and raw/<BIOPROJECT>/mirror_manifest.tsv
 * NCBI and GitHub (live)        whether the pangenome data have been released
 
@@ -124,6 +125,28 @@ def watch(cfg):
     return out
 
 
+def findings():
+    path = REPO / "data" / "findings.yaml"
+    if not path.exists():
+        return {"phases": [], "panel": None}
+    f = yaml.safe_load(path.read_text())
+    panel = f.get("genotype_panel")
+    if panel:
+        rows = tsv(REPO / panel["file"])
+        samples = [s["sample"] for s in tsv(REPO / "metadata" / "hifi_samples.tsv")]
+        eco = {s["sample"]: s["ecotype"] for s in tsv(REPO / "metadata" / "hifi_samples.tsv")}
+        samples.sort(key=lambda x: (eco[x], x))
+        by = {(r["site"], r["sample"]): r for r in rows}
+        panel = {"title": panel["title"], "file": panel["file"],
+                 "samples": [{"sample": x, "ecotype": eco[x]} for x in samples],
+                 "rows": [{"label": st["label"],
+                           "cells": [{"alt": int(by[(st["site"], x)]["alt_reads"]),
+                                      "n": int(by[(st["site"], x)]["alt_reads"]) + int(by[(st["site"], x)]["ref_reads"])}
+                                     if (st["site"], x) in by else None for x in samples]}
+                          for st in panel["sites"]]}
+    return {"phases": f.get("phases", []), "panel": panel}
+
+
 def main():
     host = yaml.safe_load((REPO / "data" / "data_host.yaml").read_text())
     ph = yaml.safe_load((REPO / "data" / "phases.yaml").read_text())
@@ -147,6 +170,7 @@ def main():
         "hifi": fish,
         "projects": projects,
         "watch": watch(cfg),
+        "findings": findings(),
         "totals": {
             "fish": len(fish),
             "fish_on_gannet": sum(f["copy_ok"] for f in fish),

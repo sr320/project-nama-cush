@@ -8,7 +8,7 @@ phases:
   - id: "1"
     title: Test the chr1/chr3 locus
     status: in_progress
-    note: Started 2026-12-05. The 25-gene block is on reference chr1 at 59.11 to 60.09 Mb. The hp intron deletion is homozygous in all four siscowet and also present in three leans. No chr1-chr3 junction reads found so far. SNV calls across chr1 and the siscowet assembly check are running on raven.
+    note: Started 2026-12-05. Read-level tests done on both references; see Results. The hp haplotype is fixed in the four siscowet and present in lean; no junction reads support an insertion into chr3; methylation does not differ. The purged siscowet assembly lacks the block, so the pre-purge assembly is now the siscowet reference. The chr1 differentiation scan is still running.
   - id: "2"
     title: Variants and methylation
     status: not_started
