@@ -1,0 +1,1256 @@
+pos	ref	alt	siscowet_allele	bc2041_sisc_copies	bc2068_sisc_copies	bc2069_sisc_copies	bc2070_sisc_copies	bc2071_sisc_copies	bc2072_sisc_copies	bc2073_sisc_copies	bc2096_sisc_copies	location	cpg_change
+18690206	G	T	ref	.	.	0	1	2	.	2	2	LOC120032133	lost_in_alt
+18697901	G	T	ref	0	0	0	1	2	2	2	2		
+18753312	G	C	ref	0	0	0	0	2	2	2	2	LOC120031892	lost_in_alt
+18763630	A	G	alt	0	0	.	0	2	2	2	2	LOC120031892	gained_in_alt
+18765543	A	G	alt	0	0	.	0	2	2	2	2	LOC120031892	
+18775579	C	T	alt	0	0	.	0	2	2	2	2		lost_in_alt
+18797647	C	T	alt	0	0	0	0	2	2	2	2	LOC120032299	lost_in_alt
+18853515	T	C	alt	0	.	.	.	2	.	2	2		
+18870088	C	G	alt	0	0	.	0	2	2	2	2		lost_in_alt
+18871684	T	A	alt	0	0	.	0	2	2	2	2		
+18874128	T	A	alt	0	0	.	0	2	2	2	2	LOC120031947	
+18874129	T	A	alt	0	0	.	0	2	2	2	2	LOC120031947	
+18875528	A	T	alt	0	0	.	0	2	.	2	2	LOC120031947	
+18875529	A	G	alt	0	0	.	0	2	2	2	2	LOC120031947	
+18876238	T	C	alt	0	0	.	0	2	2	2	2	LOC120031947	
+18876553	G	C	alt	0	0	.	0	2	2	2	2	LOC120031947	lost_in_alt
+18880535	A	G	alt	0	.	.	.	2	2	2	2	LOC120031947	gained_in_alt
+18881234	C	T	alt	0	.	.	0	2	2	2	2	LOC120031947	
+18883173	G	A	alt	0	0	.	.	2	.	2	2	LOC120031947	
+18884335	G	A	alt	0	0	.	.	2	2	2	2	LOC120031947	lost_in_alt
+18884545	C	T	alt	0	0	.	.	2	2	2	2	LOC120031947	lost_in_alt
+18884832	C	T	alt	0	0	.	.	2	2	2	2	LOC120031947	
+18885751	A	G	alt	0	.	.	0	2	2	2	2	LOC120031947	
+18885850	C	G	alt	0	.	.	0	2	2	2	2	LOC120031947	gained_in_alt
+18886107	A	T	alt	0	.	.	0	2	2	2	2	LOC120031947	
+18886406	G	T	alt	0	.	.	0	2	2	2	2	LOC120031947	
+18887613	T	C	alt	0	0	.	0	2	2	2	2		
+18888438	T	A	alt	0	0	.	0	2	2	2	2		
+18888439	C	A	alt	0	0	.	0	2	2	2	2		
+18891166	A	C	alt	0	0	0	0	2	.	2	2		
+18891301	A	G	alt	0	0	0	0	2	.	2	2		
+18892448	A	C	alt	0	0	0	0	2	.	2	2		
+18892874	G	A	alt	0	0	0	0	2	.	2	2		
+18893306	C	T	alt	0	0	0	0	.	.	.	2		lost_in_alt
+18893511	T	G	alt	0	0	0	0	.	.	.	2		
+18893678	C	G	alt	0	0	0	0	.	.	2	2		lost_in_alt
+18894272	G	A	alt	0	0	0	0	.	.	.	2		
+18894273	A	G	alt	0	0	0	0	.	.	2	2		
+18896605	G	A	alt	0	0	.	0	.	.	2	.		
+18897714	C	A	alt	0	0	.	0	2	.	2	2		
+18898084	T	C	alt	.	0	.	.	2	.	2	2		
+18898351	G	C	alt	0	0	0	0	2	.	2	.		
+18898574	T	C	alt	0	.	0	0	2	.	2	2		
+18898652	G	T	alt	0	.	0	0	.	.	2	2		
+18898721	G	T	alt	0	.	0	0	.	.	2	.		lost_in_alt
+18898745	G	T	alt	0	.	0	0	2	.	2	.		lost_in_alt
+18898767	A	G	alt	0	.	0	0	.	.	2	2		gained_in_alt
+18898891	G	C	alt	0	.	0	0	2	.	2	2		gained_in_alt
+18899033	C	A	alt	0	.	0	0	.	.	2	.		
+18899051	G	A	alt	0	.	0	0	.	.	2	.		lost_in_alt
+18899183	C	G	alt	0	0	0	0	.	.	2	2		lost_in_alt
+18899261	C	T	alt	0	0	0	0	.	.	2	2		
+18899343	C	G	alt	0	0	0	0	.	.	2	.		
+18899443	C	T	alt	0	0	0	0	2	.	2	2		lost_in_alt
+18899485	A	G	alt	0	0	0	0	2	.	2	.		gained_in_alt
+18899511	A	G	alt	0	0	0	0	2	.	2	2		gained_in_alt
+18899566	A	C	alt	0	0	0	0	2	.	2	2		
+18899604	T	A	alt	0	0	0	0	.	.	2	.		
+18899613	C	A	alt	0	0	0	0	.	.	2	.		
+18899628	A	T	alt	0	0	0	0	2	.	2	.		
+18899746	A	T	alt	0	.	0	0	2	.	2	.		
+18899805	A	T	alt	0	.	0	0	2	.	.	.		
+18899863	C	T	alt	0	.	0	0	2	.	2	.		lost_in_alt
+18900098	A	G	alt	0	.	0	0	2	2	2	2		gained_in_alt
+18900101	C	T	alt	0	.	0	0	2	2	2	2		
+18900104	A	C	alt	0	.	0	0	2	2	2	2		gained_in_alt
+18900105	G	T	alt	0	.	0	0	2	2	2	2		
+18900107	T	G	alt	0	.	0	0	2	2	2	2		gained_in_alt
+18900135	A	G	alt	0	.	0	0	2	2	2	2		
+18900177	G	C	alt	0	.	0	0	2	2	2	2		
+18900181	A	G	alt	0	.	0	0	2	2	2	2		gained_in_alt
+18900388	G	A	alt	0	.	0	0	2	2	2	2		
+18900389	G	C	alt	0	.	0	0	2	2	2	2		
+18900391	G	A	alt	0	.	0	0	2	2	2	2		
+18900392	T	C	alt	0	.	0	0	2	2	2	2		
+18900513	G	C	alt	0	0	0	0	2	2	2	2		
+18900587	T	C	alt	0	0	0	0	2	2	2	2		
+18900603	A	T	alt	0	0	0	0	2	2	2	2		
+18900771	G	A	alt	0	0	0	0	2	2	2	2		lost_in_alt
+18900803	T	C	alt	0	0	0	0	2	2	2	2		
+18900850	G	A	alt	0	0	0	0	2	2	2	2		lost_in_alt
+18900878	T	C	alt	0	0	0	0	2	2	2	2		
+18900910	C	G	alt	0	0	0	0	2	2	2	2		
+18900917	G	A	alt	0	0	0	0	2	2	2	2		
+18900928	G	C	alt	0	0	0	0	2	2	2	2		
+18900989	G	A	alt	0	0	0	0	2	2	2	2		
+18901076	T	G	alt	0	0	0	0	2	2	2	2		
+18901186	A	G	alt	0	0	0	0	2	2	2	2		gained_in_alt
+18901502	A	G	alt	0	0	0	0	2	2	2	2		
+18901657	C	T	alt	0	0	0	0	2	2	2	2		
+18901673	G	A	alt	0	0	0	0	2	2	2	.		lost_in_alt
+18901767	C	T	alt	0	0	0	0	2	2	2	2		
+18901804	C	A	alt	0	0	0	0	2	2	2	2		
+18901810	T	A	alt	0	0	0	0	2	2	2	2		
+18901827	A	G	alt	0	0	0	0	2	2	2	2		
+18901851	T	G	alt	0	0	0	0	2	2	2	2		
+18901864	G	T	alt	0	0	0	0	2	2	2	2		
+18902048	G	C	alt	0	0	0	0	2	2	2	2		gained_in_alt
+18902099	C	A	alt	0	0	0	0	2	2	2	2		
+18902187	G	T	alt	0	0	0	0	2	2	2	2		lost_in_alt
+18902526	C	T	alt	0	0	0	0	2	2	2	2		
+18902544	C	A	alt	0	0	0	0	2	2	2	2		lost_in_alt
+18902566	A	T	alt	0	0	0	0	2	2	2	2		
+18902704	A	C	alt	0	0	0	0	2	2	2	2		
+18902759	A	G	alt	0	0	0	0	2	2	2	2		
+18902917	A	C	alt	0	0	0	0	2	2	2	2		
+18903107	A	T	alt	0	0	.	0	2	2	2	2		
+18903151	T	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+18903156	G	A	alt	0	0	.	0	2	2	2	2		lost_in_alt
+18903181	A	G	alt	0	0	.	0	2	2	2	2		
+18903291	T	C	alt	0	0	.	0	2	2	2	2		
+18903306	A	T	alt	0	0	.	0	2	2	2	2		
+18903323	T	C	alt	0	0	.	0	2	2	2	2		
+18903347	G	T	alt	0	0	.	0	2	2	2	2		
+18903349	C	T	alt	0	0	.	0	2	2	2	2		
+18903379	T	C	alt	0	0	.	0	2	2	2	2		
+18903382	T	C	alt	0	0	.	0	2	2	2	2		
+18903624	G	A	alt	0	0	.	0	2	2	2	2		
+18903721	C	T	alt	0	0	.	0	2	2	2	2		
+18903927	A	C	alt	0	0	.	0	2	.	2	2		gained_in_alt
+18903961	G	A	alt	0	0	.	0	2	.	2	2		
+18903962	A	T	alt	0	0	.	0	2	.	2	2		
+18904005	A	T	alt	0	0	.	0	2	.	2	2		
+18904124	C	A	alt	0	0	.	0	2	.	2	2		
+18904182	C	T	alt	0	0	.	0	2	.	2	2		
+18904216	G	T	alt	0	0	.	0	2	.	2	2		
+18904269	C	T	alt	0	0	.	0	2	.	2	2		lost_in_alt
+18904392	C	T	alt	0	0	.	0	2	.	2	2		
+18904500	C	A	alt	0	0	.	0	2	.	2	2		
+18904537	A	C	alt	0	0	.	0	2	.	2	2		
+18904684	A	T	alt	0	0	.	0	2	.	2	2		
+18905091	T	A	alt	0	0	.	0	.	.	2	2		
+18905094	T	A	alt	0	0	.	0	.	.	.	.		
+18905097	C	A	alt	0	0	.	0	.	.	.	.		
+18905112	T	A	alt	0	0	.	0	2	2	2	2		
+18905118	A	C	alt	0	0	.	0	2	.	2	.		
+18905257	G	T	alt	0	0	.	0	2	2	2	2		
+18905509	A	T	alt	0	0	.	0	2	2	2	2		
+18905625	T	C	alt	0	0	.	0	2	2	2	2		
+18905632	T	C	alt	0	0	.	0	2	2	2	2		
+18905660	C	G	alt	0	0	.	0	2	2	2	2		
+18905697	C	T	alt	0	0	.	0	2	2	2	2		
+18905781	G	T	alt	0	0	.	0	2	2	2	2		
+18905782	T	A	alt	0	0	.	0	2	2	2	2		
+18905800	A	G	alt	0	0	.	0	2	2	2	2		gained_in_alt
+18905899	A	T	alt	0	0	.	0	2	2	2	2		
+18906165	C	T	alt	0	0	.	0	2	2	2	2		lost_in_alt
+18906551	C	T	alt	0	0	.	0	2	2	2	2		
+18906552	T	C	alt	0	0	.	0	2	2	2	2		
+18906739	C	T	alt	0	0	.	0	2	2	2	2		lost_in_alt
+18907171	T	G	alt	0	0	.	0	2	2	2	2		
+18907175	T	A	alt	0	0	.	0	2	2	2	2		
+18907177	A	T	alt	0	0	.	0	2	2	2	2		
+18907182	A	T	alt	.	0	.	0	2	2	2	2		
+18907184	T	A	alt	0	0	.	0	2	2	2	2		
+18907726	A	G	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18907765	A	T	alt	0	.	.	0	2	2	2	2		
+18908425	T	C	alt	0	.	.	0	2	2	2	2		
+18908582	T	C	alt	0	.	.	0	2	2	2	2		
+18908788	A	G	alt	0	.	.	0	2	2	2	2		
+18909202	T	C	alt	0	.	.	0	2	2	2	2		
+18909347	A	T	alt	0	.	.	0	2	2	2	2		
+18909350	A	T	alt	0	.	.	0	2	2	2	2		
+18909596	A	G	alt	0	.	.	0	2	2	2	2		
+18909670	T	G	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18909706	T	C	alt	0	.	.	0	2	2	2	2		
+18909871	G	A	alt	0	.	.	0	2	2	2	2		
+18909903	T	C	alt	0	.	.	0	2	2	2	2		
+18909998	C	G	alt	0	.	.	0	2	2	2	2		
+18910004	C	A	alt	0	.	.	0	2	2	2	2		
+18910025	T	C	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18910046	C	G	alt	0	.	.	0	2	2	2	2		
+18910123	A	C	alt	0	.	.	0	2	2	2	2		
+18910299	T	G	alt	0	.	.	0	2	2	2	2		
+18910354	T	G	alt	0	0	.	0	2	2	2	2		gained_in_alt
+18910936	A	G	alt	0	.	.	0	2	2	2	2		
+18910943	G	A	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18910990	G	T	alt	0	.	.	0	2	2	2	2		
+18911133	T	C	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18911229	A	G	alt	0	.	.	0	2	2	2	2		
+18912170	T	A	alt	0	.	.	0	2	2	2	2		
+18912329	T	A	alt	0	.	.	0	2	2	2	2		
+18912413	C	T	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18912470	T	C	alt	0	.	.	0	2	2	2	2		
+18912743	A	C	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18912748	T	G	alt	0	.	.	0	2	2	2	2		
+18912841	A	G	alt	0	.	.	0	2	2	2	2		
+18912860	T	C	alt	0	.	.	0	2	2	2	2		
+18912870	T	G	alt	0	.	.	0	2	2	2	2		
+18913069	T	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+18913070	G	A	alt	0	0	.	0	2	2	2	2		
+18913366	T	A	alt	0	0	.	0	2	.	2	2		
+18913665	C	T	alt	0	0	.	0	2	.	2	2		
+18913753	T	C	alt	0	0	.	0	2	.	2	2		gained_in_alt
+18913766	T	C	alt	0	0	.	0	2	.	2	2		
+18914107	C	A	alt	0	0	.	0	2	.	2	2		
+18914305	C	G	alt	0	0	.	0	2	.	2	2		
+18914502	G	C	alt	0	0	.	0	2	.	2	2		gained_in_alt
+18914533	G	A	alt	0	0	.	0	2	.	2	2		
+18914777	T	G	alt	0	.	.	0	2	.	2	2		gained_in_alt
+18914966	A	G	alt	0	.	.	0	2	.	2	2		
+18914967	A	C	alt	0	.	.	0	2	.	2	2		
+18914975	A	T	alt	0	.	.	0	2	.	2	2		
+18914986	A	T	alt	0	.	.	0	2	.	2	2		
+18914987	A	T	alt	0	.	.	0	.	.	.	.		
+18915025	G	C	alt	0	.	.	0	2	.	2	2		
+18915121	C	A	alt	0	0	.	0	2	.	2	2		
+18915304	T	G	alt	0	0	.	0	2	.	2	2		
+18915313	T	A	alt	0	0	.	0	2	.	2	2		
+18915346	A	G	alt	0	0	.	0	2	.	2	2		
+18915523	A	G	alt	0	0	.	0	2	.	2	2		
+18915558	T	A	alt	0	0	.	0	2	.	2	2		
+18915559	T	A	alt	0	0	.	0	2	.	2	2		
+18915560	T	A	alt	0	0	.	0	2	.	2	2		
+18915618	T	C	alt	0	0	.	0	2	.	2	2		
+18915660	C	A	alt	0	0	.	0	2	.	2	2		
+18915801	C	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18915978	A	G	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18915985	G	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18916388	C	A	alt	0	.	.	0	2	.	2	2	LOC120032198	lost_in_alt
+18916423	A	T	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18916428	A	T	alt	.	.	.	0	2	.	2	2	LOC120032198	
+18916429	C	A	alt	.	.	.	0	2	.	2	2	LOC120032198	
+18916431	T	A	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18916441	C	T	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18916455	A	C	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18916510	C	T	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18916585	C	T	alt	0	.	.	0	2	.	2	2	LOC120032198	lost_in_alt
+18916634	A	G	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18916943	A	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18916986	G	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18917082	C	T	alt	0	0	.	0	2	.	2	2	LOC120032198	lost_in_alt
+18917196	C	A	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18917267	C	T	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18917630	C	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18917633	A	C	alt	0	0	.	0	2	.	.	2	LOC120032198	
+18917635	C	A	alt	0	0	.	0	2	.	.	.	LOC120032198	
+18917636	T	A	alt	0	0	.	0	2	.	.	.	LOC120032198	
+18917641	T	A	alt	0	0	.	0	2	.	.	2	LOC120032198	
+18917642	T	G	alt	0	0	.	0	2	.	.	.	LOC120032198	
+18917644	G	T	alt	0	0	.	0	2	.	.	2	LOC120032198	
+18917647	A	G	alt	0	0	.	0	2	.	.	2	LOC120032198	
+18917689	T	C	alt	0	0	.	0	2	.	2	2	LOC120032198	gained_in_alt
+18917718	C	T	alt	0	0	.	0	2	.	2	2	LOC120032198	lost_in_alt
+18917739	A	G	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18917985	C	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18918308	G	A	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18918310	C	T	alt	0	0	.	0	2	.	2	2	LOC120032198	lost_in_alt
+18918583	T	C	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18918762	A	C	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18918864	T	A	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18919228	T	A	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18919456	T	C	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18919576	T	C	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18919647	A	G	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18919668	A	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18920617	T	C	alt	0	0	.	0	2	.	2	2	LOC120032198	gained_in_alt
+18920919	C	T	alt	.	.	.	0	2	.	2	2	LOC120032198	lost_in_alt
+18921180	A	G	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18921198	G	T	alt	0	0	.	0	2	.	2	2	LOC120032198	
+18921266	C	T	alt	0	0	.	0	2	.	2	2	LOC120032198	lost_in_alt
+18922008	T	C	alt	0	.	.	0	2	.	2	2	LOC120032198	
+18922303	T	C	alt	0	0	.	.	2	.	2	2	LOC120032198	gained_in_alt
+18923246	T	G	alt	0	0	.	.	2	.	2	2	LOC120032198	gained_in_alt
+18923400	T	A	alt	0	0	.	.	2	.	2	2	LOC120032198	
+18923850	T	C	alt	0	0	.	.	2	.	2	2	LOC120032198	
+18924026	G	A	alt	0	0	.	.	2	.	2	2	LOC120032198	lost_in_alt
+18924095	G	A	alt	0	0	.	.	2	.	2	2	LOC120032198	
+18924687	C	T	alt	0	0	.	.	2	.	2	2	LOC120032198	
+18925059	T	C	alt	0	0	.	.	.	2	2	2	LOC120032198	gained_in_alt
+18925193	C	A	alt	0	0	.	.	.	2	2	2	LOC120032198	
+18925530	A	C	alt	0	0	.	.	.	2	2	2	LOC120032198	gained_in_alt
+18925594	T	C	alt	0	0	.	.	.	2	2	2	LOC120032198	
+18925716	G	A	alt	0	0	.	.	.	2	2	2	LOC120032198	lost_in_alt
+18925987	A	T	alt	.	0	.	.	2	2	2	2	LOC120032198	
+18926094	C	T	alt	.	0	.	.	.	2	2	2	LOC120032198	lost_in_alt
+18926360	G	A	alt	.	0	.	.	.	2	2	2	LOC120032198	lost_in_alt
+18926975	A	T	alt	0	0	.	.	2	2	2	2	LOC120032198	
+18926976	C	T	alt	0	0	.	.	2	2	2	2	LOC120032198	
+18927402	A	C	alt	0	0	.	.	2	2	2	2	LOC120032198	gained_in_alt
+18927635	A	G	alt	0	0	.	.	2	2	2	2	LOC120032198	
+18927746	C	T	alt	0	0	.	.	2	2	2	2	LOC120032198	
+18928492	G	T	alt	0	.	.	.	2	2	2	2	LOC120032198	
+18928818	A	C	alt	0	.	.	0	.	2	2	2	LOC120032198	
+18928914	C	G	alt	0	0	.	0	2	2	2	2	LOC120032198	
+18929096	T	A	alt	0	0	.	0	2	2	2	2	LOC120032198	
+18930048	C	A	alt	0	0	.	0	.	2	2	2	LOC120032198	
+18930098	T	C	alt	0	0	.	0	.	2	2	2	LOC120032198	
+18930161	G	A	alt	0	0	.	0	2	2	2	2	LOC120032198	lost_in_alt
+18930194	A	G	alt	0	0	.	0	2	2	2	2	LOC120032198	gained_in_alt
+18930412	G	C	alt	0	0	.	0	2	2	2	2	LOC120032198	gained_in_alt
+18930741	A	T	alt	0	0	.	0	2	2	2	2	LOC120032198	
+18931285	A	G	alt	0	0	0	0	2	2	2	2	LOC120032198	
+18931523	A	T	alt	0	0	0	0	2	2	2	2	LOC120032198	
+18931537	A	G	alt	0	0	0	0	2	2	2	2	LOC120032198	gained_in_alt
+18931784	G	T	alt	0	0	0	0	2	2	2	2	LOC120032198	lost_in_alt
+18932286	G	T	alt	0	0	0	0	2	2	2	2	LOC120032198	
+18932629	C	A	alt	0	0	0	0	2	2	2	2	LOC120032198	lost_in_alt
+18934306	T	A	alt	0	0	0	0	2	2	2	2	LOC120032198	
+18934444	A	G	alt	0	0	0	0	2	2	2	2	LOC120032198	gained_in_alt
+18934904	C	G	alt	0	0	0	0	2	2	2	2	LOC120032198	
+18935966	T	G	alt	0	0	0	0	2	2	2	2		gained_in_alt
+18936133	T	G	alt	0	0	0	0	2	2	2	2		
+18936364	A	T	alt	0	0	0	0	2	2	2	2		
+18938615	T	C	alt	0	0	0	0	2	2	2	2		
+18938814	T	C	alt	0	0	0	0	2	2	2	2		
+18938816	A	C	alt	0	0	0	0	.	.	2	2		
+18938820	A	C	alt	0	0	0	0	2	.	2	2		
+18938822	T	C	alt	0	0	0	0	2	2	2	2		
+18938915	C	A	alt	0	0	0	0	2	2	2	2		
+18938983	T	A	alt	0	0	0	0	2	2	2	2		
+18939269	A	C	alt	0	0	0	0	2	2	2	2		
+18939417	T	A	alt	0	0	0	0	2	2	2	2		
+18939429	A	G	alt	0	0	0	0	.	2	2	2		
+18939436	G	T	alt	0	0	0	0	2	2	2	2		
+18939493	A	G	alt	0	0	0	0	2	2	2	2		
+18939707	A	T	alt	0	0	0	0	2	2	2	2		
+18939708	G	A	alt	0	0	0	0	2	2	2	2		
+18939717	C	A	alt	0	0	0	0	2	2	2	2		lost_in_alt
+18939736	G	A	alt	0	0	0	0	2	2	2	2		
+18939834	T	G	alt	0	0	0	0	2	.	2	2		
+18939871	A	C	alt	0	0	0	0	2	.	2	2		
+18939885	T	C	alt	0	0	0	0	2	.	2	2		gained_in_alt
+18939985	T	G	alt	0	0	0	0	2	.	2	2		
+18939990	T	A	alt	0	0	0	0	2	.	2	2		
+18940025	G	A	alt	0	0	0	.	2	2	2	2		
+18940109	T	A	alt	0	0	0	.	2	2	2	2		
+18940215	T	A	alt	0	0	0	.	2	2	2	2		
+18940315	C	A	alt	0	0	0	.	2	.	2	2		
+18940413	G	T	alt	0	0	0	0	2	2	2	2		
+18940466	G	C	alt	0	0	0	.	2	.	2	2		
+18940516	G	C	alt	0	0	0	.	2	.	2	2		
+18940557	A	G	alt	0	0	0	.	2	.	2	2		
+18940621	T	A	alt	0	0	0	0	2	.	2	2		
+18940671	T	C	alt	0	0	0	0	2	.	2	2		
+18940735	G	A	alt	0	0	0	0	2	.	2	2		
+18940750	C	T	alt	0	0	0	0	2	2	2	2		
+18940775	A	G	alt	0	0	0	0	2	.	2	2		gained_in_alt
+18940863	G	A	alt	0	0	0	0	2	.	2	2		
+18940906	T	C	alt	0	0	0	0	2	2	2	2		
+18941088	T	C	alt	0	0	0	0	2	.	2	2		
+18941127	G	T	alt	0	0	0	0	2	.	2	2		lost_in_alt
+18941153	G	C	alt	0	0	0	0	2	.	2	2		gained_in_alt
+18941178	A	G	alt	0	0	0	0	2	.	2	2		gained_in_alt
+18941358	A	G	alt	0	.	0	0	2	.	2	2		
+18941360	T	C	alt	0	.	0	0	2	.	2	2		
+18941367	G	A	alt	0	.	0	0	2	.	2	2		lost_in_alt
+18941443	G	C	alt	0	.	0	0	2	.	2	2		
+18941515	A	T	alt	0	.	0	0	2	.	2	2		
+18941559	A	G	alt	0	.	0	0	2	.	2	2		gained_in_alt
+18941586	G	T	alt	0	.	0	0	2	.	2	2		
+18941601	T	C	alt	0	.	0	0	2	.	2	2		
+18941646	A	G	alt	0	.	0	0	2	.	2	2		gained_in_alt
+18941663	A	C	alt	0	.	0	0	2	.	2	2		
+18941681	T	G	alt	0	.	0	0	2	.	2	2		
+18941779	G	A	alt	0	.	0	0	2	.	2	2		lost_in_alt
+18941795	C	T	alt	0	.	0	0	2	.	2	2		
+18941804	C	T	alt	.	.	0	0	2	.	2	2		
+18941903	G	A	alt	0	.	0	0	2	.	2	2		
+18941944	G	A	alt	0	.	0	0	2	.	2	2		
+18941981	C	G	alt	0	.	0	0	2	.	2	2		
+18942026	C	A	alt	0	.	0	0	2	.	2	2		
+18942228	G	A	alt	0	.	0	0	2	.	2	2		
+18942319	A	T	alt	0	.	0	0	2	.	2	2		
+18942462	A	T	alt	0	.	0	0	2	.	2	2		
+18942518	T	C	alt	0	.	0	0	2	.	2	2		gained_in_alt
+18942552	A	C	alt	0	.	0	.	2	.	2	2		
+18942600	A	C	alt	0	.	0	.	2	.	2	2		
+18942681	C	T	alt	0	.	0	.	2	.	2	2		
+18942711	G	A	alt	0	.	0	.	2	.	2	2		
+18942780	T	G	alt	0	.	.	.	2	.	2	2		
+18942924	T	C	alt	0	.	.	.	2	.	2	2		gained_in_alt
+18943017	G	A	alt	0	0	.	.	2	.	2	2		
+18943122	A	G	alt	0	0	.	.	2	.	.	2		
+18945853	T	C	alt	0	0	.	0	2	2	.	2		
+18945892	A	C	alt	0	0	.	0	2	2	.	2		
+18946091	A	G	alt	0	0	.	0	2	2	.	2		
+18946096	T	C	alt	0	0	.	0	2	2	.	2		gained_in_alt
+18946179	T	G	alt	0	0	.	0	2	2	.	2		gained_in_alt
+18946180	T	A	alt	0	0	.	0	2	2	.	2		
+18946185	C	T	alt	0	0	.	0	2	2	.	2		
+18946187	A	C	alt	0	0	.	0	2	2	.	2		
+18946211	C	A	alt	0	0	.	0	2	2	.	2		
+18946399	T	G	alt	0	0	.	0	2	2	.	2		
+18946408	T	C	alt	0	0	.	0	2	2	.	2		
+18946454	A	T	alt	0	0	.	0	2	2	.	2		
+18946501	A	T	alt	0	0	.	0	2	2	.	2		
+18946688	A	T	alt	0	0	.	0	2	2	.	2		
+18946747	G	C	alt	0	0	.	0	2	2	.	2		
+18946919	G	T	alt	0	0	.	0	2	2	.	2		
+18946922	C	A	alt	0	0	.	0	2	2	.	2		
+18946930	C	A	alt	0	0	.	0	2	2	.	2		lost_in_alt
+18946949	A	C	alt	0	0	.	0	2	2	.	2		
+18946969	T	A	alt	0	0	.	0	2	.	.	2		
+18947405	A	C	alt	0	.	.	0	2	2	.	2		
+18947470	G	T	alt	0	.	.	0	2	2	2	2		
+18947619	G	T	alt	0	.	.	0	2	2	2	2		
+18947633	C	T	alt	0	.	.	0	2	2	2	2		
+18947645	G	A	alt	0	.	.	0	2	2	2	2		
+18947646	A	T	alt	0	.	.	0	2	2	2	2		
+18947740	A	G	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18947878	G	A	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18947888	C	A	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18947925	T	G	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18948144	G	A	alt	0	.	.	.	2	2	2	2		
+18948270	G	A	alt	0	.	.	0	2	2	2	2		
+18948675	G	A	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18948728	G	T	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18948788	G	C	alt	0	.	.	0	2	2	2	2		
+18948827	C	T	alt	0	.	.	0	2	.	2	2		
+18948944	G	C	alt	.	.	.	0	2	.	.	.		
+18948958	G	C	alt	0	.	.	0	.	2	.	.		
+18948970	T	C	alt	.	.	.	0	.	2	.	.		
+18948999	A	T	alt	.	.	.	0	.	.	.	.		
+18949003	A	T	alt	.	.	.	0	.	.	.	.		
+18949007	A	T	alt	0	.	.	0	.	.	0	.		
+18949011	A	T	alt	0	.	.	0	.	.	.	.		
+18949076	T	A	alt	0	.	.	0	.	.	.	.		
+18949084	T	A	alt	0	.	.	0	.	.	.	.		
+18949088	T	A	alt	0	.	.	0	2	2	2	2		
+18949092	T	A	alt	0	.	.	0	2	2	.	2		
+18949096	T	A	alt	0	.	.	0	2	2	2	2		
+18949100	T	A	alt	0	.	.	0	2	2	2	2		
+18949104	T	A	alt	0	.	.	0	2	2	2	2		
+18949108	T	A	alt	0	.	.	0	2	2	2	2		
+18949112	T	A	alt	0	.	.	0	2	2	2	2		
+18949116	T	A	alt	0	.	.	0	2	2	2	2		
+18949120	T	A	alt	0	.	.	0	2	2	2	2		
+18949124	T	A	alt	0	.	.	0	2	2	2	2		
+18949128	T	A	alt	0	.	.	0	2	2	2	2		
+18949132	T	A	alt	0	.	.	0	2	2	2	2		
+18949136	T	A	alt	0	.	.	0	2	2	2	2		
+18949140	T	A	alt	0	.	.	0	2	2	.	2		
+18949144	T	A	alt	0	.	.	0	2	2	.	2		
+18949148	T	A	alt	0	.	.	0	2	2	.	2		
+18949152	T	A	alt	0	.	.	0	2	2	.	2		
+18949156	T	A	alt	0	.	.	0	2	2	2	2		
+18949160	T	A	alt	0	.	.	.	2	2	2	2		
+18949199	T	C	alt	0	.	.	0	2	2	2	2		
+18949413	T	C	alt	0	.	.	0	2	2	2	2		
+18949457	G	A	alt	0	.	.	0	2	2	2	2		
+18949477	T	C	alt	0	.	.	0	2	2	2	2		
+18949480	G	A	alt	0	.	.	0	2	2	2	2		
+18949761	A	T	alt	0	.	.	0	2	2	2	2		
+18949781	C	A	alt	0	.	.	0	2	2	2	2		
+18949784	T	A	alt	0	.	.	0	2	2	2	2		
+18949803	T	A	alt	0	.	.	0	2	2	2	2		
+18949813	C	A	alt	0	.	.	0	2	2	2	2		
+18949829	G	T	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18949868	A	C	alt	0	.	.	0	2	2	2	2		
+18949892	C	T	alt	0	.	.	0	2	2	2	2		
+18950094	C	T	alt	0	.	.	0	2	2	2	2		
+18950098	A	G	alt	0	.	.	0	2	2	2	2		
+18950111	A	T	alt	0	.	.	0	2	2	2	2		
+18950197	A	G	alt	0	.	.	0	2	2	2	2		
+18950563	G	T	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18950571	C	T	alt	0	.	.	0	2	2	2	2		
+18950689	G	T	alt	0	.	.	0	2	2	2	2		
+18950864	G	C	alt	0	.	.	0	2	2	2	2		lost_in_alt
+18950878	G	A	alt	0	.	.	0	2	2	2	2		
+18950888	A	C	alt	0	.	.	0	2	2	2	2		gained_in_alt
+18950895	T	C	alt	0	.	.	0	2	2	2	2		
+18951030	G	A	alt	0	.	.	0	2	2	2	2		
+18951044	A	C	alt	0	.	.	0	2	2	2	2		
+18951134	G	A	alt	0	.	.	0	2	2	2	2		
+18951149	C	G	alt	0	.	.	0	2	2	2	2		
+18951180	A	T	alt	0	.	.	0	2	2	2	2		
+18951198	C	T	alt	0	.	.	0	2	2	2	2		
+18951199	T	A	alt	0	.	.	0	2	2	2	2		
+18951270	A	C	alt	0	.	.	0	2	2	2	2		
+18951392	T	A	alt	0	.	.	0	2	2	2	2		
+18951421	A	G	alt	0	.	.	0	2	2	2	2		
+18951713	T	A	alt	0	.	.	0	2	2	2	2		
+18951830	G	A	alt	0	.	.	0	2	2	2	2		
+18954538	T	G	alt	0	.	0	0	2	2	2	2	IGF1:exon	
+18954696	G	T	alt	0	.	0	0	2	2	2	2	IGF1:exon	lost_in_alt
+18954763	G	A	alt	0	.	0	0	2	2	2	2	IGF1:exon	
+18954993	A	C	alt	0	.	0	0	2	2	2	2	IGF1:exon	
+18955065	C	G	alt	0	.	0	0	2	2	2	2	IGF1:exon	gained_in_alt
+18955414	G	T	alt	0	.	0	0	2	2	2	2	IGF1:exon	
+18955440	T	A	alt	0	.	0	0	2	2	2	2	IGF1:exon	
+18955704	A	G	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18956194	C	A	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18956480	T	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18956545	C	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18956633	T	C	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18957432	C	T	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18957827	G	T	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18958350	T	G	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18958372	C	T	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18958402	T	C	alt	0	.	0	0	2	2	2	2	IGF1:intron	gained_in_alt
+18958699	T	G	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18958970	A	G	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18958987	G	A	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18959722	G	A	alt	0	.	0	0	2	2	2	2	IGF1:intron	
+18960218	G	A	alt	0	.	.	0	2	2	2	2	IGF1:intron	
+18960226	A	G	alt	0	.	0	0	2	2	2	2	IGF1:intron	gained_in_alt
+18960774	T	C	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18960787	G	A	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18960798	A	G	alt	0	0	0	0	2	2	2	.	IGF1:intron	
+18960800	A	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18960802	T	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18960807	A	T	alt	0	0	0	0	2	.	.	2	IGF1:intron	
+18960809	A	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18961017	G	A	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18961057	A	T	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18961152	G	C	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18961336	A	C	alt	0	0	0	0	2	2	2	2	IGF1:intron	gained_in_alt
+18961423	G	A	alt	0	0	0	0	2	.	2	2	IGF1:intron	lost_in_alt
+18961642	C	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18967041	A	C	alt	0	0	0	0	2	2	2	2	IGF1:intron	gained_in_alt
+18967244	A	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18969490	C	A	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18969664	G	A	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18969975	A	G	alt	0	0	0	0	2	2	2	2	IGF1:intron	
+18971320	T	C	alt	0	0	.	0	2	2	2	2	IGF1:intron	gained_in_alt
+18971961	A	C	alt	0	.	.	0	2	2	2	2	IGF1:intron	
+18971962	C	A	alt	0	.	.	0	2	0	2	2	IGF1:intron	
+18973189	C	T	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18973190	T	C	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18973529	G	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	lost_in_alt
+18974174	G	A	alt	0	.	.	0	2	2	2	2	IGF1:intron	
+18974414	G	A	alt	0	.	.	0	2	2	2	2	IGF1:intron	lost_in_alt
+18974531	C	A	alt	0	.	.	0	2	2	2	2	IGF1:intron	
+18975445	G	A	alt	0	.	.	0	2	2	2	2	IGF1:intron	
+18976010	T	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18976412	C	T	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18976685	T	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18976694	G	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	lost_in_alt
+18976803	A	G	alt	0	0	.	0	2	2	2	2	IGF1:intron	gained_in_alt
+18977050	T	C	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18977238	T	A	alt	.	0	.	0	2	2	2	2	IGF1:intron	
+18977245	C	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18977344	A	G	alt	0	0	.	0	2	2	2	2	IGF1:intron	gained_in_alt
+18977585	T	G	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18977614	G	T	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18977813	G	T	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18977907	T	C	alt	0	0	.	0	2	2	2	2	IGF1:intron	gained_in_alt
+18978519	C	T	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18978643	G	C	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18978869	G	T	alt	0	.	.	0	2	2	2	2	IGF1:intron	
+18979149	T	A	alt	0	.	.	0	2	2	2	2	IGF1:intron	
+18979229	A	G	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18979422	G	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18979525	C	G	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18979530	G	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	
+18979546	C	A	alt	0	0	.	0	2	2	2	2	IGF1:intron	lost_in_alt
+18980229	T	C	alt	0	0	.	0	2	.	2	2	IGF1:promoter	gained_in_alt
+18980348	A	G	alt	0	0	.	0	2	.	2	2	IGF1:promoter	
+18981044	A	G	alt	0	0	.	0	2	.	2	2	IGF1:promoter	
+18981585	A	T	alt	0	0	.	0	2	2	.	2	IGF1:promoter	
+18981594	T	G	alt	0	0	.	0	2	.	.	2	IGF1:promoter	
+18981596	G	C	alt	0	0	.	0	2	.	.	2	IGF1:promoter	
+18981917	A	T	alt	0	0	.	0	.	.	.	.	IGF1:promoter	
+18982178	C	T	alt	0	0	.	0	.	.	.	.	IGF1:promoter	
+18982183	G	C	alt	0	0	.	0	.	.	.	.	IGF1:promoter	
+18982198	C	T	alt	0	0	.	0	.	.	.	.	IGF1:promoter	
+18982208	C	T	alt	0	0	.	0	.	.	.	.	IGF1:promoter	
+18982213	G	C	alt	0	0	.	0	.	.	.	.	IGF1:promoter	
+18982714	A	C	alt	0	0	.	0	.	2	2	.		
+18983093	C	T	alt	0	0	.	0	.	.	.	.		
+18983148	T	C	alt	0	0	.	0	.	2	.	2		
+18983342	T	A	alt	0	0	.	0	.	.	2	.		
+18983343	C	G	alt	0	0	.	0	.	0	2	0		
+18983631	G	T	alt	0	0	.	0	.	.	2	.		lost_in_alt
+18984231	G	T	alt	0	0	.	0	.	2	2	.		
+18984391	C	T	alt	0	0	.	0	.	2	2	.		
+18986882	T	G	alt	0	0	.	0	.	2	2	.		gained_in_alt
+18986914	A	G	alt	0	0	.	0	2	2	2	.		
+18987391	A	G	alt	0	.	.	0	.	2	2	.		
+18987577	G	T	alt	0	.	.	0	.	2	2	.		
+18987608	G	T	alt	0	.	.	0	.	2	2	.		
+18987654	C	T	alt	0	.	.	0	.	2	2	.		
+18987814	G	C	alt	0	.	.	0	.	2	2	.		gained_in_alt
+18987819	A	C	alt	0	.	.	0	.	2	2	.		
+18987830	C	A	alt	0	.	.	0	.	2	2	.		
+18987893	A	T	alt	0	.	.	0	.	2	2	.		
+18987905	G	T	alt	0	.	.	0	2	2	2	2	LOC120032217	lost_in_alt
+18988174	T	C	alt	0	.	.	0	.	2	2	2	LOC120032217	
+18988836	C	T	alt	0	.	.	.	2	2	2	2	LOC120032217	
+18989060	T	G	alt	0	.	.	.	2	2	2	2	LOC120032217	
+18989602	A	G	alt	0	.	.	.	2	2	2	2	LOC120032217	gained_in_alt
+18989671	T	A	alt	0	.	.	.	2	2	2	2	LOC120032217	
+18989800	A	G	alt	0	.	.	.	2	2	2	2	LOC120032217	gained_in_alt
+18990041	C	T	alt	0	0	.	.	2	2	2	2	LOC120032217	
+18990168	G	A	alt	0	0	.	.	2	2	2	2	LOC120032217	lost_in_alt
+18990229	G	A	alt	0	0	.	.	2	2	2	2	LOC120032217	
+18990407	G	T	alt	0	0	.	.	2	2	2	2	LOC120032217	
+18990467	A	T	alt	0	0	.	.	2	2	2	2	LOC120032217	
+18990512	T	G	alt	0	0	.	.	2	2	2	2	LOC120032217	
+18990540	C	T	alt	0	0	.	.	2	2	2	2	LOC120032217	
+18990917	C	A	alt	0	0	.	.	2	2	2	2	LOC120032217	lost_in_alt
+18990974	C	T	alt	0	0	.	.	2	2	2	2	LOC120032217	
+18991462	A	T	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18991886	T	C	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18991927	C	T	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18991993	T	C	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18992355	T	G	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18992374	T	C	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18992411	T	C	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18992913	G	T	alt	0	0	.	0	2	2	2	2	LOC120032217	lost_in_alt
+18993975	C	T	alt	0	0	.	0	2	2	2	2	LOC120032217	
+18994829	C	T	alt	0	0	.	.	2	2	2	2		
+18995233	A	G	alt	0	0	.	.	2	2	2	2		
+18995515	T	G	alt	0	0	.	.	2	2	2	2		
+18996176	A	C	alt	0	0	.	.	2	2	2	2		
+18996640	G	T	alt	0	0	.	.	2	2	2	2		
+18997143	A	C	alt	0	0	.	.	2	2	2	2		
+18997375	T	C	alt	0	0	.	.	2	2	2	2		
+18997378	G	A	alt	0	0	.	.	2	2	2	2		lost_in_alt
+18998416	A	C	alt	0	0	.	.	2	2	2	2		
+18998615	T	C	alt	0	0	.	.	2	2	2	2		
+18999184	C	T	alt	0	0	.	0	2	2	2	2		
+18999507	G	T	alt	0	0	.	0	2	2	2	2		
+19000031	T	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19000144	C	G	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19000328	C	A	alt	0	0	.	0	2	2	2	2		
+19000561	C	A	alt	0	0	.	0	2	2	2	2		
+19000981	A	T	alt	0	0	.	0	2	2	2	2		
+19001047	T	A	alt	0	0	.	0	2	2	2	2		
+19001048	T	A	alt	0	0	.	0	2	2	2	2		
+19001049	C	A	alt	0	0	.	0	2	2	2	2		
+19001245	A	G	alt	0	0	.	0	2	2	2	2		
+19001487	T	C	alt	0	0	.	0	2	2	2	2		
+19002511	A	G	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19002694	T	G	alt	0	0	.	0	2	2	2	2		
+19002979	G	A	alt	0	0	.	0	2	2	2	2		
+19003549	T	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19003550	G	T	alt	0	0	.	0	2	2	2	2		
+19003874	C	A	alt	0	0	.	0	2	2	2	2		
+19004610	G	A	alt	0	0	0	0	2	2	2	2		lost_in_alt
+19005213	C	G	alt	0	0	0	0	2	.	2	2		
+19005242	A	G	alt	0	0	0	0	.	.	2	2		gained_in_alt
+19007507	C	A	alt	.	0	0	.	.	.	.	2		
+19008860	T	A	alt	0	0	0	0	.	2	2	.		
+19008941	G	T	alt	0	0	0	0	.	2	2	.		
+19009398	T	C	alt	0	0	0	0	.	2	2	.		
+19009562	G	A	alt	0	0	0	0	.	2	2	.		
+19009839	T	G	alt	0	0	0	0	.	2	2	.		
+19010237	T	G	alt	0	0	0	0	.	2	2	.		
+19010355	C	A	alt	0	0	0	0	2	2	2	2		
+19011228	T	G	alt	0	0	0	0	2	2	2	2		
+19011236	C	T	alt	0	0	0	.	2	2	2	2		
+19012067	G	C	alt	0	0	0	0	2	2	2	2		gained_in_alt
+19012453	A	T	alt	0	0	0	0	2	.	2	2		
+19013197	T	C	alt	0	0	0	0	2	2	2	2		
+19013737	G	T	alt	0	0	0	0	2	2	2	2		lost_in_alt
+19013752	A	G	alt	0	0	0	0	2	2	2	2		
+19015514	G	A	alt	0	0	0	0	2	2	2	2		
+19020123	A	G	alt	0	0	0	0	2	2	2	2		gained_in_alt
+19020671	C	A	alt	0	0	0	0	2	2	2	2	LOC120032011	
+19021880	A	C	alt	0	0	0	0	2	2	2	2	LOC120032011	
+19022848	T	G	alt	0	0	0	0	2	2	2	2	LOC120032011	
+19023332	T	C	alt	0	0	0	0	2	2	2	2	LOC120032011	gained_in_alt
+19024026	A	G	alt	0	.	0	0	2	2	2	2	LOC120032011	
+19025013	G	A	alt	0	.	0	0	2	2	2	2		
+19025652	G	A	alt	0	0	0	0	2	2	2	2		
+19025658	C	G	alt	0	0	0	0	2	2	2	2		gained_in_alt
+19025711	A	G	alt	0	0	0	0	2	2	2	2		
+19025773	T	A	alt	0	0	0	0	2	2	2	2		
+19026156	C	T	alt	0	0	0	0	2	2	2	2		
+19026560	T	A	alt	0	0	0	0	2	2	2	2	LOC120032069	
+19026571	C	T	alt	0	0	0	0	2	2	2	2	LOC120032069	
+19027102	G	T	alt	0	.	0	0	2	2	2	2	LOC120032069	
+19027104	A	C	alt	0	.	0	0	2	2	2	2	LOC120032069	
+19027789	C	T	alt	.	.	0	0	2	2	2	2	LOC120032069	lost_in_alt
+19028259	T	C	alt	0	.	.	0	2	2	2	2	LOC120032069	
+19028568	A	C	alt	0	.	.	0	2	2	2	2	LOC120032069	
+19029360	A	T	alt	0	.	.	0	.	2	2	2	LOC120032069	
+19030432	G	A	alt	0	.	.	0	.	2	2	2	LOC120032069	
+19030434	G	T	alt	0	.	.	0	.	2	2	2	LOC120032069	lost_in_alt
+19030437	G	A	alt	0	.	.	0	.	2	2	2	LOC120032069	
+19030438	T	G	alt	.	.	.	.	.	2	2	2	LOC120032069	
+19030444	G	T	alt	0	.	.	0	.	2	2	2	LOC120032069	
+19031532	A	G	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19031551	A	G	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19031557	G	A	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19031563	A	C	alt	.	.	.	0	.	.	.	.	LOC120032069	gained_in_alt
+19031627	C	T	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19031638	A	G	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19031675	G	A	alt	.	.	.	0	.	.	.	.	LOC120032069	lost_in_alt
+19031679	G	A	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19031683	A	G	alt	.	.	.	0	.	.	0	.	LOC120032069	
+19031691	T	A	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19031701	C	T	alt	.	.	.	0	.	.	.	.	LOC120032069	
+19035187	C	A	alt	.	0	.	0	.	2	2	2	LOC120032069	
+19050672	A	T	ref	0	.	.	0	2	2	2	2	LOC120032070	
+19052756	A	T	ref	0	0	.	0	2	.	.	2	LOC120032070	
+19056221	C	G	ref	0	0	.	0	2	2	2	2	LOC120032070	
+19059531	A	C	ref	0	0	0	0	2	2	2	2	LOC120032070	gained_in_alt
+19059789	T	G	ref	0	0	0	0	2	2	2	2	LOC120032070	
+19063579	G	C	alt	0	0	.	0	2	2	2	2	LOC120031973	
+19063639	A	T	alt	0	0	.	0	2	2	2	2	LOC120031973	
+19063641	T	G	ref	0	0	.	0	2	2	2	2	LOC120031973	
+19069514	T	C	ref	0	0	0	0	2	2	2	2	LOC120031973	gained_in_alt
+19129372	C	A	alt	0	.	.	0	.	2	2	2		
+19129374	A	G	alt	0	.	.	0	.	2	2	2		
+19130055	T	A	alt	0	0	.	0	.	2	2	2		
+19131468	A	C	alt	.	.	.	0	.	2	2	2		
+19165960	G	A	alt	0	.	0	0	1	.	.	2	LOC120032078	lost_in_alt
+19167665	C	T	alt	0	0	.	0	.	.	2	.	LOC120032078	lost_in_alt
+19193111	A	G	alt	0	0	0	0	2	.	2	2	LOC120032079	
+19195555	G	T	alt	0	0	0	0	1	2	2	2	LOC120032079	
+19199927	T	A	alt	0	0	.	0	2	2	2	2		
+19199928	C	A	alt	0	0	.	0	2	2	2	2		
+19199931	G	A	alt	0	0	.	0	2	2	2	2		
+19199932	T	C	alt	0	0	.	0	2	2	2	2		
+19199935	T	G	alt	0	0	.	0	2	2	2	2		
+19199936	T	A	alt	0	0	.	0	2	2	2	2		
+19201489	T	A	alt	0	0	.	0	2	2	2	2		
+19201490	C	A	alt	0	0	.	0	2	2	2	2		
+19201491	A	G	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19201493	A	T	alt	0	0	.	0	2	2	2	2		
+19205053	G	A	alt	0	.	.	0	1	2	2	2	LOC120032080	
+19415412	T	G	alt	0	0	.	0	1	2	2	2	LOC120032083	
+19424641	G	A	alt	0	0	.	.	1	2	2	2	LOC120032083	lost_in_alt
+19434401	C	T	alt	0	0	0	0	1	2	2	2		
+19571871	T	G	alt	0	0	.	0	1	2	2	2		
+19576063	G	T	alt	0	.	.	0	1	2	2	2		
+19576812	C	T	alt	0	.	.	0	1	2	2	2		
+19577019	G	T	alt	.	.	.	0	2	.	2	2		
+19578783	G	T	alt	.	.	.	0	2	.	2	2		
+19587824	T	C	alt	0	0	.	0	1	2	2	2		
+19588744	C	T	alt	0	0	.	0	1	2	2	2		lost_in_alt
+19674406	A	T	alt	.	0	.	0	.	.	.	.		
+19674419	A	C	alt	.	0	.	0	.	.	.	.		
+19674424	A	T	alt	.	0	.	0	2	.	2	.		
+19674481	G	T	alt	.	0	.	0	.	.	.	.		
+19674491	A	C	alt	.	0	.	0	.	.	.	.		
+19674531	A	G	alt	.	0	.	0	.	.	.	.		
+19674635	A	C	alt	1	0	.	0	.	2	.	2		
+19674639	A	G	alt	.	0	.	0	.	2	.	2		
+19674757	G	T	alt	.	0	.	0	.	.	.	.		
+19675139	A	C	alt	.	0	.	0	.	.	.	.		
+19675189	G	T	alt	1	0	.	0	2	.	.	.		
+19675390	G	C	alt	.	0	.	0	.	.	.	.		lost_in_alt
+19675463	A	T	alt	.	0	.	0	2	.	.	.		
+19675477	G	T	alt	.	0	.	0	.	.	.	.		
+19675492	T	A	alt	.	0	.	0	.	.	.	.		
+19687670	T	A	alt	0	0	.	0	2	.	2	2		
+19692636	G	T	alt	.	0	.	0	.	.	2	2		
+19692706	T	G	ref	0	0	.	0	.	2	2	2		
+19692707	A	G	ref	.	.	.	0	.	2	2	2		
+19692708	G	T	ref	.	0	.	0	.	2	2	2		
+19692808	T	C	alt	.	.	.	0	2	2	2	2		gained_in_alt
+19692812	C	T	alt	.	0	.	0	1	2	2	2		lost_in_alt
+19693051	C	T	alt	.	0	.	0	2	2	2	.		
+19693412	G	A	alt	.	0	.	0	.	2	2	2		lost_in_alt
+19705734	G	T	alt	0	.	0	0	1	2	2	2		
+19711149	T	A	alt	0	0	0	0	2	2	2	2		
+19718174	A	T	alt	.	0	.	0	2	2	2	2		
+19724062	G	T	alt	0	0	0	0	2	2	.	.		
+19724077	G	A	alt	0	0	0	0	2	2	.	.		
+19724078	T	A	alt	0	0	0	0	2	2	.	.		
+19724084	T	A	alt	0	0	0	0	2	.	.	.		
+19724342	G	T	alt	0	0	0	0	.	.	.	.		
+19724586	G	A	alt	0	0	0	0	.	2	.	.		
+19724596	A	G	alt	0	0	0	0	2	2	.	.		
+19732871	G	C	alt	0	.	.	0	2	.	.	.		
+19739073	A	G	alt	.	0	.	0	2	.	.	2		
+19739096	G	A	alt	0	0	0	0	.	.	.	.		
+19739253	G	T	alt	0	0	0	0	.	.	.	2		
+19752610	G	C	alt	0	0	.	0	2	2	2	2		
+19753934	G	T	alt	0	0	0	0	1	2	2	2		
+19757649	A	G	alt	0	0	0	0	2	2	2	2		gained_in_alt
+19759704	A	T	alt	0	0	.	0	2	2	2	2		
+19761207	A	G	alt	0	0	.	0	.	2	2	2		gained_in_alt
+19761468	T	A	alt	0	0	.	0	.	2	2	2		
+19761734	C	T	alt	0	0	.	0	.	2	2	2		
+19761812	C	T	alt	0	0	.	0	.	2	2	2		
+19762121	T	C	alt	0	0	.	0	.	2	2	2		
+19762418	T	C	alt	0	0	.	0	1	2	2	2		
+19762421	A	G	alt	0	0	.	0	2	2	2	2		
+19762920	G	A	alt	0	0	.	0	.	2	2	2		
+19763101	G	A	alt	0	0	.	0	1	2	2	2		lost_in_alt
+19763327	G	C	alt	0	0	.	0	.	2	2	2		
+19765063	A	G	alt	0	0	.	0	.	2	2	2		
+19766784	A	C	alt	0	0	.	0	2	2	2	2		
+19766785	T	A	alt	0	0	.	0	2	2	2	2		
+19766786	A	G	alt	0	0	.	0	2	2	2	.		
+19767808	T	A	alt	0	0	.	0	2	2	2	2		
+19767815	A	T	alt	0	0	.	0	2	2	2	2		
+19767860	A	G	alt	0	0	.	0	2	2	2	2		
+19767891	G	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19768106	A	T	alt	.	0	.	0	2	2	2	2		
+19768268	C	T	alt	0	0	.	0	.	2	2	2		
+19768644	A	G	alt	0	.	.	0	.	.	2	2		
+19769120	G	T	alt	0	.	.	0	.	2	2	2		
+19769198	C	A	alt	0	.	.	0	.	2	2	2		
+19769322	G	A	alt	0	.	.	0	.	2	2	2		
+19804584	A	G	alt	0	0	.	0	2	.	2	2		
+19804732	T	A	alt	0	0	.	0	2	.	2	2		
+19805361	G	A	alt	0	0	0	0	2	2	2	2		
+19805501	C	G	alt	0	0	0	0	2	2	2	2		
+19805533	T	A	alt	0	0	0	0	2	2	2	2		
+19805616	G	A	alt	0	0	0	0	2	2	2	2		
+19806298	T	C	alt	0	0	0	0	2	2	2	2		gained_in_alt
+19806539	T	A	alt	0	0	0	0	2	2	2	2		
+19806546	A	T	alt	0	0	0	0	2	2	2	2		
+19807832	A	C	alt	0	0	0	0	2	2	2	2		
+19809020	G	T	alt	0	.	0	.	2	2	2	.		
+19809762	T	C	alt	0	.	0	0	2	2	2	.		
+19811253	T	C	alt	0	0	0	0	2	2	2	.		
+19813840	C	A	alt	0	0	0	0	1	2	2	2		
+19814257	G	T	alt	0	0	0	0	2	.	2	2		
+19814270	T	C	alt	0	0	0	0	2	.	2	2		gained_in_alt
+19814659	T	G	alt	0	0	0	0	2	.	2	2		
+19814778	G	T	alt	0	0	0	0	2	2	2	2		
+19814955	A	G	alt	0	0	0	0	2	2	2	2		
+19814970	G	T	alt	0	0	0	0	2	2	2	2		
+19814992	A	G	alt	0	0	0	0	2	.	2	2		
+19814995	G	A	alt	0	0	0	0	2	.	2	2		lost_in_alt
+19815004	G	A	alt	0	0	0	0	2	.	2	2		
+19815010	T	C	alt	0	0	0	0	2	.	2	2		gained_in_alt
+19815082	C	T	alt	0	0	0	0	2	.	2	2		
+19815111	A	C	alt	0	0	0	0	2	2	2	2		
+19815201	T	C	alt	0	0	0	0	2	.	2	2		
+19815216	A	G	alt	.	0	0	0	2	.	2	2		
+19815511	G	A	alt	0	0	0	0	2	.	2	2		
+19815552	C	A	alt	0	0	0	0	2	2	2	2		
+19815762	T	G	alt	0	0	0	0	2	2	2	2		gained_in_alt
+19815808	G	A	alt	0	0	0	0	2	2	2	2		lost_in_alt
+19815832	T	A	alt	.	0	0	0	2	.	2	2		
+19815882	C	A	alt	0	0	0	0	2	.	2	2		
+19815886	A	G	alt	0	0	0	0	2	.	2	2		
+19815896	C	T	alt	0	0	0	0	2	.	2	2		
+19815907	A	G	alt	0	0	0	0	2	.	2	2		
+19815936	C	A	alt	0	0	0	0	2	.	2	2		
+19815969	C	G	alt	0	0	0	0	2	.	2	2		
+19816024	A	G	alt	0	0	0	0	2	.	2	2		
+19816028	G	C	alt	0	0	0	0	2	.	2	2		
+19816077	G	A	alt	0	0	0	0	2	.	2	2		
+19816152	C	T	alt	0	0	0	0	2	.	2	2		
+19816256	A	G	alt	0	0	0	0	2	.	2	2		gained_in_alt
+19816274	C	T	alt	0	0	0	0	2	.	2	2		
+19816299	T	G	alt	0	0	0	0	2	.	2	2		gained_in_alt
+19816342	A	T	alt	0	0	0	0	2	2	2	2		
+19816344	C	G	alt	0	0	0	0	2	.	2	2		
+19816656	A	G	alt	0	0	0	0	2	.	2	2		
+19816722	A	G	alt	0	0	0	0	2	.	2	2		gained_in_alt
+19816935	G	T	alt	0	.	0	0	2	2	2	2		
+19817082	G	T	alt	0	0	0	0	2	.	2	2		
+19817139	G	T	alt	0	0	0	0	2	.	2	2		
+19817239	C	A	alt	0	0	0	0	2	.	2	2		
+19817317	G	C	alt	0	0	0	0	2	.	2	2		
+19817450	T	A	alt	0	0	0	0	2	.	2	2		
+19817460	C	G	alt	0	0	0	0	2	.	2	2		
+19817485	T	G	alt	0	0	0	0	2	.	2	2		
+19817546	A	G	alt	0	0	.	0	2	.	2	2		gained_in_alt
+19817574	T	G	alt	0	0	.	0	2	.	2	2		
+19817644	T	G	alt	0	0	.	0	2	.	2	2		
+19817747	A	G	alt	0	.	.	0	2	.	2	2		
+19817758	A	C	alt	0	.	.	0	2	.	2	2		
+19817962	G	A	alt	0	.	.	0	2	.	2	2		lost_in_alt
+19818282	A	T	alt	0	.	.	0	2	.	2	2		
+19818290	T	G	alt	0	.	.	0	2	.	2	2		
+19818291	G	T	alt	0	.	.	0	2	.	2	2		
+19818292	C	T	alt	0	.	.	0	2	0	2	2		
+19818608	C	T	alt	0	.	.	0	2	.	2	2		
+19818647	G	A	alt	0	.	0	0	2	.	2	2		
+19818684	T	G	alt	0	.	0	0	2	.	2	2		gained_in_alt
+19818925	G	T	alt	0	.	0	0	2	.	2	2		
+19819015	T	A	alt	0	.	.	0	2	.	2	2		
+19819024	A	G	alt	0	.	.	0	2	.	2	2		
+19819104	G	A	alt	0	.	.	0	2	.	2	2		
+19819191	A	T	alt	0	.	.	0	2	.	2	2		
+19819270	C	G	alt	0	.	.	0	2	.	2	2		
+19819289	T	G	alt	0	.	.	0	2	.	2	2		
+19819298	T	A	alt	0	.	.	0	2	.	2	2		
+19819315	T	G	alt	0	.	.	0	2	.	2	2		
+19819323	T	C	alt	0	.	.	0	2	.	2	2		gained_in_alt
+19819364	A	G	alt	0	.	.	0	2	.	2	2		
+19819491	G	A	alt	0	.	.	0	2	.	2	2		lost_in_alt
+19819579	C	T	alt	0	.	.	0	2	.	2	2		lost_in_alt
+19819590	C	T	alt	0	.	.	0	2	.	2	2		lost_in_alt
+19819664	G	C	alt	0	.	.	0	2	.	2	2		
+19819670	A	T	alt	0	.	.	0	2	.	2	2		
+19819704	T	G	alt	0	.	.	0	2	.	2	2		
+19819755	C	A	alt	0	.	.	0	2	.	2	2		lost_in_alt
+19819861	C	T	alt	0	.	.	0	2	.	2	2		
+19820017	T	C	alt	0	.	.	0	2	.	2	2		
+19820191	G	C	alt	0	.	.	0	2	.	2	2		
+19820205	C	T	alt	0	.	.	0	2	.	2	2		
+19820329	G	T	alt	0	.	.	0	2	2	2	2		
+19820450	A	T	alt	0	.	.	0	2	2	2	2		
+19820454	T	A	alt	0	.	.	0	2	2	2	2		
+19820459	T	C	alt	0	.	.	0	2	2	2	2		
+19820514	A	G	alt	0	.	.	0	2	2	2	2		
+19820665	A	T	alt	0	0	.	0	2	2	2	2		
+19820675	A	T	alt	0	.	.	0	2	2	2	2		
+19820710	A	G	alt	0	0	.	0	2	2	2	2		
+19820764	A	G	alt	0	0	.	0	2	2	2	2		
+19820775	G	A	alt	0	0	.	0	2	2	2	2		
+19820867	G	A	alt	0	0	.	0	2	2	2	2		
+19821204	T	C	alt	0	0	.	0	2	2	2	2		
+19821232	G	A	alt	0	0	.	0	2	2	2	2		
+19821235	G	T	alt	0	0	.	0	2	2	2	2		
+19821258	G	A	alt	0	0	.	0	2	2	2	2		
+19821285	G	C	alt	0	0	.	0	2	2	2	2		lost_in_alt
+19821304	C	T	alt	0	0	.	0	2	2	2	2		
+19821308	A	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19821488	T	A	alt	0	0	.	0	2	2	2	2		
+19821819	G	T	alt	0	0	0	0	2	2	2	2		
+19821851	A	T	alt	0	0	.	0	2	2	2	2		
+19821964	A	G	alt	0	0	.	0	2	2	2	2		
+19822060	A	G	alt	0	0	.	0	2	2	2	2		
+19822228	A	C	alt	0	0	.	0	2	2	2	2		
+19822231	G	C	alt	0	0	.	0	2	2	2	2		
+19822252	C	T	alt	0	0	.	0	2	2	2	2		
+19822307	A	G	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19822331	A	G	alt	0	0	.	0	2	2	2	2		
+19822416	T	A	alt	0	0	.	0	2	2	2	2		
+19822429	G	C	alt	0	0	.	0	2	2	2	2		
+19822435	G	T	alt	0	0	.	0	2	2	2	2		
+19822495	A	G	alt	0	0	.	0	2	2	2	2		
+19822542	G	A	alt	0	0	.	0	2	2	2	2		lost_in_alt
+19822565	C	G	alt	0	0	.	0	2	2	2	2		
+19822654	T	C	alt	0	0	.	0	2	2	2	2		
+19822682	A	G	alt	0	0	.	0	2	2	2	2		
+19822700	A	G	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19822711	T	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+19822757	T	A	alt	0	0	.	0	2	2	2	2		
+19822828	A	C	alt	0	0	0	0	2	2	2	2		
+19822829	C	A	alt	0	0	0	0	2	2	2	2		
+19822833	T	A	alt	0	0	0	0	2	2	2	2		
+19822836	G	T	alt	0	0	0	0	2	2	2	2		
+19822981	G	C	alt	0	0	0	0	2	2	2	2		
+19823147	G	A	alt	0	0	0	0	2	2	2	2		lost_in_alt
+19823185	C	A	alt	0	0	0	0	2	2	2	2		
+19823265	A	G	alt	0	0	0	0	2	2	2	2		
+19823323	T	A	alt	0	0	0	0	2	2	2	2		
+19823336	C	T	alt	0	0	0	0	2	2	2	2		
+19823426	G	T	alt	0	0	0	0	2	2	2	2		
+19823606	C	A	alt	0	0	0	0	2	2	2	2		
+19824054	G	A	alt	0	0	0	0	2	.	2	2		lost_in_alt
+19825598	C	A	alt	0	0	0	0	.	2	2	2	LOC120032186	
+19825600	C	A	alt	0	0	0	0	.	2	2	2	LOC120032186	
+19826115	A	T	alt	0	0	0	0	.	0	.	.	LOC120032186	
+19826116	A	T	alt	0	0	0	0	.	0	.	0	LOC120032186	
+19827000	A	T	alt	0	0	0	0	.	2	2	2	LOC120032186	
+19828902	G	A	alt	0	0	0	.	2	2	2	2	LOC120032186	
+19835913	T	C	alt	0	0	0	0	2	2	2	2	LOC120032186	
+19840275	A	G	alt	0	0	.	0	2	2	2	2	LOC120032186	
+19841936	T	G	alt	0	0	.	0	2	2	2	2		
+19860162	T	G	alt	0	0	0	0	2	2	2	2		gained_in_alt
+19860592	A	G	alt	0	0	0	0	2	2	2	2		
+19860597	A	G	alt	0	0	0	0	2	2	2	2		
+19865353	A	G	alt	0	.	0	0	2	2	2	2		gained_in_alt
+19875354	G	A	alt	0	0	0	0	2	2	2	2	LOC120031949	
+19880290	T	C	alt	0	0	.	0	2	2	2	2		
+19887561	G	A	ref	0	0	.	0	2	2	2	2	LOC120031769	
+19892418	T	C	alt	0	.	0	.	1	2	2	2	LOC120031769	
+19901614	C	T	alt	0	0	0	0	1	2	2	2	LOC120031768	
+19903691	C	T	alt	0	.	0	.	2	2	2	2	LOC120031768	
+19904037	A	G	alt	0	.	0	0	2	2	2	2	LOC120031768	gained_in_alt
+19904253	C	G	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19904758	T	A	alt	.	.	0	.	2	2	2	2	LOC120031768	
+19904764	T	A	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19904788	A	G	alt	0	.	0	0	2	2	2	2	LOC120031768	gained_in_alt
+19904789	A	T	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19906341	A	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19906469	A	G	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19906494	G	T	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19906577	C	T	alt	0	0	0	0	2	2	2	2	LOC120031768	lost_in_alt
+19907205	T	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19907799	G	A	alt	0	0	0	0	2	2	2	2	LOC120031768	lost_in_alt
+19908024	A	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19909340	A	C	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909350	G	T	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909352	G	A	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909355	A	G	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909387	A	T	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909412	C	A	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909416	C	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19909427	G	A	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909452	C	T	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909454	T	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19909456	T	G	alt	0	0	0	0	.	2	2	2	LOC120031768	
+19909471	A	G	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909488	C	T	alt	0	0	0	0	.	2	2	.	LOC120031768	
+19909528	T	G	alt	0	0	0	0	.	2	2	2	LOC120031768	
+19909541	G	A	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19909554	A	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19909558	T	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19909600	G	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19910021	A	C	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19910085	T	G	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19910391	G	C	alt	0	0	.	0	1	2	2	2	LOC120031768	
+19910438	A	T	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19911438	T	C	alt	0	0	.	0	2	2	2	2	LOC120031768	gained_in_alt
+19912045	C	A	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19912046	C	A	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19912898	C	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19913271	A	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19913800	T	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19913825	T	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19913836	C	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19913873	C	A	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19915511	G	A	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19917442	G	T	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19918013	C	T	alt	0	0	.	0	2	2	2	2	LOC120031768	lost_in_alt
+19919130	C	G	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19919131	C	T	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19919135	T	A	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19919228	C	G	alt	.	0	.	0	2	2	2	2	LOC120031768	lost_in_alt
+19919814	T	C	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19920018	G	C	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19921520	A	T	alt	.	.	.	0	2	2	2	2	LOC120031768	
+19921537	T	A	alt	.	.	.	0	2	2	2	2	LOC120031768	
+19922764	C	T	alt	.	.	.	.	2	2	2	2	LOC120031768	
+19923227	G	A	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19923659	C	T	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19923885	G	A	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19925602	C	T	alt	0	0	.	0	2	2	2	2	LOC120031768	lost_in_alt
+19925617	C	A	alt	0	0	.	0	.	2	2	2	LOC120031768	
+19926687	T	G	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19926834	T	C	alt	.	0	.	0	2	2	2	2	LOC120031768	
+19926994	G	T	alt	.	0	.	0	.	2	2	2	LOC120031768	lost_in_alt
+19927685	C	T	alt	.	.	.	0	.	2	2	2	LOC120031768	lost_in_alt
+19927817	A	T	alt	.	.	.	0	.	2	2	2	LOC120031768	
+19928081	A	T	alt	.	.	.	0	.	2	2	2	LOC120031768	
+19928939	G	C	alt	.	0	.	0	.	2	2	2	LOC120031768	
+19928940	A	T	alt	.	0	.	0	.	2	2	2	LOC120031768	
+19928941	A	T	alt	.	0	.	0	.	2	2	2	LOC120031768	
+19929067	G	A	alt	0	0	.	0	.	2	2	2	LOC120031768	lost_in_alt
+19929418	G	A	alt	0	0	.	0	1	2	2	2	LOC120031768	lost_in_alt
+19930856	T	C	alt	0	0	.	0	2	.	2	2	LOC120031768	
+19930862	A	C	alt	0	0	.	0	2	.	2	2	LOC120031768	
+19931719	A	T	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19931813	T	G	alt	0	0	.	0	2	2	2	2	LOC120031768	gained_in_alt
+19932479	A	T	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19932622	A	C	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19933036	C	T	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19935239	C	A	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19936910	G	T	alt	0	.	.	.	.	2	2	2	LOC120031768	
+19936927	T	C	alt	0	.	.	.	.	2	2	2	LOC120031768	
+19936947	C	A	alt	0	.	.	.	.	2	2	2	LOC120031768	
+19937824	G	A	alt	0	.	.	0	.	2	2	2	LOC120031768	
+19938475	T	G	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19939134	A	G	alt	0	.	.	.	2	2	2	2	LOC120031768	
+19939601	A	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19941032	C	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19941287	T	C	alt	0	.	.	0	2	2	2	2	LOC120031768	gained_in_alt
+19941292	C	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19942042	T	G	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19942125	C	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19942126	A	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19943668	G	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19945126	G	A	alt	0	0	0	0	2	2	2	2	LOC120031768	lost_in_alt
+19945349	C	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19945706	A	C	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19946070	A	G	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19946298	T	G	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19946326	A	T	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19946327	T	C	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19946581	C	A	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19946632	G	T	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19948932	C	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19949321	G	A	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19949683	C	T	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19950779	T	A	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19952613	C	A	alt	0	.	.	0	2	2	2	2	LOC120031768	lost_in_alt
+19953564	T	A	alt	0	.	.	0	2	2	2	2	LOC120031768	
+19954327	G	T	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19954355	G	C	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19955051	T	G	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19955512	T	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19955800	G	T	alt	0	0	0	0	2	.	2	2	LOC120031768	
+19956061	A	C	alt	0	0	0	0	2	.	2	2	LOC120031768	
+19956233	T	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19956438	A	C	alt	0	0	.	0	2	2	2	2	LOC120031768	
+19958367	A	C	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19958651	A	G	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19959270	A	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19960703	A	G	alt	0	0	0	0	2	2	2	2	LOC120031768	gained_in_alt
+19961065	C	T	alt	0	0	0	0	2	2	2	2	LOC120031768	
+19965423	A	C	alt	0	0	0	.	2	2	2	2	LOC120031768	
+19966869	C	A	alt	0	.	0	0	2	2	2	2	LOC120031768	
+19968686	C	A	alt	0	0	0	0	2	2	2	2		
+19968810	T	C	alt	0	0	0	0	2	2	2	2		
+19970463	A	C	alt	0	0	0	0	2	2	2	2		
+19970577	G	A	alt	0	0	0	0	2	2	2	2		
+19971454	T	G	alt	0	0	0	0	2	2	2	2		
+19971809	G	A	alt	0	0	0	0	2	2	2	2		
+19971990	T	G	alt	0	0	0	.	2	2	2	2		
+19974819	G	C	alt	0	0	0	.	2	2	2	2		
+19976598	C	G	alt	0	.	0	0	2	2	2	2		
+19976860	T	C	alt	0	.	0	0	2	2	2	2		
+19976879	A	G	alt	0	.	0	0	2	2	2	2		
+19977385	C	A	alt	0	.	0	0	2	2	2	2		
+19977438	C	G	alt	0	.	0	0	2	2	2	2		
+19977577	G	T	alt	0	.	0	0	2	2	2	2		
+19977857	G	A	alt	0	.	0	0	2	2	2	2		
+19978347	G	A	alt	0	.	0	0	2	2	2	2		
+19978628	C	A	alt	0	.	0	0	2	2	2	2		
+19978681	G	A	alt	0	.	0	0	2	2	2	2		
+19978955	G	A	alt	0	.	0	0	2	2	2	2		
+19979742	C	G	alt	0	.	0	0	2	2	2	2		
+19981236	G	A	alt	0	.	.	0	2	2	2	2	LOC120032188	
+19983117	C	T	alt	0	0	.	0	2	2	2	2	LOC120032188	lost_in_alt
+19983456	A	C	alt	0	0	.	0	2	2	2	2	LOC120032188	
+19984730	A	C	alt	0	.	.	0	2	2	2	2	LOC120032188	gained_in_alt
+19985383	G	T	alt	0	.	0	0	2	2	2	2	LOC120032188	
+19985498	T	C	alt	0	.	.	0	2	2	2	2	LOC120032188	gained_in_alt
+19988274	C	T	alt	0	0	.	.	2	2	2	2	LOC120032188	lost_in_alt
+19990951	T	C	alt	0	0	.	0	2	2	2	2	LOC120032188	
+19991627	T	G	alt	0	0	0	0	2	2	2	2	LOC120032188	
+19993741	G	T	alt	0	.	0	0	2	2	2	2	LOC120032188	lost_in_alt
+19996833	C	T	alt	0	.	0	0	2	2	2	2	LOC120032188	
+20004159	T	A	alt	0	0	0	0	2	2	2	2		
+20005515	A	C	alt	0	0	0	.	2	2	2	2		
+20006745	C	T	alt	.	0	0	0	2	2	.	2		
+20007414	C	T	alt	.	0	.	.	2	2	2	2		lost_in_alt
+20007432	T	C	alt	.	0	.	.	2	2	2	2		
+20007433	A	G	alt	.	0	.	.	2	2	2	2		
+20007715	C	A	alt	.	0	.	0	2	2	2	2		lost_in_alt
+20007716	G	T	alt	.	0	.	0	2	2	2	2		lost_in_alt
+20007911	G	T	alt	.	0	.	0	2	2	2	2		
+20008195	T	C	alt	.	0	.	0	2	1	2	2		gained_in_alt
+20009801	C	A	alt	0	0	.	0	2	2	.	2		
+20010318	T	G	alt	0	0	.	0	2	2	.	2		
+20016096	T	A	alt	0	0	0	.	.	2	2	2		
+20017884	C	T	alt	0	0	.	.	.	2	2	2		
+20018729	A	G	alt	0	.	.	.	2	2	2	2		
+20020375	G	A	alt	.	.	.	0	.	2	2	2		lost_in_alt
+20020395	T	C	alt	.	.	0	0	2	2	2	2		gained_in_alt
+20021650	C	A	alt	0	0	0	0	2	2	2	2		
+20022784	C	T	alt	0	.	0	0	.	.	2	2		
+20022809	G	T	alt	0	.	0	0	.	.	2	2		
+20022812	T	C	alt	0	.	0	0	.	.	.	2		
+20023549	C	G	alt	0	0	0	0	2	.	2	2		gained_in_alt
+20026555	G	T	alt	0	.	0	.	2	2	2	2		
+20031627	C	T	alt	0	0	0	0	2	2	2	2		lost_in_alt
+20032888	T	C	alt	0	0	.	0	2	2	2	2		gained_in_alt
+20040399	T	C	alt	0	0	0	0	2	2	2	2		gained_in_alt
+20041277	C	G	alt	0	0	0	0	2	2	2	2		
+20044098	G	A	alt	0	.	0	0	2	2	2	2		lost_in_alt
+20046658	G	C	alt	0	0	0	.	2	2	2	2		gained_in_alt
+20050806	T	A	alt	0	0	0	0	2	2	2	2		
+20055353	C	A	alt	0	.	.	0	2	.	.	2		
+20058566	G	C	alt	0	.	.	0	.	.	.	2		
+20059084	C	A	alt	0	.	.	0	2	.	2	2		
+20059318	A	T	alt	0	.	.	0	2	.	2	2		
+20060006	T	G	alt	0	.	.	0	2	2	2	2		
+20060461	T	G	alt	0	.	.	0	2	2	2	2		gained_in_alt
+20062199	A	G	alt	0	.	.	0	2	2	2	.		
+20062563	G	A	alt	0	.	.	0	1	2	2	.		
+20062828	C	G	alt	0	.	0	0	2	2	2	2		
+20063151	A	C	alt	.	.	0	0	2	2	2	.		gained_in_alt
+20063153	C	G	alt	.	.	0	0	2	2	2	.		
+20063154	A	G	alt	.	.	0	0	2	2	2	.		gained_in_alt
+20063159	T	G	alt	.	.	0	0	2	2	2	2		
+20063197	C	A	alt	.	.	0	0	2	2	2	.		
+20063295	A	G	alt	.	.	0	0	2	2	2	.		
+20063358	A	G	alt	.	.	0	0	2	2	2	.		gained_in_alt
+20063361	G	A	alt	.	.	0	0	2	2	2	2		lost_in_alt
+20063486	G	A	alt	.	.	0	0	2	2	2	.		lost_in_alt
+20063553	A	G	alt	.	.	0	0	2	2	2	.		
+20064228	T	C	alt	.	0	0	0	2	2	2	2		
+20065046	T	C	alt	0	0	0	0	2	2	2	2		
+20065413	C	A	alt	0	.	0	0	2	2	2	2		lost_in_alt
+20066329	C	A	alt	0	0	0	0	2	2	2	2		
+20067121	T	C	alt	0	0	.	0	2	2	2	2		
+20067757	C	T	alt	0	0	.	0	2	2	2	2		
+20067914	T	G	alt	.	0	.	0	2	2	2	2		
+20070126	G	T	alt	.	0	.	.	2	2	2	2	LOC120032123	
+20071012	A	C	alt	0	0	.	0	2	2	2	2	LOC120032123	
+20071715	C	T	alt	0	0	.	0	2	2	2	2	LOC120032123	
+20071722	A	G	alt	0	0	.	0	2	2	2	2	LOC120032123	
+20072451	A	G	alt	0	0	.	0	2	2	2	2	LOC120032123	gained_in_alt
+20074801	C	T	alt	0	0	.	0	2	2	2	2		
+20076375	T	C	alt	0	0	.	0	2	.	2	2		gained_in_alt
+20077179	A	G	alt	0	0	.	0	2	.	2	2	LOC120032009	
+20077645	A	T	alt	0	0	.	0	2	2	2	2	LOC120032009	
+20077772	A	C	alt	0	0	.	0	2	.	2	2	LOC120032009	
+20078699	C	T	alt	0	0	.	0	2	.	2	2	LOC120032009	
+20080456	A	G	alt	0	0	.	0	2	2	2	2	LOC120032009	gained_in_alt
+20080684	G	T	alt	0	0	.	0	2	.	2	2	LOC120032009	lost_in_alt
+20081819	C	G	alt	0	0	0	0	2	.	2	.	LOC120032009	
+20081989	C	A	alt	0	0	0	0	2	.	2	.	LOC120032009	
+20082753	T	C	alt	0	0	0	0	2	2	2	.	LOC120032009	gained_in_alt
+20083254	A	C	alt	0	0	.	0	2	2	2	2	LOC120032009	
+20083359	G	A	alt	0	0	.	0	2	2	2	.	LOC120032009	
+20083437	C	T	alt	0	0	.	0	2	2	2	.	LOC120032009	
+20085072	T	A	alt	0	0	.	0	2	2	2	.	LOC120032009	
+20085677	A	G	alt	0	0	.	0	2	2	2	.	LOC120032009	
+20086294	C	T	alt	0	0	.	0	2	2	2	2	LOC120032009	
+20086383	C	G	alt	0	0	.	0	2	2	2	2	LOC120032009	lost_in_alt
+20099343	A	C	alt	0	.	.	0	2	2	2	2	LOC120032276	gained_in_alt
+20099348	T	C	alt	0	.	.	0	2	2	2	2	LOC120032276	gained_in_alt
+20099767	C	A	alt	0	.	.	0	1	2	2	2	LOC120032276	
+20104977	A	C	alt	0	.	.	0	1	.	2	2		
+20107735	G	A	alt	.	0	.	0	1	2	2	2		lost_in_alt
+20109205	C	T	alt	.	0	0	0	1	2	2	2		
+20109206	A	G	alt	.	0	0	0	1	2	2	2		gained_in_alt
+20109298	C	T	alt	.	0	0	.	1	2	2	2		
+20109516	A	T	alt	.	0	.	0	1	2	2	2		
+20110325	G	A	alt	.	0	.	0	.	2	2	2		
+20110976	A	G	alt	0	0	.	0	1	2	2	2		
+20111828	G	A	alt	0	0	.	0	1	2	2	2		lost_in_alt
+20115469	T	G	alt	0	.	.	0	1	2	2	2		
+20118424	C	A	alt	0	0	.	0	1	.	2	2		
+20121072	T	G	alt	0	0	.	.	1	2	2	2		
+20122919	T	C	alt	0	.	0	.	1	2	2	2		
+20123877	T	C	alt	0	.	.	0	1	2	2	2		gained_in_alt
+20125443	A	G	alt	0	0	.	0	1	2	2	2		
+20133696	G	T	alt	0	0	0	0	1	2	2	2		
+20136888	A	G	alt	.	0	.	0	1	2	2	2		gained_in_alt
+20146019	C	A	alt	0	.	0	0	1	2	2	2		
+20151757	A	G	alt	0	0	.	0	1	2	2	2		gained_in_alt
+20153468	T	A	alt	0	.	.	.	1	.	2	2		
+20157902	A	C	alt	0	0	.	.	1	2	2	2		
+20157908	T	C	alt	0	0	.	.	1	2	2	2		
+20158486	G	A	alt	0	.	.	.	1	2	2	2		lost_in_alt
+20160752	T	C	alt	0	.	.	.	1	2	2	2		
+20178010	G	A	alt	0	.	0	0	1	2	2	2	LOC120031753	lost_in_alt
+20199991	A	G	alt	0	0	0	.	1	2	2	2	LOC120032086	
+20200569	C	T	alt	0	0	0	0	1	2	2	2	LOC120032086	lost_in_alt
+20201475	G	C	alt	0	0	.	0	1	2	2	2	LOC120032086	
+20201557	A	G	alt	0	0	.	0	1	2	2	2	LOC120032086	gained_in_alt
+20202352	A	T	alt	0	0	.	0	1	2	2	2	LOC120032086	
+20203480	A	G	alt	0	0	.	0	1	2	2	2	LOC120032086	
+20203520	G	A	alt	0	0	.	0	1	2	2	2	LOC120032086	lost_in_alt
+20204645	T	G	alt	0	0	0	0	1	2	2	2	LOC120032086	
+20208422	T	A	alt	0	0	.	0	1	2	2	2		
+20212633	A	G	alt	.	0	.	.	.	2	.	2		
+20240340	T	C	alt	0	.	0	0	1	2	2	2		
+20260044	A	G	alt	.	0	0	0	1	2	2	2		gained_in_alt
+20273878	C	T	alt	0	0	.	0	1	2	2	2	LOC120032295	
+20274890	C	T	alt	0	0	.	0	1	2	2	2	LOC120032295	
+20275671	C	G	alt	0	0	.	0	1	2	2	2	LOC120032295	lost_in_alt
+20276047	G	A	alt	0	0	.	0	1	2	2	2	LOC120032295	
+20300035	A	C	alt	0	0	0	0	1	2	2	2	LOC120032295	
+20300371	T	C	alt	0	0	0	0	1	2	2	2	LOC120032295	gained_in_alt
+20301289	T	G	alt	0	0	0	0	.	2	2	2	LOC120032295	
+20301534	G	A	alt	0	0	0	0	2	2	2	2	LOC120032295	
+20302785	C	T	alt	0	0	0	0	2	2	2	2	LOC120032295	
+20302895	A	T	alt	0	0	0	0	2	2	2	2	LOC120032295	
+20302896	A	T	alt	0	0	0	0	2	2	2	.	LOC120032295	
+20302897	C	T	alt	0	0	0	0	2	2	2	2	LOC120032295	
+20302926	T	A	alt	0	0	0	.	2	2	2	2	LOC120032295	
+20302980	C	A	alt	0	0	0	0	2	2	2	2	LOC120032295	
+20303396	C	A	alt	0	0	0	0	2	2	2	2	LOC120032295	
+20303804	T	C	alt	0	.	0	0	1	.	.	1	LOC120032295	
+20303914	T	G	alt	0	0	0	0	1	2	2	2	LOC120032295	
+20303922	T	C	alt	0	0	0	0	1	2	2	2	LOC120032295	gained_in_alt
+20303923	G	T	alt	0	0	0	0	1	2	2	2	LOC120032295	
+20304406	G	A	alt	0	0	0	0	1	2	2	2	LOC120032295	lost_in_alt
+20305821	C	G	alt	0	0	0	0	1	2	2	2	LOC120032295	
+20306280	G	A	alt	0	0	0	0	1	2	2	2	LOC120032295	
+20306618	G	A	alt	0	0	0	0	1	2	2	2	LOC120032295	lost_in_alt
+20306650	A	T	alt	0	0	0	0	1	2	2	2	LOC120032295	
+20310958	A	G	alt	0	.	0	0	2	2	2	2	LOC120032296	gained_in_alt
+20312595	T	C	alt	1	.	.	0	2	2	2	2	LOC120032296	
+20791330	A	T	alt	.	.	.	0	.	.	.	2		

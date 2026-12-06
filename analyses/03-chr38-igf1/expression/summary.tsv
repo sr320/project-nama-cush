@@ -1,0 +1,10 @@
+metric	value
+fish	24
+genes_tested_np	21154
+padj05_np	0
+genes_tested_parasitized	21527
+padj05_parasitized	1
+chr38_region_genes_tested	71
+chr38_region_padj05_np	0
+chr38_region_p05_np	0
+median_percent_mapped	73.1389937181182

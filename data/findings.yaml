@@ -2,6 +2,44 @@
 # verdict: supported | partly | not_supported | open
 # Every statement here should be traceable to a file named in `evidence`.
 phases:
+  - id: "4"
+    title: "Phase 4 (started early): the chr38 IGF1 region"
+    updated: "2026-12-05"
+    summary: >-
+      Methylation, genotypes and liver expression at NC_052344.1 17.0 to 21.6 Mb, where the SNV
+      scan, Smith et al. 2026, Euclide et al. 2022 and Bernos et al. 2024 all point.
+    findings:
+      - claim: Each fish carries its ecotype's chr38 haplotype, except one heterozygous siscowet
+        verdict: supported
+        text: >-
+          At 1,255 near-fixed SNVs, the four leans have 0 siscowet copies at nearly every called
+          site and siscowet bc2072, bc2073 and bc2096 have 2. bc2073, partly lean-like
+          genome-wide, is fully siscowet here (1,143 of 1,145). bc2071 is heterozygous at 73
+          sites from 19.17 to 20.31 Mb, so it carries one lean copy over scan peak 6 but not
+          over IGF1. Of the near-fixed sites, 85 are in or near IGF1: 7 in UTR exons, 66 in introns and 12 in the
+          promoter, none in coding sequence.
+        evidence: analyses/03-chr38-igf1/near_fixed_genotypes.tsv, summary.tsv; code/03.2-chr38-igf1.py
+      - claim: Methylation differs at a few chr38 windows, and at one the difference is cis
+        verdict: partly
+        text: >-
+          15 of 3,510 testable 1 kb windows differ by 25 points or more with no overlap
+          (0.43 %, against 0.19 % genome-wide). The IGF1 promoter and body do not differ (lean
+          0.34 v siscowet 0.26; 0.77 v 0.70). Inside heterozygous bc2071, at 20.204 to 20.206 Mb
+          (in neuroepithelial cell-transforming gene 1), the three reads on the lean haplotype
+          are 0.89 to 1.00 methylated and the two on the siscowet haplotype 0.06 and 0.09,
+          matching the between-ecotype difference. That makes the difference cis at this locus,
+          but on five assigned reads in one fish. At 19.61 Mb reads are bimodal and could not be assigned to a haplotype.
+        evidence: analyses/03-chr38-igf1/meth_windows_1kb.tsv, meth_genes.tsv, cis_bc2071.tsv, cis_bc2071.reads.tsv; code/03.3-chr38-cis-bc2071.py
+      - claim: Genes in the chr38 region are differentially expressed in liver
+        verdict: not_supported
+        text: >-
+          PRJNA316738 (Goetz et al. 2016, 6 v 6 non-parasitized fish, 36 bp reads) was
+          re-quantified with salmon against SaNama_1.0. No gene genome-wide reaches padj < 0.05
+          (21,154 tested), and only 1.7 % have p < 0.05, so this design has little power. IGF1
+          is unchanged (log2 fold change siscowet v lean -0.21, p = 0.60), none of the 71 genes
+          in the region has p < 0.05, and the haptoglobin-like genes do not differ. A small
+          effect cannot be excluded, and these are not the HiFi fish.
+        evidence: analyses/03-chr38-igf1/expression/summary.tsv, de_chr38_region.tsv; code/03.4-expression-salmon.sh, code/03.5-expression-de.R; gannet expression/PRJNA316738/salmon/, deseq2/
   - id: "2"
     title: "Phase 2: variants and methylation, genome-wide"
     updated: "2026-12-05"
