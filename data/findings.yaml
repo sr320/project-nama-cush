@@ -6,10 +6,34 @@ phases:
     title: "Phase 2: variants and methylation, genome-wide"
     updated: "2026-12-05"
     summary: >-
-      Structural variants and per-fish DeepVariant genotypes are done on both references.
-      Genome-wide methylation is running on raven. The ecotype scan of the DeepVariant calls
-      has not been run.
+      Structural variants and per-fish DeepVariant genotypes are done on both references, and
+      the SNV scan for ecotype differences across all 42 chromosomes of SaNama_1.0.
+      Genome-wide methylation is running on raven.
     findings:
+      - claim: SNVs separate lean from siscowet across the genome, not only on chr1
+        verdict: partly
+        text: >-
+          Of 6,148,918 SNV sites on the 42 chromosomes with at least 8 reads per ecotype,
+          23,927 are near-fixed between lean and siscowet (pooled read fraction differs by 0.9
+          or more). The next best of the 35 ways to split the fish 4 v 4 gives 11,060 and the
+          median is 2,735. The differences are concentrated - 49 of 2,002 one-megabase windows
+          hold 10,785 of them, on 28 chromosomes. Chr1 at 69 to 70 Mb is the strongest window
+          (908) and chr1 has the most overall (2,355), but chr18, chr38, chr10 and chr21 have
+          windows nearly as strong. The ecotype split ranks first on 31 chromosomes and second
+          to sixth on 11. With 35 splits the smallest possible p is 0.029, and the eight fish
+          come from one source, so this is a map of candidates. Windows are not yet annotated
+          with genes.
+        evidence: analyses/02-snv-scan/snv_scan_summary.SaNama_1.0.tsv, snv_scan_splits, snv_scan_chrom, snv_scan_windows_1Mb; gannet variants/snv_scan/SaNama_1.0/
+      - claim: The four siscowet are equally distinct from the leans
+        verdict: open
+        text: >-
+          Probably not. The four best competing splits in the SNV scan all move siscowet bc2073
+          into the lean group or exchange it for a lean, and on the siscowet reference bc2073
+          has 1.5 million homozygous-variant calls where the other three siscowet have under
+          0.9 million. It looks partly lean-like over much of the genome. Whether that is
+          ancestry, a labelling question or something technical is not known; it needs the
+          sample records.
+        evidence: analyses/02-snv-scan/snv_scan_splits.SaNama_1.0.tsv; analyses/02-deepvariant/stats.siscowet_prepurge.tsv
       - claim: Structural variants can be called from these HiFi reads
         verdict: supported
         text: >-
@@ -79,6 +103,16 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: The 15 one-megabase windows with the most near-fixed SNVs between lean and siscowet, SaNama_1.0. The last two columns say which ecotype carries the non-reference allele.
+      file: analyses/02-snv-scan/snv_scan_top_windows.SaNama_1.0.tsv
+      columns:
+        - {key: chromosome, label: Chromosome}
+        - {key: accession, label: Accession}
+        - {key: window_mb, label: Window (Mb)}
+        - {key: testable, label: Testable SNVs, num: true}
+        - {key: near_fixed, label: Near-fixed, num: true}
+        - {key: siscowet_allele, label: Siscowet allele, num: true}
+        - {key: lean_allele, label: Lean allele, num: true}
     - title: Structural variants called in each fish on its own, SaNama_1.0. Counts rise with depth.
       file: analyses/02-sv/sv_per_fish.SaNama_1.0.tsv
       columns:
