@@ -4,8 +4,23 @@
     {
       "name": "dashboard",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8793", "--directory", "site"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8793",
+        "--directory",
+        "site"
+      ],
       "port": 8793
+    },
+    {
+      "name": "chat",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "NAMA_CHAT_ALLOW_LOCALHOST=true exec uv run --python 3.12 --with-requirements chat/requirements.txt uvicorn --factory chat.server:app_from_env --port 8765"
+      ],
+      "port": 8765
     }
   ]
 }

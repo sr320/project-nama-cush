@@ -11,11 +11,13 @@ Modelled on project-herring-copy. Nothing on the page is typed in; it is assembl
 * data/findings.yaml            results per phase, and the genotype table they point to
 * gannet (data/data_host.yaml)  raw/hifi/manifest.tsv and raw/<BIOPROJECT>/mirror_manifest.tsv
 * NCBI and GitHub (live)        whether the pangenome data have been released
+* $CHAT_API_URL                 address of the chat service behind site/ask.html (chat/README.md)
 
 Run from the repo root: python3 scripts/build_dashboard.py
 """
 import csv
 import json
+import os
 import subprocess
 import urllib.error
 import urllib.request
@@ -176,6 +178,8 @@ def main():
         "repo_url": "https://github.com/sr320/project-nama-cush",
         "gannet_url": host["url_base"],
         "gannet_available": gannet_ok and mirror_ok,
+        # Empty until the chat service is deployed; ask.html then says it is not live.
+        "chat_api": os.environ.get("CHAT_API_URL", "").strip().rstrip("/"),
         "phases": phases,
         "open_decisions": ph.get("open_decisions", []),
         "hifi": fish,

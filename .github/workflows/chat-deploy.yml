@@ -1,0 +1,87 @@
+name: Deploy chat service
+
+# Builds the Ask nama cush chat container (chat/) and deploys it to Cloud Run.
+#
+# The service reads data.json and PLAN.md from the published site, so it needs a
+# redeploy only when its own code changes. It needs the one-time setup in
+# chat/README.md (scripts/setup_cloud_run.sh); until the repository variable
+# GCP_PROJECT_ID exists, it skips itself.
+
+on:
+  push:
+    branches: [main]
+    paths: ["chat/**", ".github/workflows/chat-deploy.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write   # GitHub's OIDC token, exchanged for short-lived Google credentials
+
+concurrency:
+  group: chat-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Build and deploy to Cloud Run
+    if: vars.GCP_PROJECT_ID != ''
+    runs-on: ubuntu-latest
+    env:
+      REGION: ${{ vars.GCP_REGION || 'us-west1' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SA }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Build and push the image
+        run: |
+          IMAGE="$REGION-docker.pkg.dev/${{ vars.GCP_PROJECT_ID }}/nama-cush/chat:$GITHUB_SHA"
+          gcloud auth configure-docker "$REGION-docker.pkg.dev" --quiet
+          docker build -f chat/Dockerfile -t "$IMAGE" .
+          docker push "$IMAGE"
+          echo "IMAGE=$IMAGE" >> "$GITHUB_ENV"
+
+      # One instance keeps the in-memory rate limits and daily budget exact; it serves
+      # many visitors at once because a turn mostly waits on the API.
+      # The Cloudflare Turnstile bot check is on once the repository variable
+      # TURNSTILE_SITE_KEY is set and its secret is in Secret Manager as
+      # nama-cush-turnstile-secret (chat/README.md).
+      - name: Deploy
+        id: deploy
+        uses: google-github-actions/deploy-cloudrun@v2
+        with:
+          service: nama-cush-chat
+          region: ${{ env.REGION }}
+          image: ${{ env.IMAGE }}
+          flags: >-
+            --allow-unauthenticated
+            --service-account=${{ vars.GCP_RUNTIME_SA }}
+            --max-instances=1
+            --concurrency=40
+            --cpu=1
+            --memory=512Mi
+            --timeout=300
+          env_vars: |
+            NAMA_CHAT_DAILY_BUDGET_USD=${{ vars.NAMA_CHAT_DAILY_BUDGET_USD || '5' }}
+            NAMA_CHAT_ALLOWED_ORIGINS=https://sr320.github.io
+            NAMA_CHAT_TURNSTILE_SITE_KEY=${{ vars.TURNSTILE_SITE_KEY }}
+          secrets: |
+            ANTHROPIC_API_KEY=nama-cush-anthropic-api-key:latest
+            ${{ vars.TURNSTILE_SITE_KEY != '' && 'NAMA_CHAT_TURNSTILE_SECRET=nama-cush-turnstile-secret:latest' || '' }}
+
+      - name: Check the deployed service
+        run: |
+          curl -sf "${{ steps.deploy.outputs.url }}/api/health" | tee health.json
+          grep -q '"ok":true' health.json
+          echo "The chat service is live at ${{ steps.deploy.outputs.url }}" >> "$GITHUB_STEP_SUMMARY"
+          if [ "${{ vars.CHAT_API_URL }}" != "${{ steps.deploy.outputs.url }}" ]; then
+            echo "Point the page at it, then rerun the Dashboard workflow: \`gh variable set CHAT_API_URL --body ${{ steps.deploy.outputs.url }}\`" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if ! grep -q '"turnstile":true' health.json; then
+            echo "::warning::The chat is running without the Turnstile bot check; only per-IP limits and the daily budget guard it. See chat/README.md."
+          fi

@@ -30,6 +30,8 @@ jobs:
       - run: pip install pyyaml
       - name: Build site/data.json
         run: python scripts/build_dashboard.py
+        env:
+          CHAT_API_URL: ${{ vars.CHAT_API_URL }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
