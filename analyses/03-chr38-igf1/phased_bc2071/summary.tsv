@@ -1,0 +1,13 @@
+metric	value
+phased_snvs	2239
+blocks	96
+blocks_labelled	11
+blocks_labelled_bp	221571
+windows_both_haplotypes	970
+windows_labelled	155
+windows_abs_hap_diff_ge_0.25	96
+dmw_windows_testable	2
+labelled_windows_with_ecotype_diff	140
+corr_bc2071_vs_ecotype_diff	0.425
+labelled_ecotype_diff_ge_0.25	2
+of_those_same_sign_and_ge_half	2

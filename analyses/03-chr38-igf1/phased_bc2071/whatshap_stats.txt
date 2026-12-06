@@ -1,0 +1,24 @@
+Phasing statistics for sample bc2071 from file bc2071.chr38.phased.vcf.gz
+---------------- Chromosome NC_052344.1 ----------------
+      Variants in VCF:     2274
+         Heterozygous:     2274    (    2274    SNVs)
+               Phased:     2239    (    2239    SNVs)
+  Heterozygous phased:       98.5% (      98.5% SNVs)
+             Unphased:       35    (not considered below)
+           Singletons:        0    (not considered below)
+               Blocks:       96
+
+Block sizes (no. of variants)
+         Sum of sizes:     2239    variants
+    Median block size:        9.00 variants
+   Average block size:       23.32 variants
+        Largest block:      196    variants
+       Smallest block:        2    variants
+
+Block lengths (basepairs)
+       Sum of lengths:  1378902    bp
+  Median block length:     7960.50 bp
+ Average block length:    14363.56 bp
+        Longest block:    85200    bp
+       Shortest block:       56    bp
+           Block NG50:        0    bp

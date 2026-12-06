@@ -27,9 +27,13 @@ phases:
           0.34 v siscowet 0.26; 0.77 v 0.70). Inside heterozygous bc2071, at 20.204 to 20.206 Mb
           (in neuroepithelial cell-transforming gene 1), the three reads on the lean haplotype
           are 0.89 to 1.00 methylated and the two on the siscowet haplotype 0.06 and 0.09,
-          matching the between-ecotype difference. That makes the difference cis at this locus,
-          but on five assigned reads in one fish. At 19.61 Mb reads are bimodal and could not be assigned to a haplotype.
-        evidence: analyses/03-chr38-igf1/meth_windows_1kb.tsv, meth_genes.tsv, cis_bc2071.tsv, cis_bc2071.reads.tsv; code/03.3-chr38-cis-bc2071.py
+          matching the between-ecotype difference. Read-based phasing with all of bc2071's heterozygous
+          SNVs (WhatsHap, 96 blocks) confirms it on more reads: 0.22 and 0.00 on 6 siscowet-haplotype
+          reads against 0.84 and 0.71 on 4 and 3 lean-haplotype reads. So the difference is cis at
+          this locus, in one fish. Elsewhere bc2071's haplotype differences do not track the
+          ecotype differences (r = 0.10 without this block), and the 19.61 Mb DMW sits in a
+          stretch with no heterozygous SNVs to phase on.
+        evidence: analyses/03-chr38-igf1/meth_windows_1kb.tsv, meth_genes.tsv, cis_bc2071.tsv, phased_bc2071/; code/03.3-chr38-cis-bc2071.py, code/03.6-chr38-phase-bc2071.sh, code/03.7-chr38-cis-phased.py; gannet variants/phasing/bc2071_chr38/
       - claim: Genes in the chr38 region are differentially expressed in liver
         verdict: not_supported
         text: >-

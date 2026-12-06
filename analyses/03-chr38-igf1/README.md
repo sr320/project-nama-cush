@@ -14,7 +14,8 @@ inside IGF1, LOC120031740), the Smith et al. 2026 siscowet SNP at 18,907,951, th
 | meth_windows_1kb.tsv | 03.2 | 1 kb windows, per-fish 5mC fraction, DMW flag |
 | meth_genes.tsv | 03.2 | promoter (TSS -2 kb to +0.5 kb) and body 5mC per protein-coding gene |
 | near_fixed_genotypes.tsv | 03.2 | DeepVariant gVCF calls at the 1,255 near-fixed SNVs, as siscowet allele copies |
-| cis_bc2071.tsv, cis_bc2071.reads.tsv | code/03.3-chr38-cis-bc2071.py | within-fish 5mC by haplotype in bc2071 |
+| cis_bc2071.tsv, cis_bc2071.reads.tsv | code/03.3-chr38-cis-bc2071.py | within-fish 5mC by haplotype in bc2071, from near-fixed sites |
+| phased_bc2071/ | code/03.6-chr38-phase-bc2071.sh, code/03.7-chr38-cis-phased.py | WhatsHap blocks, lean/siscowet block labels, 5mC by haplotype per 1 kb window |
 | expression/ | code/03.4-expression-salmon.sh, code/03.5-expression-de.R | PRJNA316738 liver RNA-seq: summary, mapping, chr38 DE table. Genome-wide DE tables and per-fish counts are on gannet at expression/PRJNA316738/deseq2/ |
 
 ## Genotypes
@@ -54,8 +55,34 @@ at most one conflicting).
   rests on five assigned reads in one fish.
 - **19,609,000 and 19,673,000**: reads are bimodal (at 19.609, seven near 0 and four at 0.62 to
   0.94), which is what two haplotypes would give, but no read reaches two informative sites, so
-  none could be assigned. Phasing bc2071 with all its own heterozygous SNVs (WhatsHap) would
-  test these windows.
+  none could be assigned.
+
+### Read-based phasing (code/03.6, code/03.7; phased_bc2071/)
+
+WhatsHap 2.8 phased 2,239 of bc2071's 2,274 heterozygous SNVs in 17.0 to 21.6 Mb (PASS, GQ 20 or
+more) into 96 blocks covering 1.38 Mb (median block 8 kb, longest 85 kb). Reads were then tagged
+with their haplotype. A block's haplotypes were labelled lean or siscowet from SNVs where all called
+leans (at least 3) are homozygous for one allele and at least 2 of the other three siscowet are homozygous for the
+other. This gave 11 labelled blocks (222 kb), all between 19.09 and 20.31 Mb, inside bc2071's
+heterozygous stretch. Outside that stretch both copies are siscowet and nothing can be labelled, as expected.
+
+- **20,204,000 to 20,206,000 holds with more reads.** On the siscowet haplotype, 6 reads per window
+  give 0.22 and 0.00 methylated. On the lean haplotype, 4 and 3 reads give 0.84 and 0.71. The
+  difference (-0.63, -0.71) matches the ecotype difference (-0.58, -0.59). This is cis, now on
+  10 and 9 reads, still in one fish.
+- **19.609 and 19.673 Mb are still untestable.** Both fall in gaps between phase blocks (19.594 to
+  19.655 and 19.664 to 19.687 Mb) where bc2071 has no heterozygous SNVs to phase on. bc2071's pooled
+  methylation there (0.29 and 0.56 at 19.609 and 19.610) lies between the leans (0.52 to 0.97) and
+  the other siscowet (0 to 0.19), as a heterozygote would. Assigning these reads would need
+  heterozygous structural variants or longer reads.
+- **No general cis pattern elsewhere.** 970 windows have at least 3 tagged reads on each haplotype.
+  In the 140 that are labelled and testable in all eight fish, bc2071's siscowet-minus-lean
+  difference correlates with the ecotype difference at r = 0.43. Without the 20.2 Mb block,
+  r = 0.10. Only 2 of the 15 DMWs fall in labelled blocks with enough reads. With 3 to 6 reads per
+  haplotype, single windows are noisy: 96 of 970 differ by 0.25 or more between bc2071's own
+  haplotypes.
+
+The phased VCF and haplotagged BAM are on gannet at variants/phasing/bc2071_chr38/.
 
 ## Liver expression (PRJNA316738, Goetz et al. 2016)
 
@@ -84,7 +111,7 @@ origins is in literature_notes.md section 3.
 ## Caveats
 
 - Four fish per ecotype for methylation and genotypes. The 1 kb DMW rule is a screen, not DSS.
-- The cis test uses five assigned reads in one fish at one locus.
+- The cis result rests on one fish at one locus (19 phased reads across the two windows).
 - 36 bp reads on a salmonid genome: ohnologs can share k-mers. salmon's EM spreads ambiguous reads
   between them but cannot resolve them fully.
 - Run accessions, library names and treatments are in metadata/PRJNA316738_runs.tsv. Quantifications
