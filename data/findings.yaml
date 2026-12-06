@@ -13,10 +13,12 @@ phases:
         verdict: supported
         text: >-
           At 1,255 near-fixed SNVs, the four leans have 0 siscowet copies at nearly every called
-          site and siscowet bc2072, bc2073 and bc2096 have 2. bc2073, partly lean-like
-          genome-wide, is fully siscowet here (1,143 of 1,145). bc2071 is heterozygous at 73
+          site and siscowet bc2072, bc2073 and bc2096 have 2. bc2073, the one siscowet
+          unrelated to the other three, is fully siscowet here (1,143 of 1,145), so both
+          siscowet families carry this haplotype. bc2071 is heterozygous at 73
           sites from 19.17 to 20.31 Mb, so it carries one lean copy over scan peak 6 but not
-          over IGF1. Of the near-fixed sites, 85 are in or near IGF1: 7 in UTR exons, 66 in introns and 12 in the
+          over IGF1. Its full sibs bc2072 and bc2096 do not, so one of their parents carries
+          the lean-type copy. Of the near-fixed sites, 85 are in or near IGF1: 7 in UTR exons, 66 in introns and 12 in the
           promoter, none in coding sequence.
         evidence: analyses/03-chr38-igf1/near_fixed_genotypes.tsv, summary.tsv; code/03.2-chr38-igf1.py
       - claim: Methylation differs at a few chr38 windows, and at one the difference is cis
@@ -46,12 +48,81 @@ phases:
         evidence: analyses/03-chr38-igf1/expression/summary.tsv, de_chr38_region.tsv; code/03.4-expression-salmon.sh, code/03.5-expression-de.R; gannet expression/PRJNA316738/salmon/, deseq2/
   - id: "2"
     title: "Phase 2: variants and methylation, genome-wide"
-    updated: "2026-12-05"
+    updated: "2026-12-06"
     summary: >-
       Structural variants and per-fish DeepVariant genotypes are done on both references, and
       the SNV scan on both references, and a first methylation comparison on SaNama_1.0.
-      Methylation on the siscowet reference is still running on raven.
+      Methylation on the siscowet reference is still running on raven. Parentage results
+      (2026-12-06) show the fish fall in four families; the first five cards test the ecotype
+      contrast with that in mind, and the cards below them were written before it was known.
     findings:
+      - claim: The eight fish are hatchery crosses in four families
+        verdict: supported
+        text: >-
+          Parentage results arrived on 2026-12-06. All eight are offspring of PIT-tagged
+          hatchery parents, lean x lean or siscowet x siscowet, so they were reared, not caught.
+          Three of the four siscowet are full sibs and the fourth shares no parent with them.
+          Two leans are full sibs and the other two share a dam. The sheet does not name the
+          sequencing barcodes, so fish were matched by relatedness. The chance that a read from
+          one fish and a read from another differ at an SNV site is 0.33 for siscowet with no
+          shared parent, 0.26 to 0.28 among bc2071, bc2072 and bc2096, 0.26 for leans bc2041
+          and bc2069 and 0.29 for bc2068 and bc2070. bc2073 is therefore the unrelated siscowet.
+          Sex, from reads on the sdY contig of the siscowet assembly, then names the fish
+          inside each family - bc2068, bc2069 and bc2071 are male, matching the three males
+          on the sheet. The two full-sib siscowet sisters cannot be told apart. Sex is 2 male
+          and 2 female in lean, 1 and 3 in siscowet. Whether the parents are themselves
+          related, and how many wild founders each line had, is not in the sheet.
+        evidence: metadata/hifi_crosses.tsv; analyses/02-family/relatedness_within_ecotype.tsv, relatedness_pairs.SaNama_1.0.tsv, sdy_reads.tsv; code/02.13-relatedness.py, code/02.15-sex-sdy.sh; gannet variants/relatedness/SaNama_1.0/, variants/sex/
+      - claim: The 35 splits are a fair yardstick for the ecotype split
+        verdict: not_supported
+        text: >-
+          Every scan so far ranked lean v siscowet against the other 34 ways to split the fish
+          4 v 4, as if the fish were interchangeable. They are not. Five splits keep the three
+          siscowet sibs on one side, and for SNVs those five rank first to fifth (10,898 for
+          the ecotype split, then 3,089, 2,612, 2,365 and 2,296). The 30 that separate the
+          sibs reach 765 at most, median 227. So most of the gap between the ecotype split and
+          a typical split measures one family, and p = 0.029 does not apply. What is left is
+          the comparison among the five - adding the unrelated siscowet to the trio gives 3.5
+          to 4.7 times as many near-fixed sites as adding any one lean.
+        evidence: analyses/02-family/snv_splits_by_family.SaNama_1.0.tsv (from analyses/02-snv-scan-perfish2/snv_scan_splits.SaNama_1.0.tsv)
+      - claim: Lean and siscowet differ at SNVs in fish that share no parent
+        verdict: partly
+        text: >-
+          Sites were found where the siscowet sib trio and the two lean full sibs carry
+          different alleles (59,934 sites), then read in the three fish with no parent in
+          either family. The unrelated siscowet, bc2073, has the trio's allele in 63 % of its
+          reads; the two held-out leans in 46 and 48 %. With the lean half sibs as the
+          discovery family instead (48,025 sites) it is 59 % against 45 and 42 %. So an
+          ecotype difference is there, about 15 points, but most of what separates the trio
+          from a lean family is family. That is about five times the 10,898 sites
+          near-fixed between ecotypes. The ecotype part rests on one siscowet outside the
+          family, and these are hatchery lines, so line and ecotype cannot be separated here.
+          Not run on the siscowet reference.
+        evidence: analyses/02-family/family_snv_heldout.tsv; code/02.14-family-aware.py; gannet variants/family/SaNama_1.0/
+      - claim: Liver methylation separates lean from siscowet in fish that share no parent
+        verdict: not_supported
+        text: >-
+          The same test in 1 kb windows. Where the sib trio and the lean full sibs differ
+          (21,174 windows), each held-out fish was placed between the lean family (0) and the
+          trio (1). bc2073 sits at 0.74 and the two held-out leans at 0.66 and 0.76. With the
+          half sibs as discovery (18,190 windows) it is 0.67 against 0.65 and 0.63. The
+          unrelated siscowet is no closer to the trio than leans are. The four strongest 4 v 4
+          methylation splits all keep the trio together, and the one that adds lean bc2070
+          beats the one that adds siscowet bc2073. So the genome-wide methylation differences
+          found so far mark the sib family. All eight fish were reared in a hatchery, which
+          fits - a shared environment leaves only what follows genotype, and the earlier
+          cards found differing windows four times as often as expected at the SNV peaks.
+        evidence: analyses/02-family/family_meth_heldout.tsv, meth_splits_by_family.SaNama_1.0.tsv; code/02.14-family-aware.py
+      - claim: Sex explains the methylation splits
+        verdict: open
+        text: >-
+          Males against females (3 v 5) gives 4,015 differing windows, fourth of the 56 ways
+          to pick three fish. The three above it pair bc2068 and bc2069 with a female. Those
+          two are the lean males and also the two shallowest fish (5.8x and 3.8x), so sex and
+          depth cannot be separated in that pair, and the third male adds less than a female
+          does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
+          split puts two males on one side and one on the other.
+        evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
       - claim: SNVs separate lean from siscowet across the genome, not only on chr1
         verdict: partly
         text: >-
@@ -62,8 +133,8 @@ phases:
           hold 10,785 of them, on 28 chromosomes. Chr1 at 69 to 70 Mb is the strongest window
           (908) and chr1 has the most overall (2,355), but chr18, chr38, chr10 and chr21 have
           windows nearly as strong. The ecotype split ranks first on 31 chromosomes and second
-          to sixth on 11. With 35 splits the smallest possible p is 0.029, and the eight fish
-          come from one source, so this is a map of candidates. See the next card for
+          to sixth on 11. The 35 splits are not a fair yardstick now that three siscowet are
+          known to be full sibs (see the cards above), so this is a map of candidates. See the next card for
           genes.
         evidence: analyses/02-snv-scan/snv_scan_summary.SaNama_1.0.tsv, snv_scan_splits, snv_scan_chrom, snv_scan_windows_1Mb; gannet variants/snv_scan/SaNama_1.0/
       - claim: The SNV result is stronger when every fish must have reads
@@ -118,16 +189,17 @@ phases:
           1-like (chr1, 142). Counts inside a gene favour long genes, and coding sites have not
           been separated from intronic ones, so these are positions, not shown effects.
         evidence: analyses/02-snv-scan/snv_scan_peaks.SaNama_1.0.tsv, snv_scan_peak_genes.SaNama_1.0.tsv
-      - claim: The four siscowet are equally distinct from the leans
-        verdict: open
+      - claim: Siscowet bc2073 is partly lean-like
+        verdict: not_supported
         text: >-
-          Probably not. The four best competing splits in the SNV scan all move siscowet bc2073
-          into the lean group or exchange it for a lean, and on the siscowet reference bc2073
-          has 1.5 million homozygous-variant calls where the other three siscowet have under
-          0.9 million. It looks partly lean-like over much of the genome. Whether that is
-          ancestry, a labelling question or something technical is not known; it needs the
-          sample records.
-        evidence: analyses/02-snv-scan/snv_scan_splits.SaNama_1.0.tsv; analyses/02-deepvariant/stats.siscowet_prepurge.tsv
+          bc2073 stood apart from the other three siscowet - the best competing splits moved it
+          to the lean side, and on the siscowet reference it has 1.5 million homozygous-variant
+          calls against under 0.9 million. The parentage results explain this. The other three
+          are full sibs and bc2073 is not their sib, and the siscowet assembly was built
+          mostly from that family's reads. Read for read, bc2073 is as far from the trio
+          (0.332 to 0.336) as two unrelated fish are, and slightly farther from each lean
+          (0.342 to 0.351). It is a siscowet from a different family.
+        evidence: analyses/02-family/relatedness_pairs.SaNama_1.0.tsv; analyses/02-snv-scan/snv_scan_splits.SaNama_1.0.tsv; analyses/02-deepvariant/stats.siscowet_prepurge.tsv
       - claim: The SNV result holds without bc2073 and the methylation result does not
         verdict: partly
         text: >-
@@ -140,7 +212,9 @@ phases:
           and third on the siscowet reference, beaten on both by the split that puts lean
           bc2070 with the siscowet. So bc2073 dilutes the SNV signal but is not why
           methylation is weak. Counts are not comparable with the eight-fish runs - a group
-          of three meets the thresholds more easily - only ranks are.
+          of three meets the thresholds more easily - only ranks are. Read with the parentage
+          results, this run compared one full-sib family with the leans, so its SNV count is
+          mostly that family.
         evidence: analyses/02-without-bc2073/without_bc2073_summary.tsv and the split tables beside it; code/02.10-run-without-fish.sh; gannet variants/snv_scan_no_bc2073/, methylation/ecotype_windows_no_bc2073/
       - claim: Liver methylation separates lean from siscowet
         verdict: not_supported
@@ -163,8 +237,8 @@ phases:
           split that swaps bc2073 and bc2070. Leaving bc2069 out, thinned or not, also gives
           rank 2. Across the 35 splits the number of differing windows does not follow the
           depth gap between the groups (Spearman -0.37 to 0.26, no consistent sign). So the
-          pattern belongs to the fish, not to coverage - bc2073 looks lean-like and bc2070
-          siscowet-like in liver methylation. Thinning removed CpG observations from window
+          pattern belongs to the fish, not to coverage. The parentage results show which fish -
+          the splits that score highest keep the three siscowet sibs together. Thinning removed CpG observations from window
           counts, not whole reads, and was not run on the siscowet reference.
         evidence: analyses/02-methylation/meth_depth_test.SaNama_1.0.tsv; code/02.11-methylation-depth-test.py
       - claim: On the siscowet reference the ecotype split ranks first for methylation, narrowly
@@ -175,8 +249,9 @@ phases:
           of the 35, but only 1.08 times the next (3,942; median 2,667), and the next is again
           the split that swaps siscowet bc2073 with lean bc2070. More windows are more
           methylated in lean (2,686) than in siscowet (1,560), as on SaNama_1.0. So across the
-          two references the ecotype split is first or second by a few percent - a weak signal
-          that depends on where bc2073 belongs, far short of the SNV result.
+          two references the ecotype split is first or second by a few percent, and both
+          leading splits keep the three siscowet sibs together - a family signal, far short of
+          the SNV result.
         evidence: analyses/02-methylation/meth_by_reference.tsv, meth_summary.siscowet_prepurge.tsv, meth_splits.siscowet_prepurge.tsv; gannet methylation/siscowet_prepurge/ecotype_windows/
       - claim: Methylation differences sit at the SNV peaks
         verdict: partly
@@ -259,6 +334,56 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: The eight fish and their parents, from the parentage results. Barcodes were matched to fish by relatedness and sex.
+      file: metadata/hifi_crosses.tsv
+      columns:
+        - {key: sample, label: Fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: fish_id, label: Hatchery ID}
+        - {key: cross, label: Cross}
+        - {key: dam_pit, label: Dam}
+        - {key: sire_pit, label: Sire}
+        - {key: sex_recorded, label: Sex recorded}
+        - {key: sex_from_sdy_reads, label: Sex from sdY reads}
+        - {key: family, label: Family}
+    - title: Relatedness within each ecotype on SaNama_1.0. Mismatch is the chance that one read from each fish differs at an SNV site; the next column divides it by the mean for pairs with no shared parent.
+      file: analyses/02-family/relatedness_within_ecotype.tsv
+      columns:
+        - {key: fish_a, label: Fish}
+        - {key: fish_b, label: Fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: recorded_relationship, label: Recorded relationship}
+        - {key: mismatch, label: Mismatch, num: true, digits: 3}
+        - {key: relative_to_unrelated, label: Relative to unrelated, num: true, digits: 2}
+        - {key: expected, label: Expected, num: true, digits: 3}
+    - title: SNVs in fish that share no parent. Sites where the siscowet sib trio and one lean family differ, read in the three fish left out.
+      file: analyses/02-family/family_snv_heldout.tsv
+      columns:
+        - {key: discovery, label: Discovery}
+        - {key: discovery_sites, label: Sites, num: true}
+        - {key: held_out_fish, label: Held-out fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: trio_allele_share, label: Share of reads with the trio allele, num: true, digits: 2}
+    - title: Methylation in fish that share no parent. Windows where the trio and one lean family differ; position of each held-out fish between the lean family (0) and the trio (1).
+      file: analyses/02-family/family_meth_heldout.tsv
+      columns:
+        - {key: discovery, label: Discovery}
+        - {key: discovery_windows, label: Windows, num: true}
+        - {key: held_out_fish, label: Held-out fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: median_position, label: Median position, num: true, digits: 2}
+        - {key: share_nearer_trio, label: Share nearer the trio, num: true, digits: 2}
+    - title: The 35 splits of the SNV scan (reads required in every fish, SaNama_1.0), marked by whether each keeps sibs together.
+      file: analyses/02-family/snv_splits_by_family.SaNama_1.0.tsv
+      columns:
+        - {key: rank, label: Rank, num: true}
+        - {key: group_a, label: Group A}
+        - {key: group_b, label: Group B}
+        - {key: near_fixed, label: Near-fixed, num: true}
+        - {key: split, label: Split}
+        - {key: siscowet_trio_together, label: Siscowet sibs together}
+        - {key: lean_full_sibs_together, label: Lean full sibs together}
+        - {key: lean_half_sibs_together, label: Lean half sibs together}
     - title: The SNV scan with and without a requirement of reads in every fish, on each reference.
       file: analyses/02-snv-scan-perfish2/snv_scan_filter_comparison.tsv
       columns:
@@ -397,8 +522,9 @@ phases:
           has 399 on chr1 and none has more than 87 in those intervals. The 25-gene block at
           59.1 to 60.1 Mb is not part of this, with 2 near-fixed SNVs. Peak 100 kb windows hold
           sox6-like (76.7 Mb), cyld-like, nod2, nkd1-like, brd7-like and adcy2-like (69.6 to
-          69.9 Mb) and kif7-like and fibulin-7-like (65.8 Mb). Eight fish from one source; this
-          needs the population data in Phase 4.
+          69.9 Mb) and kif7-like and fibulin-7-like (65.8 Mb). The eight fish are four hatchery
+          families, three of the siscowet full sibs, so the other groupings are not a fair
+          comparison; this needs the population data in Phase 4.
         evidence: analyses/01-chr1-block/chr1_daf_1Mb.tsv, chr1_daf_100kb.tsv, chr1_snv_splits.tsv
       - claim: The 25-gene block is on reference chr1
         verdict: supported
@@ -414,6 +540,7 @@ phases:
           for it (26 of 26 reads). It is not private to siscowet: three of four leans carry it
           (5 of 18 reads). Three more variants within 14 kb, upstream of hp and in taar13c, show
           the same pattern, so this is a haplotype fixed in these siscowet and segregating in lean.
+          Three of the four siscowet are full sibs, so fixed here means in two families.
         evidence: analyses/01-chr1-block/genotypes.tsv
       - claim: Two siscowet deletions in ankrd11
         verdict: open

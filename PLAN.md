@@ -83,11 +83,18 @@ Gaps to close before analysis:
 - **The BAMs have no checksums on gannet.** Only the FASTQs have `.md5` files. The directory is a
   backup mirror written by `bu.sh`, so a later rsync could change it. Copy the BAMs once into
   `project-nama-cush/raw/hifi/` with SHA-256 and treat that copy as fixed.
-- **Sample metadata are incomplete.** Tissue is liver (from Steven, 2026-12-05). Lake, site, depth,
-  sex, length, age, lipid, collector and how ecotype was assigned are not recorded. The read-group
-  sample name in the BAMs is `AS-266_Goetz-Pool1`, and Steven confirmed the fish came through
-  the Goetz lab. Whether they were wild-caught or reared in a common garden is not yet known. The paper's methylation is from muscle, so its methylation results and ours are not
+- **Sample metadata, updated 2026-12-06.** Tissue is liver (from Steven, 2026-12-05). The
+  read-group sample name in the BAMs is `AS-266_Goetz-Pool1`, and Steven confirmed the fish came
+  through the Goetz lab. Parentage results (`metadata/hifi_crosses.tsv`) show all eight are
+  hatchery crosses of PIT-tagged parents, lean x lean or siscowet x siscowet, with IDs `F2LT-*`.
+  They were reared, not wild-caught. Still not recorded: generation and number of wild founders,
+  source lake and site of the founders, age, length and lipid at sampling. The paper's methylation is from muscle, so its methylation results and ours are not
   directly comparable; liver is the more relevant tissue for lipid metabolism and for *hp*.
+- **The fish are four families, not eight independent fish.** Siscowet bc2071, bc2072 and bc2096
+  are full sibs and bc2073 shares no parent with them. Leans bc2041 and bc2069 are full sibs;
+  bc2068 and bc2070 share a dam. The sheet does not list barcodes; fish were matched by
+  relatedness (`code/02.13-relatedness.py`) and by sex from sdY reads (`code/02.15-sex-sdy.sh`).
+  Sex is 2 male and 2 female in lean, 1 male and 3 female in siscowet.
 
 ### 3.2 Public data (NCBI, queried 2026-12-05)
 
@@ -207,8 +214,10 @@ decisive either way.
 - Call on both primary references. DMRs are called on each and matched through the lift-over.
 - Mask CpGs destroyed or created by SNVs in each fish (from A2), so sequence differences are not
   counted as methylation differences.
-- DMRs with DSS (handles low coverage by smoothing). Empirical FDR from all 35 ways of splitting
-  8 fish into 4 + 4. Run as covariate where the model allows.
+- DMRs with DSS (handles low coverage by smoothing). Run as covariate where the model allows.
+  The 35 ways of splitting 8 fish into 4 + 4 are not an empirical null: five of them keep the
+  three siscowet sibs together and those dominate. Test in fish that share no parent instead
+  (`code/02.14-family-aware.py`), and treat family as the unit.
 - Report regions, not single CpGs. At this depth single-CpG tests are underpowered, and the
   shallowest fish (bc2069) limits how many CpGs all eight share. Run every test twice: all
   eight fish, and without bc2069.
@@ -270,11 +279,18 @@ A locus is reported as a candidate only with evidence from at least two independ
 - **Low and uneven depth per fish.** Heterozygous SV and SNV calls will miss alleles in the
   shallow fish; a missing call is not a reference genotype. Haplotype-level methylation (A5) will
   be informative mainly in the deeper fish.
-- **n = 4 per ecotype, two ecotypes.** Enough to find and characterize variants and to run
-  within-fish cis tests. Not enough to estimate allele frequencies; A7 and B5 do that.
-- **Unknown sex and collection site** for our fish until the metadata are found. All eight are
-  liver, so tissue is not a confounder, but a methylation difference could reflect sex if that
-  is unbalanced.
+- **Two families per ecotype, two ecotypes.** Three of the four siscowet are full sibs, and the
+  leans are a full-sib pair and a half-sib pair. Enough to find and characterize variants and to
+  run within-fish cis tests. A difference between the groups can be a difference between
+  families, so every ecotype contrast is checked in fish that share no parent, and only one
+  siscowet (bc2073) is outside the sib family. Not enough to estimate allele frequencies; A7 and
+  B5 do that.
+- **Hatchery lines.** The fish descend from an unknown number of wild founders, so a fixed
+  difference between the lean and siscowet lines may be a founder effect. The public population
+  samples (A7) are the check. The gain is a shared rearing environment: a methylation difference
+  between the lines is not a response to depth or diet in the lake.
+- **Sex** is known (2 male, 2 female lean; 1 male, 3 female siscowet). Both lean males are the
+  two shallowest fish, so sex and depth are confounded in that pair.
 - **Methylation is one tissue at one time point.** It can show a difference, not that the
   difference causes a phenotype.
 - **Duplicated genome.** Late-diverging regions are exactly where mapping and assembly collapse.
@@ -353,8 +369,10 @@ downloads are the slow part.
 
 ## 8. Decisions needed from Steven
 
-1. **Sample metadata**: tissue is liver. Who collected the 8 fish, and where is the record of
-   lake, sex and ecotype assignment?
+1. **Sample metadata**: parentage and sex received 2026-12-06. Still needed: generation and
+   founders of the hatchery lines, whether the parents are related, age and size at sampling,
+   which of bc2072 and bc2096 is F2LT-417, and what "LL" means under deformity.
 2. **Contact with the Buffalo / USGS group**: ask for early access, or wait for release?
-3. **More sequencing**: humper and redfin fish, or a second tissue, would address the two largest
-   limits. In scope or not?
+3. **More sequencing**: more families now matter most. One more unrelated siscowet family, and
+   unrelated leans, would do more for the ecotype contrast than depth, humper and redfin fish or
+   a second tissue. In scope or not?

@@ -1,0 +1,7 @@
+discovery	testable	discovery_sites	held_out_fish	ecotype	reads	trio_allele_reads	trio_allele_share
+siscowet sib trio v lean full sibs	3427367	59934	bc2068	lean	333012	152525	0.458
+siscowet sib trio v lean full sibs	3427367	59934	bc2070	lean	443362	213574	0.482
+siscowet sib trio v lean full sibs	3427367	59934	bc2073	siscowet	559024	351398	0.629
+siscowet sib trio v lean half sibs	3442302	48025	bc2041	lean	424334	190555	0.449
+siscowet sib trio v lean half sibs	3442302	48025	bc2069	lean	193935	80927	0.417
+siscowet sib trio v lean half sibs	3442302	48025	bc2073	siscowet	451639	265273	0.587

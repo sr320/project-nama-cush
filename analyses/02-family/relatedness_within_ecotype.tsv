@@ -1,0 +1,13 @@
+fish_a	fish_b	ecotype	recorded_relationship	mismatch	relative_to_unrelated	expected
+bc2041	bc2069	lean	full sibs	0.26232	0.81	0.75
+bc2071	bc2072	siscowet	full sibs	0.26267	0.79	0.75
+bc2072	bc2096	siscowet	full sibs	0.28155	0.84	0.75
+bc2071	bc2096	siscowet	full sibs	0.28300	0.85	0.75
+bc2068	bc2070	lean	maternal half sibs	0.29208	0.91	0.875
+bc2068	bc2069	lean	no shared parent	0.31454	0.98	1.0
+bc2069	bc2070	lean	no shared parent	0.31756	0.98	1.0
+bc2041	bc2068	lean	no shared parent	0.32821	1.02	1.0
+bc2041	bc2070	lean	no shared parent	0.32938	1.02	1.0
+bc2072	bc2073	siscowet	no shared parent	0.33248	0.99	1.0
+bc2073	bc2096	siscowet	no shared parent	0.33501	1.00	1.0
+bc2071	bc2073	siscowet	no shared parent	0.33617	1.00	1.0

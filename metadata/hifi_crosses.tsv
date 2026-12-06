@@ -1,0 +1,9 @@
+sample	ecotype	fish_id	pit	plate_name	plate_well	cross	dam_pit	sire_pit	sex_recorded	sex_from_sdy_reads	family	deformity	barcode_assigned_by
+bc2041	lean	F2LT-484	6C00012139	LTF2_DNA6	A04	LxL	6C00015060	6C00015112	F	F	lean A (full sibs)	LL	full sib of bc2069 by relatedness; the female of the pair
+bc2069	lean	F2LT-618	6C00013471	LTF2_DNA7	D06	LxL	6C00015060	6C00015112	M	M	lean A (full sibs)		full sib of bc2041 by relatedness; the male of the pair
+bc2068	lean	F2LT-527	6C00013445	LTF2_DNA6	D11	LxL	6C00014500	6C00014672	M	M	lean B (maternal half sibs)	LL	half sib of bc2070 by relatedness; male, as recorded for F2LT-527
+bc2070	lean	F2LT-413	6C00014236	LTF2_DNA5	C05	LxL	6C00014500	6C00015114	NA	F	lean B (maternal half sibs)		half sib of bc2068 by relatedness; the one left after bc2068 = F2LT-527
+bc2071	siscowet	F2LT-335	6C00014048	LTF2_DNA4	D11	SxS	6C00015049	4B15332A34	M	M	siscowet A (full sibs)		full sib of bc2072 and bc2096 by relatedness; the only male of the three
+bc2072	siscowet	F2LT-417 or F2LT-051	6C00013575 or 6C00013925	LTF2_DNA5 or LTF2_DNA1	C09 or E03	SxS	6C00015049	4B15332A34	F	F	siscowet A (full sibs)		full sib of bc2071 and bc2096 by relatedness; the two sisters cannot be told apart from the data
+bc2096	siscowet	F2LT-417 or F2LT-051	6C00013575 or 6C00013925	LTF2_DNA5 or LTF2_DNA1	C09 or E03	SxS	6C00015049	4B15332A34	F	F	siscowet A (full sibs)		full sib of bc2071 and bc2072 by relatedness; the two sisters cannot be told apart from the data
+bc2073	siscowet	F2LT-028	6C00014105	LTF2_DNA1	C04	SxS	6C00014766	6C00015053	F	F	siscowet B (unrelated)		unrelated to the other three siscowet by relatedness
