@@ -12,7 +12,7 @@ phases:
   - id: "2"
     title: Variants and methylation
     status: in_progress
-    note: Started 2026-12-05 on both primary references (SaNama_1.0 and the pre-purge siscowet assembly). Structural variants are done on both references (Sniffles2, joint over the eight fish); see Results. Genome-wide CpG methylation (modkit) is running on raven, 16 runs. DeepVariant per-fish genotypes are done on both references (Tillicum) and are on gannet. The SNV ecotype scan across all 42 chromosomes of SaNama_1.0 is done; see Results. Alignments and references are on gannet. Phasing, the cis test and DMRs follow.
+    note: Started 2026-12-05 on both primary references (SaNama_1.0 and the pre-purge siscowet assembly). Structural variants are done on both references (Sniffles2, joint over the eight fish); see Results. Genome-wide CpG methylation (modkit) is done on SaNama_1.0 and running for the last two fish on the siscowet reference; a first ecotype comparison in 1 kb windows is in Results. DeepVariant per-fish genotypes are done on both references (Tillicum) and are on gannet. The SNV ecotype scan across all 42 chromosomes of SaNama_1.0 is done; see Results. Alignments and references are on gannet. Phasing, the cis test and DMRs follow.
   - id: "3"
     title: Assemblies and ohnologs
     status: not_started
