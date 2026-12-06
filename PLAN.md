@@ -97,14 +97,15 @@ Gaps to close before analysis:
 | PRJNA682269 | Reference raw reads: PacBio Sequel CLR 267 Gb, Hi-C 151 Gb | 418 Gb | Hi-C not usable for our fish; low priority |
 | PRJNA1077361 | Illumina WGS, 6 Lake Superior fish (3 lean, 3 siscowet; LS01–LS09), ~15x | 257 Gb | SNVs and SV genotyping; the same fish the paper reused |
 | PRJNA1565482 | RAD-seq, 222 fish, lean / siscowet / humper by site and year (Smith et al. 2026) | 174 Gb | Allele frequencies at candidates; the chr1 60–80 Mb signal |
-| PRJNA795963 | 742 runs, lean × siscowet common-garden families (Euclide et al. 2022) | 593 Gb | Heritable-trait association; check library type (labelled WGS, ~0.8 Gb per fish) |
-| PRJNA1188166 | lcWGS, 190 fish, Great Slave Lake (Bernos et al. 2024) | 1,789 Gb | Second lake; use only if ecotype labels exist |
+| PRJNA795963 | 742 runs, lean × siscowet common-garden families (Euclide et al. 2022) | 593 Gb | Heritable-trait association. RAD-seq (SbfI bestRAD), not WGS; cross per fish on Dryad (see `metadata/literature_notes.md`) |
+| PRJNA1188166 | lcWGS, 190 fish, Great Slave Lake (Bernos et al. 2024) | 1,789 Gb | Second lake. No ecotype labels (genetic clusters only, ~1.1x); not used for the ecotype contrast |
 | PRJNA316738 | Liver RNA-seq, lean and siscowet, ± lamprey parasitism, 36 bp SE | 18 Gb | Expression at candidates; annotation evidence |
 | PRJNA79487, PRJNA187505, PRJNA233960 | Older lean vs siscowet transcriptomes (Goetz et al.) | small | Expression at candidates, incl. *hp* |
 | PRJNA682236 | RNA-seq, 43 runs, multi-sample (Trent) | 308 Gb | Annotation evidence; multi-tissue if labelled |
 | PRJNA608030 | RAD-capture linkage map | – | Anchoring contigs; recombination |
 | PRJNA359354 | GBS (Ion Proton), 501 Lake Superior fish, all four ecotypes by sample name: 158 FT (siscowet), 150 LT (lean), 116 RF (redfin), 77 HT (humper) (Perreault-Payette et al. 2017) | 129 Gb | The only public redfin data; allele frequencies across four ecotypes |
-| PRJNA397597, PRJNA474442, PRJNA313908 | Single-end RAD/GBS, 673 + 425 + 321 fish; sample names are population codes (BO, MI, SA) | 417 Gb | Low priority unless ecotype labels turn up in the papers |
+| PRJNA313908 | RADseq, 321 fish, 12 Laurentian Shield lakes; SRA labels piscivorous 180, planktivorous 117, stocked 24 (Bernatchez et al. 2016) | – | Parallelism outside Lake Superior at candidates |
+| PRJNA397597, PRJNA474442 | Single-end RAD/GBS, 673 + 425 fish, Quebec populations, no ecotype labels (Perrier et al. 2017; Ferchaud et al. 2018) | – | Not used |
 | Other *Salvelinus* assemblies | *S. alpinus*, *S. fontinalis*, *S. malma*, *S. confluentus* (chromosome level) | – | Outgroups to polarize SVs and ohnolog divergence |
 
 The full run table (3,268 runs, 4.5 Tb of bases, 1.8 TB as SRA files) is in
