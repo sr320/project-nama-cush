@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lean v siscowet scan of the per-fish DeepVariant calls, one sequence at a time.
 
-  02.6-snv-ecotype-scan.py scan    <dv_dir> <chrom> <out_dir>
+  02.6-snv-ecotype-scan.py scan    <dv_dir> <chrom | @file_of_names> <out_dir>
   02.6-snv-ecotype-scan.py combine <out_dir> <reference_name> <fai>
 
 <dv_dir> holds <fish>.vcf.gz and <fish>.g.vcf.gz from 02.5-deepvariant-collect.sh.
@@ -174,7 +174,12 @@ def combine(out, ref, fai):
 if __name__ == "__main__":
     if sys.argv[1] == "scan":
         os.makedirs(sys.argv[4], exist_ok=True)
-        scan(sys.argv[2], sys.argv[3], sys.argv[4])
+        if sys.argv[3].startswith("@"):        # a file of sequence names, for assemblies of many contigs
+            for c in open(sys.argv[3][1:]).read().split():
+                if not os.path.exists(f"{sys.argv[4]}/{c}.done"):
+                    scan(sys.argv[2], c, sys.argv[4])
+        else:
+            scan(sys.argv[2], sys.argv[3], sys.argv[4])
     elif sys.argv[1] == "combine":
         combine(sys.argv[2], sys.argv[3], sys.argv[4])
     else:

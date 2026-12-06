@@ -7,7 +7,7 @@ phases:
     updated: "2026-12-05"
     summary: >-
       Structural variants and per-fish DeepVariant genotypes are done on both references, and
-      the SNV scan and a first methylation comparison across all 42 chromosomes of SaNama_1.0.
+      the SNV scan on both references, and a first methylation comparison on SaNama_1.0.
       Methylation on the siscowet reference is still running on raven.
     findings:
       - claim: SNVs separate lean from siscowet across the genome, not only on chr1
@@ -24,6 +24,18 @@ phases:
           come from one source, so this is a map of candidates. See the next card for
           genes.
         evidence: analyses/02-snv-scan/snv_scan_summary.SaNama_1.0.tsv, snv_scan_splits, snv_scan_chrom, snv_scan_windows_1Mb; gannet variants/snv_scan/SaNama_1.0/
+      - claim: The SNV result holds on the second reference
+        verdict: partly
+        text: >-
+          On the pre-purge siscowet assembly the ecotype split again gives the most near-fixed
+          SNVs of the 35 splits, 82,262 against 57,031 for the next and a median of 26,010. The
+          margin is smaller than on SaNama_1.0 (1.4 times the next best, against 2.2). The
+          three best competing splits all put siscowet bc2073 with the leans. Nearly every
+          site, 81,878 of 82,262, has the non-reference allele in lean - this assembly is a
+          siscowet with both haplotypes kept, so the scan finds where leans differ from it and
+          is blind to the reverse. The contigs are not yet placed on chromosomes, so it is not
+          known whether the strongest ones are the SaNama_1.0 peaks.
+        evidence: analyses/02-snv-scan/snv_scan_summary.siscowet_prepurge.tsv, snv_scan_splits.siscowet_prepurge.tsv; gannet variants/snv_scan/siscowet_prepurge/
       - claim: The scan peaks contain candidate genes
         verdict: open
         text: >-
@@ -135,6 +147,16 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: The SNV scan on each reference. Near-fixed sites for the lean v siscowet split, and for the other 34 ways to split the eight fish 4 v 4.
+      file: analyses/02-snv-scan/snv_scan_by_reference.tsv
+      columns:
+        - {key: reference, label: Reference}
+        - {key: testable, label: Testable SNVs, num: true}
+        - {key: near_fixed, label: Near-fixed (ecotype), num: true}
+        - {key: best_other_split, label: Next best split, num: true}
+        - {key: median_other_split, label: Median split, num: true}
+        - {key: rank, label: Ecotype rank of 35, num: true}
+        - {key: ratio_to_next, label: Ecotype over next best, num: true, digits: 1}
     - title: The 15 strongest peak regions of the SNV scan, SaNama_1.0, with the protein-coding gene that carries the most near-fixed SNVs in each.
       file: analyses/02-snv-scan/snv_scan_top_peaks.SaNama_1.0.tsv
       columns:
