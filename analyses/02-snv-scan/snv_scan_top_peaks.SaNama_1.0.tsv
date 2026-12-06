@@ -1,0 +1,16 @@
+peak	region	near_fixed	siscowet_allele	lean_allele	protein_coding_genes	top_gene	top_gene_product	near_fixed_in_top_gene
+1	chr1 69.5 to 70.1 Mb	964	252	712	13	LOC120056549	protein naked cuticle homolog 1-like	142
+2	chr38 18.8 to 19.1 Mb	688	681	7	9	LOC120032198	PARP1 binding protein	85
+3	chr18 22.5 to 22.9 Mb	603	603	0	3	LOC120062749	ephrin-A5-like	395
+4	chr10 43.7 to 43.9 Mb	490	448	42	5	ptprc	protein tyrosine phosphatase receptor type C	161
+5	chr21 15.1 to 15.5 Mb	452	451	1	1	LOC120066131	bromodomain-containing protein 1-like	5
+6	chr38 19.8 to 20.1 Mb	401	400	1	10	LOC120031768	myotubularin-related protein 5-like	126
+7	chr8 56.5 to 56.6 Mb	305	305	0	6	LOC120051978	pleiotropic regulator 1	1
+8	chr1 76.7 to 76.8 Mb	290	34	256	1	LOC120049221	transcription factor SOX-6-like	252
+9	chr3 81.8 to 82.0 Mb	257	257	0	3	adgrl1a	adhesion G protein-coupled receptor L1a	106
+10	chr19 17.3 to 17.5 Mb	232	15	217	3	LOC120063755	importin subunit alpha-4	57
+11	chr6 47.0 to 47.1 Mb	205	69	136	3	LOC120050104	N-acylneuraminate cytidylyltransferase-like	87
+12	chr29 36.4 to 36.6 Mb	205	205	0	1	LOC120024364	feline leukemia virus subgroup C receptor-related protein 2-like	8
+13	chr40 22.6 to 22.7 Mb	188	140	48	3	LOC120033657	oocyte zinc finger protein XlCOF22-like	1
+14	chr41 2.2 to 2.4 Mb	186	165	21	15	LOC120034500	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like	19
+15	chr6 40.2 to 40.3 Mb	185	3	182	0			

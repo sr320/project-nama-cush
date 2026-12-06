@@ -21,9 +21,20 @@ phases:
           (908) and chr1 has the most overall (2,355), but chr18, chr38, chr10 and chr21 have
           windows nearly as strong. The ecotype split ranks first on 31 chromosomes and second
           to sixth on 11. With 35 splits the smallest possible p is 0.029, and the eight fish
-          come from one source, so this is a map of candidates. Windows are not yet annotated
-          with genes.
+          come from one source, so this is a map of candidates. See the next card for
+          genes.
         evidence: analyses/02-snv-scan/snv_scan_summary.SaNama_1.0.tsv, snv_scan_splits, snv_scan_chrom, snv_scan_windows_1Mb; gannet variants/snv_scan/SaNama_1.0/
+      - claim: The scan peaks contain candidate genes
+        verdict: open
+        text: >-
+          Merging 100 kb windows with 50 or more near-fixed SNVs gives 79 peak regions holding
+          10,976 of the 23,927 sites, with 274 annotated genes under them. Insulin-like growth
+          factor I lies in the second strongest peak (chr38 18.8 to 19.1 Mb) with 73 near-fixed
+          SNVs inside the gene. The genes with the most are ephrin-A5-like (chr18, 395),
+          SOX-6-like (chr1, 252), ptprc (chr10, 161), pms1 (chr19, 156) and naked cuticle
+          1-like (chr1, 142). Counts inside a gene favour long genes, and coding sites have not
+          been separated from intronic ones, so these are positions, not shown effects.
+        evidence: analyses/02-snv-scan/snv_scan_peaks.SaNama_1.0.tsv, snv_scan_peak_genes.SaNama_1.0.tsv
       - claim: The four siscowet are equally distinct from the leans
         verdict: open
         text: >-
@@ -103,16 +114,17 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
-    - title: The 15 one-megabase windows with the most near-fixed SNVs between lean and siscowet, SaNama_1.0. The last two columns say which ecotype carries the non-reference allele.
-      file: analyses/02-snv-scan/snv_scan_top_windows.SaNama_1.0.tsv
+    - title: The 15 strongest peak regions of the SNV scan, SaNama_1.0, with the protein-coding gene that carries the most near-fixed SNVs in each.
+      file: analyses/02-snv-scan/snv_scan_top_peaks.SaNama_1.0.tsv
       columns:
-        - {key: chromosome, label: Chromosome}
-        - {key: accession, label: Accession}
-        - {key: window_mb, label: Window (Mb)}
-        - {key: testable, label: Testable SNVs, num: true}
+        - {key: region, label: Region}
         - {key: near_fixed, label: Near-fixed, num: true}
         - {key: siscowet_allele, label: Siscowet allele, num: true}
         - {key: lean_allele, label: Lean allele, num: true}
+        - {key: protein_coding_genes, label: Genes, num: true}
+        - {key: top_gene, label: Top gene}
+        - {key: top_gene_product, label: Product}
+        - {key: near_fixed_in_top_gene, label: In gene, num: true}
     - title: Structural variants called in each fish on its own, SaNama_1.0. Counts rise with depth.
       file: analyses/02-sv/sv_per_fish.SaNama_1.0.tsv
       columns:
