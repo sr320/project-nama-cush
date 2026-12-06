@@ -18,7 +18,10 @@ BioSample attributes; where only the abstract was available the table says so.
 | Smith 2026 siscowet and lean regions | chr38 17.4-21.6 Mb; max siscowet Z-PBS 15.4 | peaks 2 and 6 (IGF1) | inside |
 | Smith 2026 lean region with POSA in Wnt5a | chr16 36.1-42.3 Mb | peaks 25 and 49 | inside |
 | Smith 2020 growth / condition QTL FL2, CF1 on Sna1 | about chr1 52.9-77.9 Mb (from cM, approximate) | peaks 1, 8, 16, 38, 48 and the 60-80 Mb block | inside |
-| Bernos 2024 outliers (Great Slave Lake) | "mostly chr10, chr13, chr38", no bp in main text | peaks 2, 4, 6 on chr38 and chr10 | same chromosomes only |
+| Smith 2026 siscowet POSA, infinite -log10 p | chr38:18,907,951, 48 kb from IGF1 | peak 2, chr38 18.8-19.1 Mb | inside |
+| Bernos 2024 top FST outliers, cluster GC1 (Great Slave Lake; Table S3) | chr38 18.08-18.65 Mb | peak 2 | 0.3-0.8 Mb upstream; inside the Smith region |
+| Bernos 2024 GIMAP1-like outlier, and Smith 2026 lean POSA in GIMAP1-like | chr36 21.26 and 21.25 Mb | peak 26, chr36 22.3-22.4 Mb | about 1 Mb; same Smith region (20.2-22.3 Mb) |
+| Bernos 2024 outliers | chr13 31.0 Mb; chr18 35.3 Mb | peaks 31 (chr13 32.0) and 62 (chr18 34.7) | 1.1 and 0.6 Mb |
 | Euclide 2022 lipid SNP CLocus_14988 | chr13:22.64 Mb | peak 47, chr13 23.9-24.0 Mb | 1.3 Mb |
 | Other 10 Euclide SNPs | chr5, 21, 22, 24, 26, 34, 35 | none, or more than 3 Mb away | - |
 
@@ -29,6 +32,13 @@ Euclide 2022 are the next leads. Euclide's fish are lean x siscowet
 families raised in a common garden, so a lipid and condition signal there is heritable and not
 environmental. Euclide's Mb positions come from aligning de novo RAD loci to the lake trout genome
 (cited with a mistyped accession), so treat them as approximate until the loci are realigned.
+
+The chr38 region around IGF1 now has support from four directions: our peak 2 (688 near-fixed
+SNVs, 73 in IGF1), a siscowet SNP with infinite -log10 p in Smith 2026 (wild Lake Superior fish) 48 kb from
+IGF1, the Euclide 2022 lipid QTL that names igf1 (common-garden families), and the top FST outliers
+in Bernos 2024 from a different lake, Great Slave Lake, 0.3-0.8 Mb away. It is the first locus to
+take into A4, A5 and A8. GTPase IMAP family member 1-like on chr36 is hit by both Smith and Bernos
+at the same position and lies about 1 Mb from our peak 26.
 
 ### Genome-wide comparison with Smith 2026
 
@@ -52,8 +62,8 @@ Using Smith's supplements (133 region-by-ecotype calls and 100 kb PBS windows; s
   Each fish's cross (LxL, LxS, SxL, SxS) is on Dryad (doi:10.5061/dryad.fxpnvx0sv).
 - **PRJNA313908 is labelled by ecotype** (piscivorous 180, planktivorous 117, stocked 24, with
   lake). It is the only public dataset testing parallelism outside Lake Superior.
-- **PRJNA1188166 has no ecotype labels**, only genetic clusters at about 1.1x depth. Drop it from
-  the mirror unless Bernos Table S3 is wanted for the chr38 and chr10 comparison.
+- **PRJNA1188166 has no ecotype labels**, only genetic clusters at about 1.1x depth. Its Table S3
+  outliers are now in the comparison above; the raw reads are not needed.
 - **PRJNA359354** labels confirmed for all 501 fish, by site (BR, SR, IR, SS) and ecotype
   (FT siscowet, LT lean, HT humper, RF redfin). Ecotype was assigned from morphometrics plus a visual
   call. This is the redfin and humper source for A7.
@@ -103,7 +113,6 @@ finding.
 
 ## 5. Not obtained
 
-Bernatchez 2016 full text;
-Bernos 2024 Table S3; Euclide's bp bounds for the chr38 QTL; delayed-rediploidization coordinates
+Bernatchez 2016 full text (not available to Steven either); Euclide's bp bounds for the chr38 QTL; delayed-rediploidization coordinates
 for SaNama_1.0 (Smith 2022 shows them only in a figure); Lien 2016 and Gundappa 2022 supplementary
 coordinates.
