@@ -125,8 +125,7 @@ phases:
           and third on the siscowet reference, beaten on both by the split that puts lean
           bc2070 with the siscowet. So bc2073 dilutes the SNV signal but is not why
           methylation is weak. Counts are not comparable with the eight-fish runs - a group
-          of three meets the thresholds more easily - only ranks are. Whether depth drives
-          the methylation splits has not been tested.
+          of three meets the thresholds more easily - only ranks are.
         evidence: analyses/02-without-bc2073/without_bc2073_summary.tsv and the split tables beside it; code/02.10-run-without-fish.sh; gannet variants/snv_scan_no_bc2073/, methylation/ecotype_windows_no_bc2073/
       - claim: Liver methylation separates lean from siscowet
         verdict: not_supported
@@ -140,6 +139,19 @@ phases:
           is a first pass on window fractions, not the DSS analysis in the plan, and it has not
           been rerun without the shallowest fish.
         evidence: analyses/02-methylation/meth_summary.SaNama_1.0.tsv, meth_splits, meth_chrom, meth_per_fish
+      - claim: Sequencing depth drives the methylation splits
+        verdict: not_supported
+        text: >-
+          On SaNama_1.0 every fish was thinned to the read count of the shallowest (bc2069,
+          3.8x) and the 35-split comparison repeated with three seeds. The ecotype split stays
+          second each time (2,783 to 2,883 windows against 2,922 to 2,989), behind the same
+          split that swaps bc2073 and bc2070. Leaving bc2069 out, thinned or not, also gives
+          rank 2. Across the 35 splits the number of differing windows does not follow the
+          depth gap between the groups (Spearman -0.37 to 0.26, no consistent sign). So the
+          pattern belongs to the fish, not to coverage - bc2073 looks lean-like and bc2070
+          siscowet-like in liver methylation. Thinning removed CpG observations from window
+          counts, not whole reads, and was not run on the siscowet reference.
+        evidence: analyses/02-methylation/meth_depth_test.SaNama_1.0.tsv; code/02.11-methylation-depth-test.py
       - claim: On the siscowet reference the ecotype split ranks first for methylation, narrowly
         verdict: partly
         text: >-
@@ -291,6 +303,16 @@ phases:
         - {key: median_other_split, label: Median split, num: true}
         - {key: rank, label: Ecotype rank of 35, num: true}
         - {key: ratio_to_next, label: Ecotype over next best, num: true, digits: 2}
+    - title: Depth test of the methylation comparison on SaNama_1.0. The correlation is between differing windows and the depth gap between groups, over the 35 splits.
+      file: analyses/02-methylation/meth_depth_test_summary.SaNama_1.0.tsv
+      columns:
+        - {key: setting, label: Setting}
+        - {key: fish, label: Fish, num: true}
+        - {key: ecotype_dmw, label: Ecotype split}
+        - {key: best_other_dmw, label: Next best split}
+        - {key: median_other_dmw, label: Median split}
+        - {key: rank, label: Ecotype rank of 35, num: true}
+        - {key: depth_correlation, label: Correlation with depth gap}
     - title: CpG methylation in each fish on SaNama_1.0, liver. The last column is the share of reads at CpGs that are methylated.
       file: analyses/02-methylation/meth_per_fish.SaNama_1.0.tsv
       columns:

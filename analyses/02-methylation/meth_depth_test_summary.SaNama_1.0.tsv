@@ -1,0 +1,5 @@
+setting	fish	ecotype_dmw	best_other_dmw	median_other_dmw	rank	depth_correlation
+As sequenced	8	2,940	3,077	1,797	2	0.06
+All thinned to the shallowest fish (3 seeds)	8	2,783 to 2,883	2,922 to 2,989	1,753 to 1,801	2	-0.37 to 0.26
+Without bc2069, as sequenced	7	5,215	5,346	3,631	2	-0.04
+Without bc2069, thinned to equal (3 seeds)	7	5,212 to 5,281	5,340 to 5,406	3,707 to 3,727	2	-0.22 to 0.16
