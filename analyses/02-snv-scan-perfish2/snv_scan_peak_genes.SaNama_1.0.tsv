@@ -1,0 +1,134 @@
+reference	peak	chromosome	accession	gene	biotype	start	end	near_fixed_in_gene	description
+SaNama_1.0	1	chr1	NC_052307.1	LOC120047954	protein_coding	69606264	69638591	47	ubiquitin carboxyl-terminal hydrolase CYLD-like
+SaNama_1.0	1	chr1	NC_052307.1	nod2	protein_coding	69653167	69662859	17	nucleotide-binding oligomerization domain containing 2
+SaNama_1.0	1	chr1	NC_052307.1	LOC120047996	protein_coding	69676156	69686986	26	uncharacterized LOC120047996
+SaNama_1.0	1	chr1	NC_052307.1	LOC120056549	protein_coding	69724186	69762383	68	protein naked cuticle homolog 1-like
+SaNama_1.0	1	chr1	NC_052307.1	LOC120048030	protein_coding	69873967	69883607	10	bromodomain-containing protein 7-like
+SaNama_1.0	1	chr1	NC_052307.1	LOC120048037	protein_coding	69885198	69919250	31	adenylate cyclase type 2-like
+SaNama_1.0	1	chr1	NC_052307.1	LOC120048045	protein_coding	69987845	70008309	23	terminal nucleotidyltransferase 4B-like
+SaNama_1.0	1	chr1	NC_052307.1	LOC120056559	protein_coding	70012314	70020450	6	HEAT repeat-containing protein 3-like
+SaNama_1.0	1	chr1	NC_052307.1	LOC120056567	protein_coding	70020907	70023655	2	nuclear envelope phosphatase-regulatory subunit 1
+SaNama_1.0	1	chr1	NC_052307.1	LOC120056583	protein_coding	70023772	70025421	1	arylamine N-acetyltransferase, pineal gland isozyme NAT-10-like
+SaNama_1.0	1	chr1	NC_052307.1	LOC120056593	protein_coding	70027741	70030774	4	short-chain dehydrogenase/reductase family 42E member 1-like
+SaNama_1.0	1	chr1	NC_052307.1	LOC120056600	protein_coding	70032576	70060262	6	Wilms tumor protein 1-interacting protein homolog
+SaNama_1.0	1	chr1	NC_052307.1	LOC120056609	protein_coding	70077235	70098369	14	glucose-6-phosphate isomerase-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032186	protein_coding	19824772	19840380	7	pendrin-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032187	protein_coding	19848405	19858291	0	chloride anion exchanger-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120031949	protein_coding	19872500	19876033	1	E3 ubiquitin-protein ligase Hakai-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120031769	protein_coding	19882117	19898496	2	serine/threonine-protein phosphatase 6 regulatory subunit 2-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120031768	protein_coding	19899515	19967528	112	myotubularin-related protein 5-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032188	protein_coding	19980253	20002805	8	protein ADM2-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120031982	protein_coding	20033759	20039601	0	transcription termination factor 1-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032152	pseudogene	20039746	20049789	4	
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032123	protein_coding	20068979	20074415	5	ankyrin repeat domain-containing protein 16-like
+SaNama_1.0	2	chr38	NC_052344.1	trnay-gua	tRNA	20069542	20069629	0	
+SaNama_1.0	2	chr38	NC_052344.1	trnay-gua	tRNA	20070206	20070293	0	
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032009	protein_coding	20076817	20088764	12	rab GDP dissociation inhibitor beta-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032084	pseudogene	20088554	20096604	0	
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032276	protein_coding	20097010	20103958	0	ankyrin repeat and SOCS box protein 13-like
+SaNama_1.0	4	chr10	NC_052316.1	ano8b	protein_coding	43738012	43814202	24	anoctamin 8b
+SaNama_1.0	4	chr10	NC_052316.1	dda1	protein_coding	43819139	43822853	4	DET1 and DDB1 associated 1
+SaNama_1.0	4	chr10	NC_052316.1	abhd8b	protein_coding	43830752	43841242	4	abhydrolase domain containing 8b
+SaNama_1.0	4	chr10	NC_052316.1	ptprc	protein_coding	43844726	43870075	145	protein tyrosine phosphatase receptor type C
+SaNama_1.0	5	chr38	NC_052344.1	LOC120032199	pseudogene	18901562	18913085	28	
+SaNama_1.0	5	chr38	NC_052344.1	LOC120032198	protein_coding	18915755	18935106	32	PARP1 binding protein
+SaNama_1.0	5	chr38	NC_052344.1	LOC120031740	protein_coding	18952209	18980218	47	insulin-like growth factor I
+SaNama_1.0	5	chr38	NC_052344.1	LOC120032217	protein_coding	18987901	18994046	23	WASH complex subunit 3-like
+SaNama_1.0	5	chr38	NC_052344.1	LOC120032075	pseudogene	18996106	19000656	12	
+SaNama_1.0	6	chr19	NC_052325.1	LOC120064202	pseudogene	17400264	17407178	1	
+SaNama_1.0	6	chr19	NC_052325.1	LOC120064203	protein_coding	17404095	17437258	51	SPRY domain-containing protein 7-like
+SaNama_1.0	6	chr19	NC_052325.1	LOC120064204	lncRNA	17407810	17410246	0	uncharacterized LOC120064204
+SaNama_1.0	6	chr19	NC_052325.1	LOC120063755	protein_coding	17443223	17462772	55	importin subunit alpha-4
+SaNama_1.0	6	chr19	NC_052325.1	LOC120063918	protein_coding	17481870	17523311	0	zinc finger protein 385B-like
+SaNama_1.0	7	chr1	NC_052307.1	LOC120049221	protein_coding	76569537	76772382	163	transcription factor SOX-6-like
+SaNama_1.0	8	chr18	NC_052324.1	LOC120062749	protein_coding	22419463	22653237	214	ephrin-A5-like
+SaNama_1.0	8	chr18	NC_052324.1	trnaf-gaa	tRNA	22505809	22505881	0	
+SaNama_1.0	9	chr29	NC_052335.1	LOC120024364	protein_coding	36385262	36445773	7	feline leukemia virus subgroup C receptor-related protein 2-like
+SaNama_1.0	10	chr37	NC_052343.1	si:dkey-24p1.7	protein_coding	9797762	9802178	0	uncharacterized si:dkey-24p1.7
+SaNama_1.0	10	chr37	NC_052343.1	LOC120031599	pseudogene	9813777	9814579	26	
+SaNama_1.0	10	chr37	NC_052343.1	LOC120031600	protein_coding	9816938	9820909	51	sialic acid-binding Ig-like lectin 5
+SaNama_1.0	10	chr37	NC_052343.1	LOC120031601	protein_coding	9858794	9860328	0	sialic acid-binding Ig-like lectin 14
+SaNama_1.0	10	chr37	NC_052343.1	LOC120030835	lncRNA	9896843	9897649	0	uncharacterized LOC120030835
+SaNama_1.0	12	chr18	NC_052324.1	LOC120062750	protein_coding	22881647	22888270	0	septin-5-like
+SaNama_1.0	12	chr18	NC_052324.1	LOC120063244	pseudogene	22892828	22898075	0	
+SaNama_1.0	12	chr18	NC_052324.1	dhx37	protein_coding	22898298	22911346	0	DEAH (Asp-Glu-Ala-His) box polypeptide 37
+SaNama_1.0	13	chr3	NC_052309.1	LOC120044071	protein_coding	81816761	81824578	0	uncharacterized LOC120044071
+SaNama_1.0	13	chr3	NC_052309.1	LOC120040875	protein_coding	81831459	81847273	0	uncharacterized LOC120040875
+SaNama_1.0	13	chr3	NC_052309.1	adgrl1a	protein_coding	81857548	81957839	50	adhesion G protein-coupled receptor L1a
+SaNama_1.0	14	chr19	NC_052325.1	ankar	protein_coding	41299890	41310495	0	ankyrin and armadillo repeat containing
+SaNama_1.0	14	chr19	NC_052325.1	osgepl1	protein_coding	41310520	41316130	0	O-sialoglycoprotein endopeptidase-like 1
+SaNama_1.0	14	chr19	NC_052325.1	LOC120064027	pseudogene	41319143	41321768	0	
+SaNama_1.0	14	chr19	NC_052325.1	ormdl1	protein_coding	41322087	41329324	0	ORMDL sphingolipid biosynthesis regulator 1
+SaNama_1.0	14	chr19	NC_052325.1	pms1	protein_coding	41334362	41392972	111	PMS1 homolog 1, mismatch repair system component
+SaNama_1.0	15	chr1	NC_052307.1	LOC120047664	protein_coding	65800447	65814365	1	kinesin-like protein kif7
+SaNama_1.0	15	chr1	NC_052307.1	LOC120052635	protein_coding	65864901	65866317	13	fibulin-7-like
+SaNama_1.0	15	chr1	NC_052307.1	LOC120052644	protein_coding	65886448	65899816	1	C-type lectin domain family 18 member A-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034592	protein_coding	2197174	2201357	0	interferon alpha-6-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034566	protein_coding	2204930	2206249	0	interferon alpha-6-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034579	protein_coding	2209777	2210944	0	interferon alpha-6-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034590	protein_coding	2216369	2217520	0	interferon alpha-6-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034575	protein_coding	2221489	2222807	1	interferon alpha-6-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034499	protein_coding	2227953	2230705	0	interferon alpha-6-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034056	protein_coding	2237748	2239337	0	interferon a3-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034325	protein_coding	2253275	2254379	0	interferon alpha-C-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034358	protein_coding	2262581	2267180	1	interferon a3-like
+SaNama_1.0	16	chr41	NC_052347.1	LOC120034500	protein_coding	2278059	2298509	14	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like
+SaNama_1.0	17	chr14	NC_052320.1	LOC120059457	protein_coding	36040245	36106982	0	semaphorin-3B-like
+SaNama_1.0	17	chr14	NC_052320.1	LOC120058728	protein_coding	36117153	36120143	0	proline-rich extensin-like protein EPR1
+SaNama_1.0	17	chr14	NC_052320.1	selenok	protein_coding	36173550	36182277	1	selenoprotein K
+SaNama_1.0	17	chr14	NC_052320.1	LOC120058729	protein_coding	36194707	36203002	50	high affinity immunoglobulin gamma Fc receptor I-like
+SaNama_1.0	18	chr4	NC_052310.1	LOC120045861	protein_coding	40449141	40514773	1	LIM domain-binding protein 3-like
+SaNama_1.0	18	chr4	NC_052310.1	LOC120045614	protein_coding	40537514	40612928	90	melanopsin-A-like
+SaNama_1.0	19	chr42	NC_052348.1	vps37c	protein_coding	6590845	6600506	1	VPS37C subunit of ESCRT-I
+SaNama_1.0	19	chr42	NC_052348.1	LOC120035064	lncRNA	6607946	6609126	0	uncharacterized LOC120035064
+SaNama_1.0	19	chr42	NC_052348.1	LOC120034724	pseudogene	6625694	6628992	0	
+SaNama_1.0	19	chr42	NC_052348.1	LOC120034725	protein_coding	6635780	6649312	0	sodium/potassium/calcium exchanger 2-like
+SaNama_1.0	19	chr42	NC_052348.1	LOC120035151	protein_coding	6675249	6686933	11	N-acylneuraminate cytidylyltransferase-like
+SaNama_1.0	19	chr42	NC_052348.1	LOC120035099	protein_coding	6694864	6712470	12	N-acylneuraminate cytidylyltransferase-like
+SaNama_1.0	20	chr13	NC_052319.1	LOC120058445	protein_coding	31999330	32032370	4	B-cell CLL/lymphoma 9 protein-like
+SaNama_1.0	20	chr13	NC_052319.1	LOC120057964	protein_coding	32076558	32090342	21	lysophosphatidic acid phosphatase type 6-like
+SaNama_1.0	20	chr13	NC_052319.1	LOC120057966	protein_coding	32095893	32098332	0	gap junction alpha-5 protein-like
+SaNama_1.0	21	chr2	NC_052308.1	LOC120058338	protein_coding	6990335	7001202	1	bcl-2-like protein 2
+SaNama_1.0	21	chr2	NC_052308.1	LOC120024188	protein_coding	7012890	7023657	6	adenosine receptor A1-like
+SaNama_1.0	22	chr29	NC_052335.1	LOC120024609	protein_coding	21395856	21401496	0	gap junction alpha-1 protein
+SaNama_1.0	23	chr19	NC_052325.1	LOC120064298	protein_coding	29540077	29547143	3	RCC1 and BTB domain-containing protein 1-like
+SaNama_1.0	23	chr19	NC_052325.1	LOC120064299	protein_coding	29550636	29561522	10	uncharacterized LOC120064299
+SaNama_1.0	24	chr23	NC_052329.1	LOC120018260	protein_coding	28473133	28515992	15	protein phosphatase 1L-like
+SaNama_1.0	24	chr23	NC_052329.1	LOC120018889	protein_coding	28519008	28520198	0	ADP-ribosylation factor-like protein 14
+SaNama_1.0	24	chr23	NC_052329.1	LOC120018261	protein_coding	28521530	28533426	3	importin subunit alpha-3-like
+SaNama_1.0	24	chr23	NC_052329.1	trim59	protein_coding	28533847	28538341	5	tripartite motif containing 59
+SaNama_1.0	24	chr23	NC_052329.1	smc4	protein_coding	28538498	28559801	19	structural maintenance of chromosomes 4
+SaNama_1.0	24	chr23	NC_052329.1	ift80	protein_coding	28560000	28637340	55	intraflagellar transport 80 homolog (Chlamydomonas)
+SaNama_1.0	25	chr8	NC_052314.1	LOC120051977	protein_coding	56512678	56514308	0	E3 ubiquitin-protein ligase TRIM39-like
+SaNama_1.0	25	chr8	NC_052314.1	LOC120052210	pseudogene	56518715	56520010	0	
+SaNama_1.0	25	chr8	NC_052314.1	LOC120052211	protein_coding	56532550	56534172	0	E3 ubiquitin-protein ligase TRIM39-like
+SaNama_1.0	25	chr8	NC_052314.1	LOC120051978	protein_coding	56541040	56544708	1	pleiotropic regulator 1
+SaNama_1.0	25	chr8	NC_052314.1	LOC120051979	protein_coding	56551588	56553213	0	E3 ubiquitin-protein ligase TRIM39-like
+SaNama_1.0	25	chr8	NC_052314.1	LOC120052212	pseudogene	56558515	56561363	0	
+SaNama_1.0	25	chr8	NC_052314.1	LOC120052876	protein_coding	56569096	56570727	0	E3 ubiquitin-protein ligase TRIM21-like
+SaNama_1.0	25	chr8	NC_052314.1	LOC120052878	protein_coding	56591800	56593431	0	E3 ubiquitin-protein ligase TRIM21-like
+SaNama_1.0	26	chr13	NC_052319.1	LOC120058349	protein_coding	23865527	23911582	7	pleckstrin homology domain-containing family M member 3-like
+SaNama_1.0	26	chr13	NC_052319.1	LOC120058350	protein_coding	23933474	23936633	2	frizzled-5-like
+SaNama_1.0	26	chr13	NC_052319.1	LOC120058352	protein_coding	23939889	23953504	18	cyclin-Y-like protein 1
+SaNama_1.0	26	chr13	NC_052319.1	creb1b	protein_coding	23964307	23977316	2	cAMP responsive element binding protein 1b
+SaNama_1.0	27	chr21	NC_052327.1	LOC120066532	lncRNA	15400872	15401333	0	uncharacterized LOC120066532
+SaNama_1.0	27	chr21	NC_052327.1	LOC120066131	protein_coding	15431196	15443188	3	bromodomain-containing protein 1-like
+SaNama_1.0	28	chr27	NC_052333.1	slc39a7	protein_coding	30229701	30238536	0	solute carrier family 39 member 7
+SaNama_1.0	28	chr27	NC_052333.1	LOC120022097	protein_coding	30241870	30260394	0	retinoic acid receptor RXR-beta-A
+SaNama_1.0	28	chr27	NC_052333.1	LOC120022635	protein_coding	30282923	30330052	11	collagen alpha-1(V) chain-like
+SaNama_1.0	29	chr3	NC_052309.1	LOC120037493	protein_coding	72703204	72731715	28	carbonic anhydrase-related protein 10-like
+SaNama_1.0	29	chr3	NC_052309.1	LOC120037372	protein_coding	72741151	72747869	0	SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily E member 1-like
+SaNama_1.0	29	chr3	NC_052309.1	si:dkey-283b1.7	protein_coding	72748206	72754181	2	von Willebrand factor C domain-containing protein 2-like
+SaNama_1.0	29	chr3	NC_052309.1	rpl23	protein_coding	72755842	72758841	2	ribosomal protein L23
+SaNama_1.0	29	chr3	NC_052309.1	LOC120037310	protein_coding	72762941	72795450	8	rho GTPase-activating protein 27-like
+SaNama_1.0	29	chr3	NC_052309.1	LOC120037529	protein_coding	72796318	72799496	5	cytochrome c oxidase assembly factor 3 homolog, mitochondrial-like
+SaNama_1.0	30	chr15	NC_052321.1	LOC120059766	protein_coding	12317487	12539245	57	usherin-like
+SaNama_1.0	31	chr7	NC_052313.1	LOC120050639	lncRNA	36950096	36951936	0	uncharacterized LOC120050639
+SaNama_1.0	32	chr10	NC_052316.1	LOC120054257	protein_coding	23013455	23141667	53	voltage-dependent R-type calcium channel subunit alpha-1E-like
+SaNama_1.0	33	chr25	NC_052331.1	LOC120020312	protein_coding	36079528	36102514	0	GTP-binding protein Rheb-like
+SaNama_1.0	34	chr2	NC_052308.1	LOC120025224	protein_coding	29601071	29623517	1	complement C1q-like protein 4
+SaNama_1.0	34	chr2	NC_052308.1	smarcc2	protein_coding	29635741	29649133	0	SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily c, member 2
+SaNama_1.0	34	chr2	NC_052308.1	myl6	protein_coding	29652217	29661724	0	myosin, light chain 6, alkali, smooth muscle and non-muscle
+SaNama_1.0	34	chr2	NC_052308.1	tsfm	protein_coding	29662080	29664375	0	Ts translation elongation factor, mitochondrial
+SaNama_1.0	34	chr2	NC_052308.1	endou	protein_coding	29669235	29676944	0	endonuclease, polyU-specific
+SaNama_1.0	34	chr2	NC_052308.1	LOC120025242	protein_coding	29682890	29683882	0	neurogenic differentiation factor 4-like

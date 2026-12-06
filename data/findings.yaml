@@ -66,6 +66,21 @@ phases:
           come from one source, so this is a map of candidates. See the next card for
           genes.
         evidence: analyses/02-snv-scan/snv_scan_summary.SaNama_1.0.tsv, snv_scan_splits, snv_scan_chrom, snv_scan_windows_1Mb; gannet variants/snv_scan/SaNama_1.0/
+      - claim: The SNV result is stronger when every fish must have reads
+        verdict: supported
+        text: >-
+          The first scan pooled reads by group, so one deep fish could carry a group. Asking
+          for two or more reads in every fish at a site keeps 3.8 million testable SNVs on
+          SaNama_1.0 and 3.2 million on the siscowet assembly. Near-fixed sites fall to
+          10,898 and 10,670 - now the same on the two references - while the best competing
+          split falls much further, to 3,089 and 2,539, and the median split to about 250.
+          The ecotype split is 3.5 and 4.2 times the next split, up from 2.2 and 1.4. Most of
+          the 82,262 sites first counted on the siscowet assembly were in tandem satellite
+          arrays where two fish, bc2041 and bc2096, hold nearly all the reads. On SaNama_1.0
+          the ten strongest peaks all remain; 34 peak regions with 133 genes are left of 79
+          with 274. The peak threshold was not lowered with the site count, so some of the
+          47 earlier peaks that no longer reach it may be real. The earlier cards and tables use the first scan.
+        evidence: analyses/02-snv-scan-perfish2/snv_scan_filter_comparison.tsv, snv_scan_peaks.SaNama_1.0.tsv, snv_scan_peak_genes.SaNama_1.0.tsv; code/02.12-run-per-fish-depth.sh; gannet variants/snv_scan_perfish2/
       - claim: The SNV result holds on the second reference
         verdict: partly
         text: >-
@@ -244,6 +259,17 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: The SNV scan with and without a requirement of reads in every fish, on each reference.
+      file: analyses/02-snv-scan-perfish2/snv_scan_filter_comparison.tsv
+      columns:
+        - {key: reference, label: Reference}
+        - {key: filter, label: Filter}
+        - {key: testable, label: Testable SNVs, num: true}
+        - {key: near_fixed, label: Near-fixed (ecotype), num: true}
+        - {key: best_other_split, label: Next best split, num: true}
+        - {key: median_other_split, label: Median split, num: true}
+        - {key: rank, label: Ecotype rank of 35, num: true}
+        - {key: ratio_to_next, label: Ecotype over next best, num: true, digits: 1}
     - title: The SNV scan on each reference. Near-fixed sites for the lean v siscowet split, and for the other 34 ways to split the eight fish 4 v 4.
       file: analyses/02-snv-scan/snv_scan_by_reference.tsv
       columns:

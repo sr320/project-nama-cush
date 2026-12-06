@@ -14,7 +14,8 @@ Reads are then pooled over the four fish of each group, as in the chr1 scan
 (01.2) and the SV summary (02.4): a site is testable with >= MIN_READS reads in
 each group and near-fixed when the variant read fraction differs by >= 0.9.
 The same count is made for all 35 ways of splitting the eight fish 4 v 4.
-Set DROP_FISH=<fish>[,<fish>] in the environment to leave fish out.
+Set DROP_FISH=<fish>[,<fish>] in the environment to leave fish out, and
+MIN_FISH_READS=<n> to require n reads in every fish at a site.
 
 scan writes, in <out_dir>:
   sites.<chrom>.tsv    near-fixed sites for the ecotype split
@@ -43,6 +44,10 @@ ALL = LEAN + SISC
 SPLITS = [g for g in itertools.combinations(ALL, len(LEAN))
           if len(LEAN) != len(SISC) or ALL[0] in g]                    # 35 for 4 v 4 and for 4 v 3
 MIN_READS = 8
+# MIN_FISH_READS=2 (environment) also asks for that many reads in every fish, so
+# a group cannot be carried by one fish (as in the satellite arrays of the
+# siscowet assembly, where two fish hold nearly all the reads). Default 0: off.
+MIN_FISH = int(os.environ.get("MIN_FISH_READS", "0"))
 NEAR = 0.9
 WIN = 1_000_000
 
@@ -110,12 +115,13 @@ def scan(dv_dir, chrom, out):
                     tot[i, j] = dp[b]
 
     pos = np.array([x[0] for x in sites], dtype=np.int64)
+    every = (tot >= MIN_FISH).all(1)
     with open(f"{out}/splits.{chrom}.tsv", "w") as o:
         o.write("chrom\tgroup_a\ttestable\tnear_fixed\tis_ecotype_split\n")
         for g in SPLITS:
             a = np.array([x in g for x in ALL])
             an, bn = tot[:, a].sum(1), tot[:, ~a].sum(1)
-            ok = (an >= MIN_READS) & (bn >= MIN_READS)
+            ok = (an >= MIN_READS) & (bn >= MIN_READS) & every
             d = np.zeros(n)
             d[ok] = alt[ok][:, a].sum(1) / an[ok] - alt[ok][:, ~a].sum(1) / bn[ok]
             near = ok & (np.abs(d) >= NEAR)

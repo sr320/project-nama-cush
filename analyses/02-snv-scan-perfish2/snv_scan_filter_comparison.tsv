@@ -1,0 +1,5 @@
+reference	filter	testable	near_fixed	best_other_split	median_other_split	rank	ratio_to_next
+SaNama_1.0	Pooled reads only	6148918	23927	11060	2735	1	2.2
+SaNama_1.0	2 or more reads in every fish	3826407	10898	3089	261	1	3.5
+Pre-purge siscowet assembly	Pooled reads only	8581219	82262	57031	26010	1	1.4
+Pre-purge siscowet assembly	2 or more reads in every fish	3210951	10670	2539	240	1	4.2
