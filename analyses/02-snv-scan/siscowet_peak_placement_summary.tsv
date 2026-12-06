@@ -1,0 +1,5 @@
+placement	windows	near_fixed	windows_on_sanama_peak	near_fixed_on_sanama_peak
+At least half aligned, to a chromosome	40	9556	25	7028
+At least half aligned, to an unplaced scaffold	5	654	0	0
+Under half aligned	106	23384	4	700
+All peak windows	151	33594	29	7728

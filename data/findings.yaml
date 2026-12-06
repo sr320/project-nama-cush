@@ -33,9 +33,23 @@ phases:
           three best competing splits all put siscowet bc2073 with the leans. Nearly every
           site, 81,878 of 82,262, has the non-reference allele in lean - this assembly is a
           siscowet with both haplotypes kept, so the scan finds where leans differ from it and
-          is blind to the reverse. The contigs are not yet placed on chromosomes, so it is not
-          known whether the strongest ones are the SaNama_1.0 peaks.
+          is blind to the reverse.
         evidence: analyses/02-snv-scan/snv_scan_summary.siscowet_prepurge.tsv, snv_scan_splits.siscowet_prepurge.tsv; gannet variants/snv_scan/siscowet_prepurge/
+      - claim: The strongest peaks are the same regions on both references
+        verdict: partly
+        text: >-
+          The 144 siscowet contigs with a 1 Mb window of 100 or more near-fixed SNVs were
+          aligned to SaNama_1.0 (minimap2 asm5, mapping quality 20 or better). Of their 151
+          peak windows, 40 align over at least half their length to a chromosome, and 25 of
+          those land on a SaNama_1.0 scan peak. Together with four partly aligned windows they
+          cover 32 of the 79 SaNama peaks, including the six strongest (chr1 69.5 to 70.1 Mb,
+          chr38 18.8 to 19.1 and 19.8 to 20.1 Mb, chr18, chr10, chr21). But 106 windows,
+          holding 23,384 of the 33,594 near-fixed SNVs, are under half aligned, and 52 of them
+          under a tenth. Twelve, including the top contig ptg006295l, have their best match on
+          one 109 kb unplaced scaffold, NW_024061606.1. So most of the siscowet-reference
+          signal is in sequence SaNama_1.0 lacks, collapses or holds as repeats; which of
+          these has not been checked, and ambiguous repeat alignments count as unaligned here.
+        evidence: analyses/02-snv-scan/siscowet_peak_windows_on_SaNama.tsv, siscowet_peak_placement_summary.tsv; code/02.9-place-siscowet-peaks.py; gannet variants/snv_scan/siscowet_prepurge/contigs_vs_SaNama.paf
       - claim: The scan peaks contain candidate genes
         verdict: open
         text: >-
@@ -157,6 +171,22 @@ phases:
         - {key: median_other_split, label: Median split, num: true}
         - {key: rank, label: Ecotype rank of 35, num: true}
         - {key: ratio_to_next, label: Ecotype over next best, num: true, digits: 1}
+    - title: Where the 151 peak windows of the siscowet-reference scan fall on SaNama_1.0.
+      file: analyses/02-snv-scan/siscowet_peak_placement_summary.tsv
+      columns:
+        - {key: placement, label: Placement on SaNama_1.0}
+        - {key: windows, label: Windows, num: true}
+        - {key: near_fixed, label: Near-fixed SNVs, num: true}
+        - {key: windows_on_sanama_peak, label: Windows on a SaNama peak, num: true}
+        - {key: near_fixed_on_sanama_peak, label: Their near-fixed SNVs, num: true}
+    - title: The 15 strongest peak windows on the siscowet reference and their best match on SaNama_1.0.
+      file: analyses/02-snv-scan/siscowet_top_peak_windows.tsv
+      columns:
+        - {key: window, label: Siscowet contig window}
+        - {key: near_fixed, label: Near-fixed, num: true}
+        - {key: best_sanama_location, label: Best SaNama_1.0 match}
+        - {key: percent_aligned, label: Window aligned (%), num: true}
+        - {key: sanama_peak, label: SaNama scan peak}
     - title: The 15 strongest peak regions of the SNV scan, SaNama_1.0, with the protein-coding gene that carries the most near-fixed SNVs in each.
       file: analyses/02-snv-scan/snv_scan_top_peaks.SaNama_1.0.tsv
       columns:
