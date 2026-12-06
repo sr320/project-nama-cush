@@ -121,6 +121,17 @@ phases:
           is a first pass on window fractions, not the DSS analysis in the plan, and it has not
           been rerun without the shallowest fish.
         evidence: analyses/02-methylation/meth_summary.SaNama_1.0.tsv, meth_splits, meth_chrom, meth_per_fish
+      - claim: On the siscowet reference the ecotype split ranks first for methylation, narrowly
+        verdict: partly
+        text: >-
+          The same comparison on the pre-purge siscowet assembly has 1,671,080 testable 1 kb
+          windows and 4,246 that differ between the ecotypes. Here the ecotype split is first
+          of the 35, but only 1.08 times the next (3,942; median 2,667), and the next is again
+          the split that swaps siscowet bc2073 with lean bc2070. More windows are more
+          methylated in lean (2,686) than in siscowet (1,560), as on SaNama_1.0. So across the
+          two references the ecotype split is first or second by a few percent - a weak signal
+          that depends on where bc2073 belongs, far short of the SNV result.
+        evidence: analyses/02-methylation/meth_by_reference.tsv, meth_summary.siscowet_prepurge.tsv, meth_splits.siscowet_prepurge.tsv; gannet methylation/siscowet_prepurge/ecotype_windows/
       - claim: Methylation differences sit at the SNV peaks
         verdict: partly
         text: >-
@@ -128,7 +139,10 @@ phases:
           would be expected from the windows testable there. Sixteen are in one peak, chr41 2.2
           to 2.4 Mb, which holds the longest run found - nine consecutive windows (2.242 to
           2.251 Mb) 47 points less methylated in siscowet. So some methylation differences
-          probably follow the local genotype; that has not been tested read by read.
+          probably follow the local genotype; that has not been tested read by read. On the
+          siscowet reference the pattern repeats - 124 of the 4,246 differing windows lie in
+          the 151 SNV peak windows, about 47 expected - with 16 on ptg001861l, the contig that
+          places on the chr38 IGF-I peak, and 7 on ptg002259l (chr1 69.5 to 70.1 Mb).
         evidence: analyses/02-methylation/meth_dmr.SaNama_1.0.tsv; analyses/02-snv-scan/snv_scan_peaks.SaNama_1.0.tsv; gannet methylation/SaNama_1.0/ecotype_windows/
       - claim: Structural variants can be called from these HiFi reads
         verdict: supported
@@ -236,6 +250,18 @@ phases:
         - {key: top_gene, label: Top gene}
         - {key: top_gene_product, label: Product}
         - {key: near_fixed_in_top_gene, label: In gene, num: true}
+    - title: The methylation comparison on each reference. 1 kb windows that differ by 25 points or more with no overlap between groups, for the lean v siscowet split and the other 34 splits.
+      file: analyses/02-methylation/meth_by_reference.tsv
+      columns:
+        - {key: reference, label: Reference}
+        - {key: testable, label: Testable windows, num: true}
+        - {key: dmw, label: Differing (ecotype), num: true}
+        - {key: higher_in_lean, label: Higher in lean, num: true}
+        - {key: higher_in_siscowet, label: Higher in siscowet, num: true}
+        - {key: best_other_split, label: Next best split, num: true}
+        - {key: median_other_split, label: Median split, num: true}
+        - {key: rank, label: Ecotype rank of 35, num: true}
+        - {key: ratio_to_next, label: Ecotype over next best, num: true, digits: 2}
     - title: CpG methylation in each fish on SaNama_1.0, liver. The last column is the share of reads at CpGs that are methylated.
       file: analyses/02-methylation/meth_per_fish.SaNama_1.0.tsv
       columns:

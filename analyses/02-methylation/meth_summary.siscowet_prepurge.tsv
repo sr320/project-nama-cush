@@ -1,0 +1,11 @@
+reference	metric	value
+siscowet_prepurge	sequences	23608
+siscowet_prepurge	testable_windows	1671080
+siscowet_prepurge	dmw	4246
+siscowet_prepurge	dmw_higher_in_siscowet	1560
+siscowet_prepurge	dmw_higher_in_lean	2686
+siscowet_prepurge	dmr_regions	3908
+siscowet_prepurge	dmr_regions_2plus_windows	283
+siscowet_prepurge	best_other_split	3942
+siscowet_prepurge	median_other_split	2667
+siscowet_prepurge	rank_of_ecotype_split	1

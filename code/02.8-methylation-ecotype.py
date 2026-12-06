@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lean v siscowet comparison of CpG methylation in 1 kb windows.
 
-  02.8-methylation-ecotype.py scan    <meth_dir> <chrom> <out_dir>
+  02.8-methylation-ecotype.py scan    <meth_dir> <chrom | @file_of_names> <out_dir>
   02.8-methylation-ecotype.py combine <out_dir> <reference_name> <fai>
 
 <meth_dir> holds <fish>.cpg.bed.gz from 02-methylation.sh (modkit pileup,
@@ -47,7 +47,7 @@ def scan(meth_dir, chrom, out):
                              capture_output=True, text=True, check=True).stdout
         a = np.array(txt.split(), dtype=np.int64).reshape(-1, 3)
         cols.append(a)
-    nwin = int(max(a[:, 0].max() for a in cols if len(a))) // WIN + 1
+    nwin = max((int(a[:, 0].max()) for a in cols if len(a)), default=-1) // WIN + 1   # 0 for a contig with no CpG rows
     valid = np.zeros((nwin, 8), dtype=np.int32)
     mod = np.zeros((nwin, 8), dtype=np.int32)
     ncpg = np.zeros((nwin, 8), dtype=np.int32)
@@ -141,7 +141,12 @@ def combine(out, ref, fai):
 if __name__ == "__main__":
     if sys.argv[1] == "scan":
         os.makedirs(sys.argv[4], exist_ok=True)
-        scan(sys.argv[2], sys.argv[3], sys.argv[4])
+        if sys.argv[3].startswith("@"):        # a file of sequence names, for assemblies of many contigs
+            for c in open(sys.argv[3][1:]).read().split():
+                if not os.path.exists(f"{sys.argv[4]}/{c}.done"):
+                    scan(sys.argv[2], c, sys.argv[4])
+        else:
+            scan(sys.argv[2], sys.argv[3], sys.argv[4])
     elif sys.argv[1] == "combine":
         combine(sys.argv[2], sys.argv[3], sys.argv[4])
     else:
