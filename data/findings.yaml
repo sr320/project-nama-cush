@@ -7,13 +7,13 @@
 answer:
   as_of: "2026-12-06"
   text: >-
-    So far, DNA sequence and not liver methylation - and most surely at two places. Lean and
-    siscowet carry different haplotypes on chr38 at 18.9 to 20.1 Mb, around IGF1, and on chr10 at
-    43.8 Mb, at ptprc, in our eight fish and again in six unrelated public Lake Superior genomes.
-    The other regions that separate our fish, including the strongest on chr1, do not appear in
-    the public fish and probably reflect family: our eight are hatchery fish in four families,
-    with only one siscowet outside the main sib family. The methylation differences found so far
-    follow family too. Fourteen fish is still few; the public population samples are next.
+    So far, DNA sequence and not liver methylation. Lean and siscowet carry different haplotypes
+    on chr38 at 18.9 to 20.1 Mb, around IGF1, and on chr10 at 43.8 Mb, at ptprc - in our eight
+    fish, in six unrelated public genomes, and in 165 wild Lake Superior fish, where these two
+    regions stand above the whole genome. About a dozen more of our regions, on chr1, chr19 and
+    chr18 among others, also differ in the wild fish but are not fixed. A few of our regions
+    mark only our hatchery families, as do the methylation differences found so far. What these
+    haplotypes do to growth, fat or depth has not been tested.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -136,6 +136,24 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: The scan peaks are differentiated in wild lean and siscowet
+        verdict: supported
+        text: >-
+          The public RAD-seq set PRJNA1565482 - 80 lean and 85 siscowet from four Lake
+          Superior sites, collected 1969 to 1996 - was aligned and genotyped on klone, giving
+          1.15 million SNPs. Genome-wide the ecotypes barely differ (Fst 0.021). Of our 32
+          peaks with enough SNPs to test, 15 are more differentiated than 95 % of 5,000
+          random windows of the same length and 8 more than 99 %, where about 1.6 and 0.3
+          would be expected. The strongest are chr38 18.9 to 19.0 Mb at IGF-I (Fst 0.48, above
+          every random window) and chr10 43.8 Mb at ptprc (0.45), then chr19 29.5, chr1 76.7
+          (SOX-6-like), chr19 17.3, chr1 69.5 to 70.1 and chr18 22.5 (ephrin-A5-like), at 0.24
+          to 0.33. Comparing the ecotypes only inside the same collection site gives nearly
+          the same result (13 of 32), so it is not a difference between sites. Four peaks -
+          chr21 15.1, chr29 36.4, chr33 and chr37 - show nothing and look particular to our
+          hatchery families. The chr1 peaks are real but not fixed (allele frequencies differ
+          by up to 0.66), which is why three public fish per ecotype did not show them. RAD
+          sites are sparse and genotypes come from low depth; the GBS set is still to come.
+        evidence: analyses/03-popgen/rad.peaks.tsv; code/03.8-popgen-align-klone.sbatch, 03.11-popgen-call-klone.sbatch, 03.14-popgen-peak-test.py; gannet popgen/peak_test/
       - claim: The scan peaks replicate in independent fish
         verdict: partly
         text: >-
@@ -415,6 +433,17 @@ phases:
         - {key: siscowet_trio_together, label: Siscowet sibs together}
         - {key: lean_full_sibs_together, label: Lean full sibs together}
         - {key: lean_half_sibs_together, label: Lean half sibs together}
+    - title: Our 20 strongest peaks in 165 wild fish (RAD-seq, 80 lean and 85 siscowet). Fst is lean v siscowet; the last number is the percentage of random windows with Fst as high.
+      file: analyses/03-popgen/rad_peaks_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: near_fixed_hifi, label: Near-fixed in our fish, num: true}
+        - {key: snps, label: RAD SNPs, num: true}
+        - {key: fst, label: Fst}
+        - {key: fst_within_site, label: Fst within site}
+        - {key: max_freq_diff, label: Largest frequency difference}
+        - {key: random_as_high_pct, label: Random windows as high (%)}
+        - {key: genes, label: Protein-coding genes}
     - title: The 15 strongest peaks of our scan (reads required in every fish) and the near-fixed SNVs found in them in the six public whole genomes alone and in all 14 fish.
       file: analyses/03-wgs-replication/top_peaks_replication.tsv
       columns:
