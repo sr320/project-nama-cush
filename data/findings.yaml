@@ -6,9 +6,9 @@ phases:
     title: "Phase 2: variants and methylation, genome-wide"
     updated: "2026-12-05"
     summary: >-
-      Structural variants are done on both references and per-fish DeepVariant genotypes on
-      SaNama_1.0. Genome-wide methylation is running on raven; DeepVariant on the siscowet
-      reference is next.
+      Structural variants and per-fish DeepVariant genotypes are done on both references.
+      Genome-wide methylation is running on raven. The ecotype scan of the DeepVariant calls
+      has not been run.
     findings:
       - claim: Structural variants can be called from these HiFi reads
         verdict: supported
@@ -66,6 +66,18 @@ phases:
           bases of a sequence, which happened three times. The ecotype scan across all
           chromosomes has not been run yet.
         evidence: analyses/02-deepvariant/stats.SaNama_1.0.tsv; gannet variants/deepvariant/SaNama_1.0/
+      - claim: Leans differ from the siscowet reference more than siscowet do
+        verdict: partly
+        text: >-
+          On the pre-purge siscowet assembly (23,608 contigs over 10 kb) the four leans have
+          1.5 to 2.7 million homozygous-variant calls each. Three siscowet have 0.77 to 0.88
+          million; the fourth, bc2073, has 1.5 million, as many as the lowest lean. Depth does
+          not explain the lean excess - the shallowest lean (3.8x) has more than the deepest
+          siscowet (15.6x). This is what a siscowet-derived reference should give and says
+          nothing yet about which sites matter. Why bc2073 sits apart from the other siscowet
+          is not known. The first and last 200 bp of each contig are not called (last 200 bp
+          only in bc2069, bc2070 and bc2071).
+        evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
     - title: Structural variants called in each fish on its own, SaNama_1.0. Counts rise with depth.
       file: analyses/02-sv/sv_per_fish.SaNama_1.0.tsv
@@ -81,6 +93,16 @@ phases:
         - {key: BND, label: Breakends, num: true}
     - title: DeepVariant calls passing its filter in each fish, 42 chromosomes of SaNama_1.0. Counts rise with depth.
       file: analyses/02-deepvariant/stats.SaNama_1.0.tsv
+      columns:
+        - {key: sample, label: Fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: depth_x, label: Depth (x), num: true, digits: 1}
+        - {key: pass_snvs, label: SNVs, num: true}
+        - {key: pass_indels, label: Indels, num: true}
+        - {key: pass_het, label: Heterozygous, num: true}
+        - {key: pass_hom_alt, label: Homozygous variant, num: true}
+    - title: DeepVariant calls passing its filter in each fish, pre-purge siscowet assembly. Depth is from the SaNama_1.0 alignment.
+      file: analyses/02-deepvariant/stats.siscowet_prepurge.tsv
       columns:
         - {key: sample, label: Fish}
         - {key: ecotype, label: Ecotype}

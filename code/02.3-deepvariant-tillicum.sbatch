@@ -75,7 +75,9 @@ start=$(date +%s)
 # CallVariantsOutput group") when it meets a variant in the last few bases of a
 # sequence. Seen three times on SaNama_1.0: 40 bp from the end of NW_024057680.1, 26 bp
 # from the end of the mitochondrion NC_036392.1, 62 bp from the end of
-# NC_052314.1. So the last TRIM bp of every sequence are not called.
+# NC_052314.1. On the siscowet contigs it also happened at the start (positions
+# 18, 62 and 71 of three contigs). So the first and last TRIM bp of every
+# sequence are not called.
 # SaNama_1.0: the 42 chromosomes (NC_0523*) only. siscowet_prepurge: every
 # contig longer than 10 kb.
 TRIM=200
@@ -83,7 +85,7 @@ case $REF_NAME in
   SaNama_1.0)        KEEP='$1 ~ /^NC_0523/' ;;
   siscowet_prepurge) KEEP='$2 > 10000' ;;
 esac
-awk -v OFS='\t' -v t=$TRIM "$KEEP"' {print $1, 0, $2 - t}' "ref/$FA.fai" > "ref/intervals.$s.bed"
+awk -v OFS='\t' -v t=$TRIM "$KEEP"' {print $1, t, $2 - t}' "ref/$FA.fai" > "ref/intervals.$s.bed"
 INTERVALS=(--interval-file "ref/intervals.$s.bed")
 rm -f "vcf/$s.g.vcf.gz" "vcf/$s.vcf.gz" "vcf/$s.time"
 

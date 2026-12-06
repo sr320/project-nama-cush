@@ -1,0 +1,9 @@
+sample	ecotype	reference	depth_x	pool_name	records	pass	pass_snvs	pass_indels	pass_het	pass_hom_alt
+bc2041	lean	siscowet_prepurge	10.4	AS-266_Goetz-Pool1	15107331	5715471	4685050	1030421	2930834	2723534
+bc2068	lean	siscowet_prepurge	5.8	AS-306_Goetz-Pool3_FA092	6039894	3525570	2859707	665863	1661427	1837940
+bc2069	lean	siscowet_prepurge	3.8	AS-266_Goetz-Pool2	3990711	2544193	2085074	459119	1002178	1531814
+bc2070	lean	siscowet_prepurge	7.8	AS-266_Goetz-Pool2	8549732	4597004	3726195	870809	2305441	2246524
+bc2071	siscowet	siscowet_prepurge	8.6	AS-266_Goetz-Pool1	5174966	2855190	2271610	583580	1953275	877803
+bc2072	siscowet	siscowet_prepurge	6.1	AS-266_Goetz-Pool1	3773037	2285499	1827641	457858	1419500	851883
+bc2073	siscowet	siscowet_prepurge	9.8	AS-266_Goetz-Pool2	7023994	3751527	2997492	754035	2214021	1496275
+bc2096	siscowet	siscowet_prepurge	15.6	AS-306_Goetz-Pool3_FA253	8714019	3602882	2850167	752715	2791503	770739
