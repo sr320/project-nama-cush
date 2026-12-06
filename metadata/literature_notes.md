@@ -15,7 +15,8 @@ BioSample attributes; where only the abstract was available the table says so.
 | Smith 2026 lean region, 70 significant SNPs | chr1 67-73.4 Mb | peak 1, chr1 69.5-70.1 Mb, 964 sites (our strongest) | inside |
 | Smith 2026 putative inversion (inveRsion, BIC 140, freq 0.45) | chr1 68.12-83.05 Mb (max extent) | peaks 1, 8, 48, 52 | inside |
 | Smith 2026 putative inversions | chr7 48.8-60.4, chr40 16.2-23.4, chr42 11.1-22.1 Mb | peaks 17, 45 (chr7); 13, 77 (chr40); 27 (chr42) | inside |
-| Smith 2026 5-Mb PBS siscowet region | chr38 (coordinates in Supp. 5) | peaks 2 and 6 | same chromosome only |
+| Smith 2026 siscowet and lean regions | chr38 17.4-21.6 Mb; max siscowet Z-PBS 15.4 | peaks 2 and 6 (IGF1) | inside |
+| Smith 2026 lean region with POSA in Wnt5a | chr16 36.1-42.3 Mb | peaks 25 and 49 | inside |
 | Smith 2020 growth / condition QTL FL2, CF1 on Sna1 | about chr1 52.9-77.9 Mb (from cM, approximate) | peaks 1, 8, 16, 38, 48 and the 60-80 Mb block | inside |
 | Bernos 2024 outliers (Great Slave Lake) | "mostly chr10, chr13, chr38", no bp in main text | peaks 2, 4, 6 on chr38 and chr10 | same chromosomes only |
 | Euclide 2022 lipid SNP CLocus_14988 | chr13:22.64 Mb | peak 47, chr13 23.9-24.0 Mb | 1.3 Mb |
@@ -28,6 +29,22 @@ Euclide 2022 are the next leads. Euclide's fish are lean x siscowet
 families raised in a common garden, so a lipid and condition signal there is heritable and not
 environmental. Euclide's Mb positions come from aligning de novo RAD loci to the lake trout genome
 (cited with a mistyped accession), so treat them as approximate until the loci are realigned.
+
+### Genome-wide comparison with Smith 2026
+
+Using Smith's supplements (133 region-by-ecotype calls and 100 kb PBS windows; script
+`code/03.1-compare-smith2026.py`, output `analyses/03-literature/peaks_vs_smith2026.SaNama_1.0.tsv`):
+
+- **28 of our 79 peaks fall inside a Smith region.** Moving each peak to a random place on its own
+  chromosome gives a mean of 10, and no shuffle in 1,000 reached more than 21. So the overlap is far
+  above what the size and chromosome of the regions would give by chance.
+- **8 of our 10 strongest peaks overlap** (1, 2, 3, 4, 6, 8, 9, 10). The exceptions are peak 5
+  (chr21 15.1-15.5 Mb) and peak 7 (chr8 56.5-56.6 Mb). 28 peaks also reach a Z-PBS above 3 for
+  lean or siscowet inside the peak (genome 99th percentile is 4.3 for lean, 4.1 for siscowet).
+- What this means: wild Lake Superior fish sampled in 1969-1996 and our eight HiFi fish separate at
+  the same places. The samples are different fish and decades (Smith: wild fish 1969-1996;
+  ours: probably the Goetz lines from 2006 gametes, whose leans come from Gull Island Shoal, one of
+  Smith's Apostle Islands sites), so a third of our peaks are replicated at the population level. The other two thirds need the population data in A7 before they count.
 
 ## 2. Corrections to PLAN.md section 3.2
 
@@ -48,8 +65,9 @@ environmental. Euclide's Mb positions come from aligning de novo RAD loci to the
 ## 3. Where our eight HiFi fish may come from (needs the records)
 
 Goetz 2010, Goetz 2016, Goetz 2023 and Euclide 2022 all use one common-garden program: lean and
-siscowet lines from wild Lake Superior gametes taken in 2006 (lean near the Apostle Islands,
-siscowet about 320 km east, near Marquette), raised at the Great Lakes WATER Institute (UW-Milwaukee)
+siscowet lines from wild Lake Superior gametes taken in October 2006 (lean: fry from 24 x 24 wild spawners on
+Gull Island Shoal, western Lake Superior; siscowet: 12 females x 2-3 males netted at 109 m northeast
+of Marquette; Goetz 2010 Methods), raised at the Great Lakes WATER Institute (UW-Milwaukee)
 and then at NADF (UW-Stevens Point, Bayfield). In 2011 these lines were crossed into F1 families
 including **hybrids (LxS and SxL)**. Our BAMs carry the read group `AS-266_Goetz-Pool1`.
 
@@ -76,12 +94,16 @@ finding.
   (RRBS, embryos; Matlosz 2022) and Coregonus species pairs (WGBS, liver; Venney 2024), where outlier
   SNPs overlapped methylation differences 8-66 times more than expected but cis effects were not
   tested. The within-fish cis test in A5 has no precedent in this group.
+- **hp (Osborne 2026 candidate).** Goetz 2010 found haptoglobin higher in siscowet liver than lean
+  by read frequency, confirmed by qPCR (Table 3, P = 0.044), in common-garden fish. That is liver,
+  our tissue, so A4 and A8 should look at methylation and expression at *hp* directly. No SNV scan
+  peak contains *hp*.
 - **A8.** For the ecotype contrast in PRJNA316738, use the non-parasitized groups (NPLL v NPSL, 6 v 6).
   Fish there are identified only by library name.
 
 ## 5. Not obtained
 
-Smith 2026 Supplemental Material 2, 4 and 5 (coordinates of the 94 regions, the 601 SNPs and the PBS regions); Bernatchez 2016 and Goetz 2010 full text (whether haptoglobin appears);
+Bernatchez 2016 full text;
 Bernos 2024 Table S3; Euclide's bp bounds for the chr38 QTL; delayed-rediploidization coordinates
 for SaNama_1.0 (Smith 2022 shows them only in a figure); Lien 2016 and Gundappa 2022 supplementary
 coordinates.
