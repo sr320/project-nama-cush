@@ -65,6 +65,9 @@
   header h1 { margin: 0; font-size: 28px; letter-spacing: -0.01em; }
   header p { margin: 4px 0 0; color: var(--text-secondary); }
   header .tagline { margin: 6px 0 0; font-size: 18px; font-style: italic; color: var(--text-primary); }
+  header .answer { margin: 12px 0 0; padding: 12px 16px; max-width: 860px; border-left: 3px solid var(--fill); }
+  header .answer p { margin: 0; font-size: 17px; line-height: 1.45; color: var(--text-primary); }
+  header .answer .asof { margin-top: 6px; font-size: 13px; color: var(--text-muted); }
   header .asklink { margin: 10px 0 0; font-size: 14px; }
   .updated { font-size: 13px; color: var(--text-muted); margin-top: 8px; }
   .warn { margin-top: 12px; font-size: 13px; color: var(--text-secondary); }
@@ -171,6 +174,7 @@
   <header>
     <h1>Project nama cush</h1>
     <p class="tagline">What makes a lean a lean and a siscowet a siscowet.</p>
+    <div class="card answer" id="answer" hidden></div>
     <p>Genomic and epigenomic basis of lake trout (<i>Salvelinus namaycush</i>) ecotypes, from eight PacBio HiFi genomes with native methylation and from public data.</p>
     <p class="asklink"><a href="ask.html">Ask a question about the project →</a></p>
     <div class="updated" id="updated">Loading…</div>
@@ -248,6 +252,13 @@
   $("updated").innerHTML = `Updated ${esc(when.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }))}` +
     (data.commit ? ` from <a href="${esc(data.repo_url)}/commit/${esc(data.commit)}">${esc(data.commit)}</a>` : "");
   if (!data.gannet_available) { $("warn").hidden = false; $("warn").textContent = "Gannet could not be read; the On gannet columns may be empty."; }
+
+  const A = (data.findings || {}).answer;
+  if (A && A.text) {
+    $("answer").hidden = false;
+    $("answer").innerHTML = `<p>${esc(A.text)}</p><p class="asof">The answer so far, as of ${esc(A.as_of)}; rewritten as results come in.` +
+      (A.stale ? " Results have changed since and this is due for revision." : "") + ` <a href="#h-results">Results</a></p>`;
+  }
 
   const current = data.phases.filter((p) => p.status === "in_progress").map((p) => p.title);
   const depths = data.hifi.map((f) => f.depth).filter((d) => d != null);

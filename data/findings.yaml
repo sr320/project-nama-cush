@@ -1,6 +1,17 @@
 # Results shown on the dashboard, newest phase first. Edit as analyses finish.
 # verdict: supported | partly | not_supported | open
 # Every statement here should be traceable to a file named in `evidence`.
+# answer: the one or two sentences at the top of the dashboard - what, on present evidence, makes a
+# lean a lean and a siscowet a siscowet. Rewrite it and set as_of whenever a finding below changes;
+# the page marks it as due for revision when any phase's `updated` is later than as_of.
+answer:
+  as_of: "2026-12-06"
+  text: >-
+    So far, DNA sequence and not liver methylation - lean and siscowet carry different haplotypes
+    at a few dozen regions, most clearly on chr38 around IGF1 and on chr1 at 65 to 77 Mb, while
+    the methylation differences found so far follow family. This rests on eight hatchery fish in
+    four families, with only one siscowet outside the main sib family, so it is provisional until
+    tested in the public population data.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"

@@ -8,7 +8,7 @@ Modelled on project-herring-copy. Nothing on the page is typed in; it is assembl
 * metadata/hifi_samples.tsv     the eight HiFi fish
 * metadata/hifi_bases.tsv       reads and bases per fish (absent until counted)
 * metadata/sra_runs.tsv         the committed SRA run table
-* data/findings.yaml            results per phase, and the genotype table they point to
+* data/findings.yaml            the answer so far, results per phase, and the genotype table they point to
 * gannet (data/data_host.yaml)  raw/hifi/manifest.tsv and raw/<BIOPROJECT>/mirror_manifest.tsv
 * NCBI and GitHub (live)        whether the pangenome data have been released
 * $CHAT_API_URL                 address of the chat service behind site/ask.html (chat/README.md)
@@ -130,8 +130,13 @@ def watch(cfg):
 def findings():
     path = REPO / "data" / "findings.yaml"
     if not path.exists():
-        return {"phases": [], "panel": None}
+        return {"phases": [], "panel": None, "answer": None}
     f = yaml.safe_load(path.read_text())
+    answer = f.get("answer")
+    if answer:
+        # due for revision when any phase was updated after the answer was written
+        latest = max((str(ph.get("updated", "")) for ph in f.get("phases", [])), default="")
+        answer = {"text": answer["text"], "as_of": str(answer["as_of"]), "stale": latest > str(answer["as_of"])}
     panel = f.get("genotype_panel")
     if panel:
         rows = tsv(REPO / panel["file"])
@@ -157,7 +162,7 @@ def findings():
             path_t = REPO / t["file"]
             t["rows"] = tsv(path_t) if path_t.exists() else []
         ph["tables"] = [t for t in tables if t["rows"]]
-    return {"phases": phases, "panel": panel}
+    return {"phases": phases, "panel": panel, "answer": answer}
 
 
 def main():
