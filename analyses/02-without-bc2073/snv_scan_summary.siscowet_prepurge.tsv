@@ -1,0 +1,7 @@
+reference	metric	value
+siscowet_prepurge	sequences	23608
+siscowet_prepurge	testable	7375166
+siscowet_prepurge	near_fixed	102573
+siscowet_prepurge	best_other_split	74734
+siscowet_prepurge	median_other_split	25688
+siscowet_prepurge	rank_of_ecotype_split	1

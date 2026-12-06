@@ -32,8 +32,16 @@ import numpy as np
 
 LEAN = ["bc2041", "bc2068", "bc2069", "bc2070"]
 SISC = ["bc2071", "bc2072", "bc2073", "bc2096"]
+EIGHT = LEAN + SISC                      # column order of meth.<chrom>.npz
+# DROP_FISH=bc2073 (environment) leaves fish out; NPZ_FROM=<dir> reuses the
+# per-window counts of an earlier scan instead of reading the bedMethyl again.
+DROP = [x for x in os.environ.get("DROP_FISH", "").split(",") if x]
+LEAN = [x for x in LEAN if x not in DROP]
+SISC = [x for x in SISC if x not in DROP]
 ALL = LEAN + SISC
-SPLITS = [g for g in itertools.combinations(ALL, 4) if ALL[0] in g]
+KEEP = [EIGHT.index(x) for x in ALL]
+SPLITS = [g for g in itertools.combinations(ALL, len(LEAN))
+          if len(LEAN) != len(SISC) or ALL[0] in g]                    # 35 for 4 v 4 and for 4 v 3
 WIN = 1000
 MIN_READS = 10
 MIN_CPG = 3
@@ -41,22 +49,27 @@ MIN_DIFF = 0.25
 
 
 def scan(meth_dir, chrom, out):
-    cols = []
-    for s in ALL:
-        txt = subprocess.run(f"tabix {meth_dir}/{s}.cpg.bed.gz {chrom} | cut -f2,10,12", shell=True,
-                             capture_output=True, text=True, check=True).stdout
-        a = np.array(txt.split(), dtype=np.int64).reshape(-1, 3)
-        cols.append(a)
-    nwin = max((int(a[:, 0].max()) for a in cols if len(a)), default=-1) // WIN + 1   # 0 for a contig with no CpG rows
-    valid = np.zeros((nwin, 8), dtype=np.int32)
-    mod = np.zeros((nwin, 8), dtype=np.int32)
-    ncpg = np.zeros((nwin, 8), dtype=np.int32)
-    for j, a in enumerate(cols):
-        w = a[:, 0] // WIN
-        np.add.at(valid[:, j], w, a[:, 1])
-        np.add.at(mod[:, j], w, a[:, 2])
-        np.add.at(ncpg[:, j], w, a[:, 1] > 0)
-    np.savez_compressed(f"{out}/meth.{chrom}.npz", valid=valid, mod=mod, ncpg=ncpg)
+    src = os.environ.get("NPZ_FROM")
+    if src:
+        z = np.load(f"{src}/meth.{chrom}.npz")
+        valid, mod, ncpg = z["valid"][:, KEEP], z["mod"][:, KEEP], z["ncpg"][:, KEEP]
+    else:
+        cols = []
+        for s in EIGHT:
+            txt = subprocess.run(f"tabix {meth_dir}/{s}.cpg.bed.gz {chrom} | cut -f2,10,12", shell=True,
+                                 capture_output=True, text=True, check=True).stdout
+            cols.append(np.array(txt.split(), dtype=np.int64).reshape(-1, 3))
+        nwin = max((int(a[:, 0].max()) for a in cols if len(a)), default=-1) // WIN + 1   # 0 for a contig with no CpG rows
+        valid = np.zeros((nwin, 8), dtype=np.int32)
+        mod = np.zeros((nwin, 8), dtype=np.int32)
+        ncpg = np.zeros((nwin, 8), dtype=np.int32)
+        for j, a in enumerate(cols):
+            w = a[:, 0] // WIN
+            np.add.at(valid[:, j], w, a[:, 1])
+            np.add.at(mod[:, j], w, a[:, 2])
+            np.add.at(ncpg[:, j], w, a[:, 1] > 0)
+        np.savez_compressed(f"{out}/meth.{chrom}.npz", valid=valid, mod=mod, ncpg=ncpg)
+        valid, mod, ncpg = valid[:, KEEP], mod[:, KEEP], ncpg[:, KEEP]
 
     usable = (valid >= MIN_READS) & (ncpg >= MIN_CPG)
     ok = usable.all(1)
@@ -78,7 +91,7 @@ def scan(meth_dir, chrom, out):
     with open(f"{out}/dmw.{chrom}.tsv", "w") as o:
         o.write("chrom\tstart\tend\tlean_mean\tsiscowet_mean\tdiff\t" + "\t".join(ALL) + "\tcpgs\n")
         for i, d in zip(*keep):
-            o.write(f"{chrom}\t{i * WIN}\t{(i + 1) * WIN}\t{frac[i, :4].mean():.3f}\t{frac[i, 4:].mean():.3f}\t{d:.3f}\t"
+            o.write(f"{chrom}\t{i * WIN}\t{(i + 1) * WIN}\t{frac[i, :len(LEAN)].mean():.3f}\t{frac[i, len(LEAN):].mean():.3f}\t{d:.3f}\t"
                     + "\t".join(f"{x:.3f}" for x in frac[i]) + f"\t{int(ncpg[i].max())}\n")
     open(f"{out}/{chrom}.done", "w").close()
 

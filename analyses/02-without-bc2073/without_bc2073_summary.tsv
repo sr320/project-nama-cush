@@ -1,0 +1,5 @@
+analysis	reference	ecotype_split	best_other_split	median_other_split	rank	ratio_to_next
+Near-fixed SNVs	SaNama_1.0	43445	21969	3566	1	1.98
+Near-fixed SNVs	Pre-purge siscowet assembly	102573	74734	25688	1	1.37
+Differing methylation windows	SaNama_1.0	5708	7512	4245	4	0.76
+Differing methylation windows	Pre-purge siscowet assembly	8287	9989	6338	3	0.83

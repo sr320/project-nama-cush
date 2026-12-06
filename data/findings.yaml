@@ -113,6 +113,21 @@ phases:
           ancestry, a labelling question or something technical is not known; it needs the
           sample records.
         evidence: analyses/02-snv-scan/snv_scan_splits.SaNama_1.0.tsv; analyses/02-deepvariant/stats.siscowet_prepurge.tsv
+      - claim: The SNV result holds without bc2073 and the methylation result does not
+        verdict: partly
+        text: >-
+          Both scans were rerun on both references with seven fish, 4 lean v 3 siscowet, which
+          again gives 35 splits. For SNVs the ecotype split stays first - 43,445 near-fixed
+          sites on SaNama_1.0 against 21,969 for the next and a median of 3,566, and 102,573
+          against 74,734 and 25,688 on the siscowet reference. Its margin over the next split
+          is unchanged (2.0 and 1.4 times), since the nearest splits just move one lean into
+          the siscowet group. For methylation the ecotype split falls to fourth on SaNama_1.0
+          and third on the siscowet reference, beaten on both by the split that puts lean
+          bc2070 with the siscowet. So bc2073 dilutes the SNV signal but is not why
+          methylation is weak. Counts are not comparable with the eight-fish runs - a group
+          of three meets the thresholds more easily - only ranks are. Whether depth drives
+          the methylation splits has not been tested.
+        evidence: analyses/02-without-bc2073/without_bc2073_summary.tsv and the split tables beside it; code/02.10-run-without-fish.sh; gannet variants/snv_scan_no_bc2073/, methylation/ecotype_windows_no_bc2073/
       - claim: Liver methylation separates lean from siscowet
         verdict: not_supported
         text: >-
@@ -262,6 +277,16 @@ phases:
         - {key: dmw, label: Differing (ecotype), num: true}
         - {key: higher_in_lean, label: Higher in lean, num: true}
         - {key: higher_in_siscowet, label: Higher in siscowet, num: true}
+        - {key: best_other_split, label: Next best split, num: true}
+        - {key: median_other_split, label: Median split, num: true}
+        - {key: rank, label: Ecotype rank of 35, num: true}
+        - {key: ratio_to_next, label: Ecotype over next best, num: true, digits: 2}
+    - title: Both scans rerun without siscowet bc2073 (4 lean v 3 siscowet), against the other 34 splits of the seven fish.
+      file: analyses/02-without-bc2073/without_bc2073_summary.tsv
+      columns:
+        - {key: analysis, label: Count}
+        - {key: reference, label: Reference}
+        - {key: ecotype_split, label: Ecotype split, num: true}
         - {key: best_other_split, label: Next best split, num: true}
         - {key: median_other_split, label: Median split, num: true}
         - {key: rank, label: Ecotype rank of 35, num: true}

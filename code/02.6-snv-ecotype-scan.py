@@ -14,6 +14,7 @@ Reads are then pooled over the four fish of each group, as in the chr1 scan
 (01.2) and the SV summary (02.4): a site is testable with >= MIN_READS reads in
 each group and near-fixed when the variant read fraction differs by >= 0.9.
 The same count is made for all 35 ways of splitting the eight fish 4 v 4.
+Set DROP_FISH=<fish>[,<fish>] in the environment to leave fish out.
 
 scan writes, in <out_dir>:
   sites.<chrom>.tsv    near-fixed sites for the ecotype split
@@ -33,8 +34,14 @@ import numpy as np
 
 LEAN = ["bc2041", "bc2068", "bc2069", "bc2070"]
 SISC = ["bc2071", "bc2072", "bc2073", "bc2096"]
+# DROP_FISH=bc2073 (environment) leaves fish out. With seven fish the groups are
+# 4 v 3 and there are again 35 splits (every choice of four).
+DROP = [x for x in os.environ.get("DROP_FISH", "").split(",") if x]
+LEAN = [x for x in LEAN if x not in DROP]
+SISC = [x for x in SISC if x not in DROP]
 ALL = LEAN + SISC
-SPLITS = [g for g in itertools.combinations(ALL, 4) if ALL[0] in g]   # 35; the first is LEAN
+SPLITS = [g for g in itertools.combinations(ALL, len(LEAN))
+          if len(LEAN) != len(SISC) or ALL[0] in g]                    # 35 for 4 v 4 and for 4 v 3
 MIN_READS = 8
 NEAR = 0.9
 WIN = 1_000_000
@@ -84,8 +91,8 @@ def scan(dv_dir, chrom, out):
 
     sites = sorted(sites)
     n = len(sites)
-    alt = np.zeros((n, 8), dtype=np.int32)
-    tot = np.zeros((n, 8), dtype=np.int32)
+    alt = np.zeros((n, len(ALL)), dtype=np.int32)
+    tot = np.zeros((n, len(ALL)), dtype=np.int32)
     for j, s in enumerate(ALL):
         st, en, dp = blocks[s]
         r = recs[s]

@@ -1,0 +1,11 @@
+reference	metric	value
+SaNama_1.0	sequences	42
+SaNama_1.0	testable_windows	1580177
+SaNama_1.0	dmw	5708
+SaNama_1.0	dmw_higher_in_siscowet	2060
+SaNama_1.0	dmw_higher_in_lean	3648
+SaNama_1.0	dmr_regions	5211
+SaNama_1.0	dmr_regions_2plus_windows	422
+SaNama_1.0	best_other_split	7512
+SaNama_1.0	median_other_split	4245
+SaNama_1.0	rank_of_ecotype_split	4
