@@ -31,7 +31,12 @@ if [ "${1:-}" = fetch ]; then
   cd $D
   ln -sf $W/SaNama_1.0/ref/$FA ref/$FA
   ln -sf $W/SaNama_1.0/ref/$FA.fai ref/$FA.fai
-  for e in amb ann bwt pac sa; do wget -nv -c -P ref $URL/reference/SaNama_1.0/bwa/$FA.$e; done
+  # Parabricks resolves the symlinked reference and looks for the bwa index
+  # beside the real file, so the index goes there too.
+  for e in amb ann bwt pac sa; do
+    wget -nv -c -P $W/SaNama_1.0/ref $URL/reference/SaNama_1.0/bwa/$FA.$e
+    ln -sf $W/SaNama_1.0/ref/$FA.$e ref/$FA.$e
+  done
   for r in "${RUNS[@]}"; do wget -nv -c -P fastq $URL/raw/PRJNA1077361/fastq/${r}_1.fastq.gz $URL/raw/PRJNA1077361/fastq/${r}_2.fastq.gz; done
   echo "fetch done: $D"
   exit 0

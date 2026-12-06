@@ -7,11 +7,13 @@
 answer:
   as_of: "2026-12-06"
   text: >-
-    So far, DNA sequence and not liver methylation - lean and siscowet carry different haplotypes
-    at a few dozen regions, most clearly on chr38 around IGF1 and on chr1 at 65 to 77 Mb, while
-    the methylation differences found so far follow family. This rests on eight hatchery fish in
-    four families, with only one siscowet outside the main sib family, so it is provisional until
-    tested in the public population data.
+    So far, DNA sequence and not liver methylation - and most surely at two places. Lean and
+    siscowet carry different haplotypes on chr38 at 18.9 to 20.1 Mb, around IGF1, and on chr10 at
+    43.8 Mb, at ptprc, in our eight fish and again in six unrelated public Lake Superior genomes.
+    The other regions that separate our fish, including the strongest on chr1, do not appear in
+    the public fish and probably reflect family: our eight are hatchery fish in four families,
+    with only one siscowet outside the main sib family. The methylation differences found so far
+    follow family too. Fourteen fish is still few; the public population samples are next.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -134,6 +136,24 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: The scan peaks replicate in independent fish
+        verdict: partly
+        text: >-
+          Six public Lake Superior whole genomes (PRJNA1077361; 3 lean, 3 siscowet, Apostle
+          Islands, about 15x Illumina) were aligned and called with DeepVariant on Tillicum.
+          On their own the ecotype split gives 7,613 near-fixed SNVs against 2,429 for the
+          next of the 10 splits. Two of our regions replicate - chr38 18.9 to 20.1 Mb around
+          IGF-I, and chr10 43.8 to 43.9 Mb at ptprc - and 345 individual SNVs are near-fixed
+          in both scans (about 21 expected by chance), every one in the same direction. With
+          all 14 fish, 7 v 7, 861 SNVs are near-fixed and they fall in just those three
+          peaks. The other HiFi peaks do not replicate - the strongest, chr1 69.5 to 70.1 Mb,
+          has 684 near-fixed SNVs in our fish and 5 in the public fish - so they are
+          particular to our eight fish. Family is the likely reason - the eight are hatchery
+          fish in four families, with three of the four siscowet in one sib family - though
+          differences between collection sites are not ruled out. In the 7 v 7 scan the ecotype split is ninth
+          of 1,716; the eight above it separate PacBio from Illumina fish, and among splits
+          that mix platforms it is first (861 against 347).
+        evidence: analyses/03-wgs-replication/hifi_peaks_in_public_fish.tsv, wgs3v3 and all7v7 summary and split tables; code/03.9, 03.10, 03.12, 03.13; gannet variants/deepvariant_wgs/, variants/snv_scan_wgs3v3/, variants/snv_scan_all7v7/
       - claim: SNVs separate lean from siscowet across the genome, not only on chr1
         verdict: partly
         text: >-
@@ -395,6 +415,14 @@ phases:
         - {key: siscowet_trio_together, label: Siscowet sibs together}
         - {key: lean_full_sibs_together, label: Lean full sibs together}
         - {key: lean_half_sibs_together, label: Lean half sibs together}
+    - title: The 15 strongest peaks of our scan (reads required in every fish) and the near-fixed SNVs found in them in the six public whole genomes alone and in all 14 fish.
+      file: analyses/03-wgs-replication/top_peaks_replication.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: near_fixed_hifi_4v4, label: Our 4 v 4, num: true}
+        - {key: near_fixed_public_3v3, label: Public 3 v 3, num: true}
+        - {key: near_fixed_all_7v7, label: All 7 v 7, num: true}
+        - {key: genes, label: Protein-coding genes}
     - title: The SNV scan with and without a requirement of reads in every fish, on each reference.
       file: analyses/02-snv-scan-perfish2/snv_scan_filter_comparison.tsv
       columns:

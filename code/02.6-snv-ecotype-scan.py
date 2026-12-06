@@ -35,6 +35,11 @@ import numpy as np
 
 LEAN = ["bc2041", "bc2068", "bc2069", "bc2070"]
 SISC = ["bc2071", "bc2072", "bc2073", "bc2096"]
+# LEAN_FISH / SISC_FISH (environment, comma separated) replace the two groups,
+# e.g. to scan the public whole genomes or them and the HiFi fish together.
+if os.environ.get("LEAN_FISH"):
+    LEAN = os.environ["LEAN_FISH"].split(",")
+    SISC = os.environ["SISC_FISH"].split(",")
 # DROP_FISH=bc2073 (environment) leaves fish out. With seven fish the groups are
 # 4 v 3 and there are again 35 splits (every choice of four).
 DROP = [x for x in os.environ.get("DROP_FISH", "").split(",") if x]

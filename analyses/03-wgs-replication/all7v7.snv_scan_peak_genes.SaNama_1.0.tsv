@@ -1,0 +1,16 @@
+reference	peak	chromosome	accession	gene	biotype	start	end	near_fixed_in_gene	description
+SaNama_1.0	1	chr38	NC_052344.1	LOC120032186	protein_coding	19824772	19840380	9	pendrin-like
+SaNama_1.0	1	chr38	NC_052344.1	LOC120032187	protein_coding	19848405	19858291	0	chloride anion exchanger-like
+SaNama_1.0	1	chr38	NC_052344.1	LOC120031949	protein_coding	19872500	19876033	1	E3 ubiquitin-protein ligase Hakai-like
+SaNama_1.0	1	chr38	NC_052344.1	LOC120031769	protein_coding	19882117	19898496	0	serine/threonine-protein phosphatase 6 regulatory subunit 2-like
+SaNama_1.0	1	chr38	NC_052344.1	LOC120031768	protein_coding	19899515	19967528	52	myotubularin-related protein 5-like
+SaNama_1.0	1	chr38	NC_052344.1	LOC120032188	protein_coding	19980253	20002805	7	protein ADM2-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032199	pseudogene	18901562	18913085	14	
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032198	protein_coding	18915755	18935106	17	PARP1 binding protein
+SaNama_1.0	2	chr38	NC_052344.1	LOC120031740	protein_coding	18952209	18980218	31	insulin-like growth factor I
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032217	protein_coding	18987901	18994046	17	WASH complex subunit 3-like
+SaNama_1.0	2	chr38	NC_052344.1	LOC120032075	pseudogene	18996106	19000656	11	
+SaNama_1.0	3	chr10	NC_052316.1	ano8b	protein_coding	43738012	43814202	0	anoctamin 8b
+SaNama_1.0	3	chr10	NC_052316.1	dda1	protein_coding	43819139	43822853	3	DET1 and DDB1 associated 1
+SaNama_1.0	3	chr10	NC_052316.1	abhd8b	protein_coding	43830752	43841242	2	abhydrolase domain containing 8b
+SaNama_1.0	3	chr10	NC_052316.1	ptprc	protein_coding	43844726	43870075	35	protein tyrosine phosphatase receptor type C
