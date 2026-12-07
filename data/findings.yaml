@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places, none in its phosphatase domains. Neither ecotype's haplotype is the newer one at either gene. Public liver RNA-seq shows no clear expression or isoform difference at either.
+    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places, none in its phosphatase domains. Neither ecotype's haplotype is the newer one at either gene. Scored on six lines of evidence, the ptprc region has five and the IGF1 region two. Public liver RNA-seq shows no clear expression or isoform difference at either.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -276,6 +276,24 @@ phases:
           family, and these are hatchery lines, so line and ecotype cannot be separated here.
           Not run on the siscowet reference.
         evidence: analyses/02-family/family_snv_heldout.tsv; code/02.14-family-aware.py; gannet variants/family/SaNama_1.0/
+      - claim: A few scan peaks have several lines of evidence behind them
+        group: genes
+        verdict: supported
+        text: >-
+          Each of the 34 scan peaks was scored on six lines of evidence - confirmed in the
+          165 wild fish, repeated in the six public genomes, a protein change, a coding
+          indel or splice-region change, a liver expression difference, and a trait effect
+          in the crosses. The ptprc peak on chr10 has five of the six and lacks only a
+          trait effect. chr38 19.8 to 20.1 Mb, next to IGF-I, has four. Six peaks have
+          three, 8 have two, 7 have one and 11 have none. The IGF-I peak itself has two,
+          the wild fish and the public genomes - no protein change, no coding or splice
+          change, no expression difference, and its best trait result, fat in the top 2.1%
+          of the genome, misses the 1% bar. Only one peak, chr27 30.2 Mb, passes the trait
+          line, and it is not confirmed in wild fish. The count shows where the evidence
+          is and is not a statistic. The lines differ in power, the expression line is the
+          lowest p among a peak's genes without correction, and three peaks could not be
+          tested in the crosses.
+        evidence: analyses/04-ranking/peak_ranking.tsv; code/04.10-candidate-ranking.py; gannet variants/ranking/
       - claim: The confirmed peaks change proteins
         group: genes
         verdict: partly
@@ -370,14 +388,20 @@ phases:
           peaks, beside 2,861 near-fixed SNVs - and every variant was checked against splice
           sites, UTRs and promoters. None hits a canonical splice donor or acceptor. One
           shifts a reading frame, a 7 bp deletion in uncharacterized LOC120044071 on chr3,
-          and pms1 has a 12 bp in-frame deletion. Eleven lie within a few bases of a
+          but it does not hold up as an ecotype difference. It lies 21 bp from the end of
+          the coding sequence of a 229-residue protein with no annotated domain, replaces
+          the last six residues and reads through the stop. In our fish it follows ecotype
+          - all four siscowet carry it, three leans do not and bc2070 has one copy - but
+          all six public genomes carry only deletion reads, the three leans included, on
+          1 to 6 reads each. pms1 has a 12 bp in-frame deletion, not yet checked fish by
+          fish. Eleven lie within a few bases of a
           splice junction, three of them in ptprc. Most of what is there is regulatory - 11
           in 5'UTRs, 51 in 3'UTRs and 63 within 1 kb upstream of a gene. IGF-I has seven SNVs
           and a 1 bp deletion in its 3'UTR and nothing else, and its neighbours PARP1 binding
           protein and WASH complex subunit 3-like carry 10 and 12 UTR or promoter
           differences. Whether any of these changes expression is not shown; liver RNA-seq
           shows no difference at these genes.
-        evidence: analyses/04-splice-utr/splice.variants.tsv, splice.genes.tsv, splice.peaks.tsv; code/04.4-peak-splice-utr.py
+        evidence: analyses/04-splice-utr/splice.variants.tsv, splice.genes.tsv, splice.peaks.tsv; code/04.4-peak-splice-utr.py; analyses/04-ranking/chr3_deletion_reads.tsv; code/04.11-indel-read-count.awk
       - claim: The scan peaks contain candidate genes
         group: genes
         verdict: open
@@ -703,6 +727,27 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: The 34 scan peaks by lines of evidence met, out of six. UTR and promoter differences are not scored. Expression is the lowest p among the peak's genes; trait is the best of fat, weight and length in either cross test, as a share of the genome.
+      card: A few scan peaks have several lines of evidence behind them
+      file: analyses/04-ranking/peak_ranking.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: lines, label: Lines met, num: true}
+        - {key: wild, label: Confirmed in wild}
+        - {key: public_genomes, label: Near-fixed in public genomes}
+        - {key: protein_changes, label: Protein changes, num: true}
+        - {key: coding_indel_or_splice, label: Coding indel or splice region, num: true}
+        - {key: expression, label: Expression}
+        - {key: trait, label: Trait}
+    - title: Reads with and without the 7 bp deletion in LOC120044071 on chr3, in our eight fish and the six public genomes.
+      card: Fixed differences in the confirmed peaks break a splice site or shift a reading frame
+      file: analyses/04-ranking/chr3_deletion_reads.tsv
+      columns:
+        - {key: fish, label: Fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: data, label: Data}
+        - {key: deletion_reads, label: Deletion reads, num: true}
+        - {key: reference_reads, label: Reference reads, num: true}
     - title: Outgroup alleles at near-fixed SNVs, outside peaks and in each scan peak. Informative SNVs are those where brook trout, Arctic charr and Dolly Varden each carry one of the two alleles; the last columns count sites where Arctic charr alone carries the other allele.
       card: In several scan peaks one ecotype's haplotype is closer to Arctic charr than to the other ecotype's
       file: analyses/04-outgroup/baseline_by_peak.tsv

@@ -1,0 +1,15 @@
+fish	ecotype	data	deletion_reads	reference_reads
+bc2041	lean	our HiFi	0	4
+bc2068	lean	our HiFi	0	2
+bc2069	lean	our HiFi	0	4
+bc2070	lean	our HiFi	1	2
+bc2071	siscowet	our HiFi	4	0
+bc2072	siscowet	our HiFi	4	0
+bc2073	siscowet	our HiFi	1	0
+bc2096	siscowet	our HiFi	6	0
+LS07 (SRR28458809)	lean	public short-read	4	0
+LS02 (SRR28458810)	lean	public short-read	2	0
+LS01 (SRR28458811)	lean	public short-read	6	0
+LS09 (SRR28458806)	siscowet	public short-read	2	0
+LS08 (SRR28458807)	siscowet	public short-read	3	0
+LS05 (SRR28458808)	siscowet	public short-read	1	0
