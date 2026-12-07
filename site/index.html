@@ -150,8 +150,23 @@
   .watch .head { font-weight: 600; }
   .decisions { padding: 14px 16px; }
   .findings { display: grid; gap: 12px; }
-  .finding { padding: 14px 16px; }
-  .finding h3 { margin: 0; font-size: 15px; }
+  .findings { gap: 6px; }
+  .finding { padding: 0; }
+  .finding summary { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 10px 16px; cursor: pointer; list-style: none; }
+  .finding summary::-webkit-details-marker { display: none; }
+  .finding summary::before { content: "+"; color: var(--text-muted); font-weight: 600; width: 10px; flex: none; }
+  .finding[open] summary::before { content: "\2212"; }
+  .finding summary:hover .claim { text-decoration: underline; }
+  .finding summary:focus-visible { outline: 2px solid var(--series-1); outline-offset: -2px; }
+  .finding .claim { flex: 1; font-size: 15px; font-weight: 600; }
+  .finding summary .verdict { margin-top: 0; white-space: nowrap; }
+  .finding[open] { padding-bottom: 14px; }
+  .finding > p, .finding > .ev, .finding > .lede { padding: 0 16px; }
+  .finding > .card { margin-left: 16px; margin-right: 16px; }
+  .group-h { margin: 22px 0 8px; font-size: 15px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+  .group-h .tally { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; font-weight: 400; }
+  .group-h .tally .verdict { margin-top: 0; font-weight: 400; }
+  .tools button { font: inherit; font-size: 13px; padding: 2px 10px; border: 1px solid var(--border); border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
   .finding p { margin: 6px 0 0; font-size: 14px; color: var(--text-secondary); max-width: 860px; }
   .finding .ev { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
   .verdict { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; margin-top: 4px; color: var(--text-secondary); }
@@ -321,14 +336,28 @@
         ? `<td><span class="sp"><span class="sw ${esc(r[c.key])}"></span>${esc(r[c.key])}</span></td>`
         : `<td class="${c.num ? "num" : ""}">${esc(c.num && r[c.key] !== "" && r[c.key] != null && !isNaN(r[c.key]) ? fmt(Number(r[c.key]), c.digits || 0) : (r[c.key] ?? "—"))}</td>`).join("") + "</tr>").join("") +
       `</tbody></table></div><p class="lede" style="margin-top:8px">${esc(T.title)}</p>`;
-    $("results").innerHTML = F.phases.map((ph, i) =>
-      `<h3 class="phase-h" style="margin:${i ? 28 : 0}px 0 4px;font-size:16px">${esc(ph.title)}</h3>` +
-      `<p class="lede">${esc(ph.summary)} Updated ${esc(ph.updated)}.${i ? "" : " Each card takes a claim and says what the data show."}</p>` +
-      `<div class="findings">` + (ph.findings || []).map((f) => `<div class="card finding"><h3>${esc(f.claim)}</h3>` +
-        `<div class="verdict ${esc(f.verdict)}"><span class="dot"></span>${esc(vlabel[f.verdict] || f.verdict)}</div>` +
-        `<p>${esc(f.text)}</p><div class="ev">Evidence: ${esc(f.evidence)}</div></div>`).join("") + "</div>" +
-      (ph.tables || []).map(tableHtml).join("") +
-      (F.panel && String(F.panel.phase) === String(ph.id) ? panelHtml(F.panel) : "")).join("");
+    const dots = (fs) => ["supported", "partly", "not_supported", "open"].filter((v) => fs.some((f) => f.verdict === v))
+      .map((v) => `<span class="verdict ${v}"><span class="dot"></span>${fs.filter((f) => f.verdict === v).length} ${vlabel[v].toLowerCase()}</span>`).join("");
+    const cardHtml = (f) => `<details class="card finding"><summary><span class="claim">${esc(f.claim)}</span>` +
+      `<span class="verdict ${esc(f.verdict)}"><span class="dot"></span>${esc(vlabel[f.verdict] || f.verdict)}</span></summary>` +
+      `<p>${esc(f.text)}</p>` + (f.tables || []).map(tableHtml).join("") + `<div class="ev">Evidence: ${esc(f.evidence)}</div></details>`;
+    const groupHtml = (title, fs) => `<h4 class="group-h">${esc(title)} <span class="tally">${dots(fs)}</span></h4>` +
+      `<div class="findings">${fs.map(cardHtml).join("")}</div>`;
+    $("results").innerHTML = `<p class="lede tools">Each line is a claim and what the data say about it. Click one for the detail and its table. ` +
+      `<button type="button" id="open-all">Open all</button> <button type="button" id="close-all">Close all</button></p>` +
+      F.phases.map((ph, i) => {
+        const fs = ph.findings || [];
+        const body = (ph.groups || []).length
+          ? ph.groups.map((g) => groupHtml(g.title, fs.filter((f) => f.group === g.key))).join("")
+          : `<div class="findings">${fs.map(cardHtml).join("")}</div>`;
+        return `<h3 class="phase-h" style="margin:${i ? 28 : 0}px 0 4px;font-size:16px">${esc(ph.title)}</h3>` +
+          `<p class="lede">${esc(ph.summary)} Updated ${esc(ph.updated)}.</p>` + body +
+          (ph.tables || []).map(tableHtml).join("") +
+          (F.panel && String(F.panel.phase) === String(ph.id) ? panelHtml(F.panel) : "");
+      }).join("");
+    const setAll = (open) => $("results").querySelectorAll("details.finding").forEach((d) => { d.open = open; });
+    $("open-all").onclick = () => setAll(true);
+    $("close-all").onclick = () => setAll(false);
   }
   $("watch").innerHTML = `<div class="head">${data.watch.public ? "Some of the data are now public. Phase 5 can start." : "Not public yet."}</div><ul>` +
     data.watch.checked.map((c) => `<li>${esc(c.what)}: ${c.found == null ? "could not be checked" : c.found ? '<span class="ok">found</span>' : "not found"}</li>`).join("") + "</ul>";

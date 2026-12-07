@@ -15,6 +15,7 @@ Modelled on project-herring-copy. Nothing on the page is typed in; it is assembl
 
 Run from the repo root: python3 scripts/build_dashboard.py
 """
+import sys
 import csv
 import json
 import os
@@ -161,7 +162,19 @@ def findings():
         for t in tables:
             path_t = REPO / t["file"]
             t["rows"] = tsv(path_t) if path_t.exists() else []
-        ph["tables"] = [t for t in tables if t["rows"]]
+        tables = [t for t in tables if t["rows"]]
+        # a table with `card:` (a card's claim, word for word) is shown inside that card
+        by_claim = {f["claim"]: f for f in ph.get("findings", [])}
+        for t in tables:
+            if t.get("card"):
+                if t["card"] not in by_claim:
+                    sys.exit(f"findings.yaml: table '{t['title'][:50]}...' names a card that does not exist: {t['card']}")
+                by_claim[t["card"]].setdefault("tables", []).append(t)
+        keys = {g["key"] for g in ph.get("groups", [])}
+        for f in ph.get("findings", []):
+            if keys and f.get("group") not in keys:
+                sys.exit(f"findings.yaml: card '{f['claim']}' has no group from the phase's groups list")
+        ph["tables"] = [t for t in tables if not t.get("card")]
     return {"phases": phases, "panel": panel, "answer": answer}
 
 
