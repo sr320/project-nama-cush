@@ -3,24 +3,24 @@
 phases:
   - id: "0"
     title: Setup and inventory
-    status: in_progress
-    note: Project tree on gannet 2026-12-05. All eight HiFi BAMs copied there and SHA-256 verified. 162.9 Gb in total, 3.8x to 15.6x per fish, read N50 4.5 to 8.3 kb. SRA inventory done (3,268 runs). Public-read mirror to gannet started 2026-12-05 (.sra files from AWS, MD5-checked, six BioProjects, 684 GB). Parentage and sex for the eight fish arrived 2026-12-06 (metadata/hifi_crosses.tsv) - hatchery crosses in four families. Author contact still open.
+    status: done
+    note: Project tree on gannet 2026-12-05. All eight HiFi BAMs copied there and SHA-256 verified. 162.9 Gb in total, 3.8x to 15.6x per fish, read N50 4.5 to 8.3 kb. SRA inventory done (3,268 runs). Public-read mirror to gannet started 2026-12-05 (.sra files from AWS, MD5-checked, six BioProjects, 684 GB). Parentage and sex for the eight fish arrived 2026-12-06 (metadata/hifi_crosses.tsv) - hatchery crosses in four families. Author contact still open. Marked done 2026-12-07 - the BAMs, metadata and mirror are in place (1,596 of 1,786 public runs mirrored); the rest of the mirror and the author contact carry on in the background.
   - id: "1"
     title: Test the chr1/chr3 locus
-    status: in_progress
-    note: Started 2026-12-05. Read-level tests done on both references; see Results. The hp haplotype is fixed in the four siscowet and present in lean; no junction reads support an insertion into chr3; methylation does not differ. The purged siscowet assembly lacks the block, so the pre-purge assembly is now the siscowet reference. The chr1 SNV scan is done - lean and siscowet differ sharply at 65 to 71 Mb and 76 to 77 Mb, not at the 25-gene block.
+    status: done
+    note: Started 2026-12-05. Read-level tests done on both references; see Results. The hp haplotype is fixed in the four siscowet and present in lean; no junction reads support an insertion into chr3; methylation does not differ. The purged siscowet assembly lacks the block, so the pre-purge assembly is now the siscowet reference. The chr1 SNV scan is done - lean and siscowet differ sharply at 65 to 71 Mb and 76 to 77 Mb, not at the 25-gene block. Marked done 2026-12-07 - each fish has a read-level verdict. One item stays open, two siscowet deletions in ankrd11.
   - id: "2"
     title: Variants and methylation
     status: in_progress
-    note: Started 2026-12-05 on both primary references (SaNama_1.0 and the pre-purge siscowet assembly). Structural variants are done on both references (Sniffles2, joint over the eight fish); see Results. Genome-wide CpG methylation (modkit) is done on SaNama_1.0 and running for the last two fish on the siscowet reference; a first ecotype comparison in 1 kb windows is in Results. DeepVariant per-fish genotypes are done on both references (Tillicum) and are on gannet. The SNV ecotype scan is done on both references; see Results. Alignments and references are on gannet. The parentage results (2026-12-06) show three of the four siscowet are full sibs, so both scans were re-tested in fish that share no parent - an SNV difference between ecotypes remains, smaller than the scans suggested, and the methylation differences follow family. Phasing, the cis test and DMRs follow.
+    note: Started 2026-12-05 on both primary references (SaNama_1.0 and the pre-purge siscowet assembly). Done on both - structural variants (Sniffles2), per-fish DeepVariant genotypes, the SNV ecotype scan and CpG methylation in 1 kb windows; all are on gannet and in Results. Parentage (2026-12-06) showed three of the four siscowet are full sibs, so both scans were re-tested in fish that share no parent - an SNV difference between ecotypes remains, smaller than the scans suggested, and the methylation differences follow family. Variant effects, splice sites, UTRs and indels are annotated in the scan peaks. Still to do - phasing and the cis test beyond chr38, and DMRs.
   - id: "3"
     title: Assemblies and ohnologs
     status: not_started
-    note: Scaffolded ecotype assemblies, first Lake Superior graph, early and late-diverging ohnolog partition.
+    note: Scaffolded ecotype assemblies, first Lake Superior graph, early and late-diverging ohnolog partition. Not started; the pre-purge assemblies have so far been used only to check chr38 for rearrangements.
   - id: "4"
     title: Populations and expression
-    status: not_started
-    note: Ecotype allele frequencies from public RAD, GBS and WGS; expression at candidates.
+    status: in_progress
+    note: Started early, 2026-12-06. Population frequencies - the scan peaks were tested in 165 wild fish (RAD-seq), 308 wild fish (GBS) and six public genomes; 15 of 34 peaks are confirmed in wild fish. Traits - fat, weight, condition and length tested in 638 common-garden F1 fish, with no effect of any peak. Expression - public liver RNA-seq, 12 lean v 12 siscowet, shows no expression or isoform difference at the peak genes. The chr38 IGF1 region was followed up in detail. See Results. Still to do - expression in tissues other than liver, where public data allow.
   - id: "5"
     title: Pangenome integration
     status: not_started

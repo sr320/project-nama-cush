@@ -67,10 +67,10 @@ phases:
     updated: "2026-12-07"
     summary: >-
       Structural variants and per-fish DeepVariant genotypes are done on both references, and
-      the SNV scan on both references, and a first methylation comparison on SaNama_1.0.
-      Methylation on the siscowet reference is still running on raven. Parentage results
-      (2026-12-06) show the fish fall in four families; the first five cards test the ecotype
-      contrast with that in mind, and the cards below them were written before it was known.
+      the SNV scan and the methylation comparison on both references. Parentage results
+      (2026-12-06) show the fish fall in four families; the cards on fish that share no parent
+      test the ecotype contrast with that in mind, and most of the genome-wide scan cards were
+      written before it was known.
     # groups: the order and headings of the card sections; each card names its group, and a
     # table names the card it belongs to (`card:` = that card's claim, word for word).
     groups:
