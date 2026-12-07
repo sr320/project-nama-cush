@@ -12,9 +12,10 @@ doi:10.5061/dryad.fxpnvx0sv, Data S3:
   fat        Fatmeter reading
   weight     log weight
   condition  1e5 * weight / length^3
+  length     log total length (the growth measure; fish are one year class)
 
 Each trait is turned into a z-score within year, averaged over a fish's years
-(fat and condition 2015-2019, weight 2014-2019), and the mean of its sex is
+(fat and condition 2015-2019, weight and length 2014-2019), and the mean of its sex is
 removed. The year step keeps a fish measured in few years comparable with one
 measured in many.
 
@@ -48,9 +49,9 @@ import sys
 import numpy as np
 
 MIN_DP, MIN_N, MIN_SS, MIN_SNP = 5, 200, 20.0, 5
-TRAITS = ("fat", "weight", "condition")
+TRAITS = ("fat", "weight", "condition", "length")
 TESTS = ("family", "cross")
-YEARS = {"fat": range(2015, 2020), "weight": range(2014, 2020), "condition": range(2015, 2020)}
+YEARS = {"fat": range(2015, 2020), "weight": range(2014, 2020), "condition": range(2015, 2020), "length": range(2014, 2020)}
 
 
 def traits(biodat):
@@ -63,6 +64,7 @@ def traits(biodat):
         y = int(r["year"])
         if w and l:
             raw["weight"][y].append((r["SampleID"], np.log(w)))
+            raw["length"][y].append((r["SampleID"], np.log(l)))
             raw["condition"][y].append((r["SampleID"], 1e5 * w / l ** 3))
         try:
             raw["fat"][y].append((r["SampleID"], float(r["fatmeter"])))

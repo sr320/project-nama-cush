@@ -14,7 +14,7 @@ answer:
     chr18 among others, also differ in the wild fish but are not fixed. A few of our regions
     mark only our hatchery families, as do the methylation differences found so far. What these
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
-    fish found no effect of any region on fat or weight, and argue against a large effect of
+    fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
     rearrangement, and what differs at the gene is two intronic deletions and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places. Public liver RNA-seq shows no clear expression or isoform difference at either.
 phases:
@@ -139,6 +139,40 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: The IGF-I haplotype affects growth in the common-garden crosses
+        verdict: not_supported
+        text: >-
+          IGF-I is a growth gene, so length was added to both cross tests - log total
+          length, 2014 to 2019, standardised within year, in fish of one year class. Within
+          families the strongest SNP in the IGF-I peak has t = 1.7 for length, ordinary for a
+          window of that size, and offspring that inherit the siscowet-like segment from
+          one of 10 informative parents are no longer or shorter (score 0.66, p = 0.55).
+          Around myf5 and myf6 at 17.3 Mb, named with IGF-I by Euclide et al. 2022, the
+          strongest t is 1.7 and the parent scores are 0.2 to 0.3. No scan peak stands out
+          for length. Across 61,216 SNPs the largest t is 4.7, on chr20 at 13.7 Mb (shorter
+          and lighter per alternate allele), just under the 4.9 needed to stand out and not
+          in a scan peak. Ten parents can only detect a fairly large effect, and the
+          fish were measured from age 3, so early growth is not covered.
+        evidence: analyses/03-cross-traits/cross.peaks.tsv, cross.windows.tsv, cross.parent_peaks.tsv, cross.parent_windows.tsv; code/03.16-cross-trait-test.py, 03.17-cross-parent-test.py
+      - claim: The published chr38 fat QTL is an effect on fat among siblings
+        verdict: not_supported
+        text: >-
+          Euclide et al. 2022 report one significant QTL for fat, on chr38 (LOD 5.7, p =
+          0.03), in an interval holding IGF-I, myf5 and myf6. Their scan pooled the four
+          cross types, with a kinship matrix for family structure and no sex term. In their
+          own genotypes (469 F1 fish in families of more than five), testing all fish
+          together gives the top SNP in the genome on chr38 (t = 17.1), but every SNP is
+          inflated (13 times chance). That SNP's alternate allele is at 0.00 in lean x lean
+          fish, 0.99 in siscowet x siscowet and 0.42 to 0.47 in the hybrids, so it marks
+          cross type, and siscowet crosses are fatter. Within cross type its t is -1.9 and
+          within families -0.3. The next pooled hits, on chr4 and chr1, are also SNPs
+          near-fixed between the parental ecotypes, and the paper's one suggestive peak near
+          significance is on chr1. The
+          likeliest reading is that the QTL marks where lean and siscowet parents differ,
+          which agrees with our scan, not a region shown to change fat. Their R/qtl2
+          analysis was not rerun, and their genotype file uses an older assembly, so the
+          top SNP cannot be placed relative to IGF-I.
+        evidence: analyses/03-cross-traits/euclide_qtl_check.txt; metadata/euclide2022/DataS5; code/03.18-euclide-qtl-check.py
       - claim: Two deletions in IGF-I introns track ecotype as tightly as the SNVs
         verdict: supported
         text: >-
@@ -567,6 +601,24 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: Length in the common-garden crosses at four scan peaks. The SNP test gives the largest within-family t in the peak and the share of random windows as high; the parent test compares offspring by which segment they inherited.
+      file: analyses/03-cross-traits/length_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: snp_test_largest_t, label: Largest t within family}
+        - {key: snp_test_share_random, label: Share of random windows as high}
+        - {key: parent_test_parents, label: Informative parents, num: true}
+        - {key: parent_test_ecotype_score, label: Siscowet-like v lean-like segment}
+        - {key: parent_test_p, label: p}
+    - title: The chr38 fat QTL of Euclide et al. 2022, retested in the authors' genotypes three ways. Inflation is the median test statistic over its chance value.
+      file: analyses/03-cross-traits/euclide_qtl_display.tsv
+      columns:
+        - {key: test, label: Test}
+        - {key: inflation, label: Inflation}
+        - {key: largest_t, label: Largest t in genome}
+        - {key: top_snp, label: Chromosome of top SNP}
+        - {key: best_chr38_t, label: Best chr38 t}
+        - {key: best_chr38_rank, label: Rank of best chr38 SNP, num: true}
     - title: Read counts for the two IGF-I intronic deletions in our eight fish and the six public genomes. A long read crosses both breakpoints and a short read one, so reference fragments are the mean over the two breakpoints.
       file: analyses/04-igf1-deletions/genotypes_display.tsv
       columns:

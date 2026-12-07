@@ -54,8 +54,8 @@ MIN_DP, MIN_N = 5, 200
 WIN, STEP = 2000000, 1000000
 MIN_SNP, MIN_OFF, MIN_GROUP = 3, 12, 5
 MIN_PAIRS, KEEP, MIN_KIDS = 300, 0.75, 5
-TRAITS = ("fat", "weight", "condition")
-YEARS = {"fat": range(2015, 2020), "weight": range(2014, 2020), "condition": range(2015, 2020)}
+TRAITS = ("fat", "weight", "condition", "length")
+YEARS = {"fat": range(2015, 2020), "weight": range(2014, 2020), "condition": range(2015, 2020), "length": range(2014, 2020)}
 
 
 def traits(biodat):                                  # as in 03.16
@@ -68,6 +68,7 @@ def traits(biodat):                                  # as in 03.16
         y = int(r["year"])
         if w and l:
             raw["weight"][y].append((r["SampleID"], np.log(w)))
+            raw["length"][y].append((r["SampleID"], np.log(l)))
             raw["condition"][y].append((r["SampleID"], 1e5 * w / l ** 3))
         try:
             raw["fat"][y].append((r["SampleID"], float(r["fatmeter"])))

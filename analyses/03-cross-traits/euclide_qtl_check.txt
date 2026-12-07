@@ -1,0 +1,21 @@
+fish 469 families 25 Counter({'LxS': 136, 'SxL': 128, 'LxL': 107, 'SxS': 98})
+LG names sample ['000126F|arrow|pilon', '000310F|arrow|pilon', '000322F|arrow|pilon', '000328F|arrow|pilon', '000377F|arrow|pilon'] 804
+fat    pooled  n_snp 8283 inflation 13.40 max|t| 17.1  chr38 best 9.78Mb t=17.10 rank 1  top: LG38:9.8(17.1) LG4:9.3(-16.7) LG1:12.1(-16.2) LG16:33.7(15.3) LG1:12.1(-14.8) LG26:33.0(-14.4)
+fat    cross   n_snp 8251 inflation 2.59 max|t| 7.7  chr38 best 20.85Mb t=3.47 rank 338  top: LG30:15.2(-7.7) LG30:15.5(-6.6) LG6:11.0(-5.8) LG41:4.7(-5.8) LG2:49.9(-5.7) LG24:19.8(5.6)
+fat    family  n_snp 7594 inflation 1.13 max|t| 4.1  chr38 best 8.67Mb t=1.82 rank 557  top: LG27:5.7(4.1) LG41:13.9(3.8) LG28:25.4(-3.7) LG10:39.0(3.7) LG36:11.5(3.6) 001319F|arrow|pilon:0.2(-3.6)
+length pooled  n_snp 8283 inflation 5.75 max|t| 8.5  chr38 best 14.65Mb t=5.50 rank 131  top: LG26:22.4(8.5) 004412F|arrow|pilon:0.0(8.1) LG33:28.5(-8.1) 002739F|arrow|pilon:0.1(7.9) LG25:3.7(7.6) LG24:2.2(7.5)
+length cross   n_snp 8251 inflation 5.22 max|t| 8.2  chr38 best 7.32Mb t=4.98 rank 164  top: LG26:22.4(8.2) 004412F|arrow|pilon:0.0(7.8) LG33:28.5(-7.7) LG40:7.6(7.4) LG8:24.2(-7.3) LG32:14.7(7.0)
+length family  n_snp 7594 inflation 1.07 max|t| 4.6  chr38 best 16.39Mb t=2.76 rank 62  top: LG20:13.8(-4.6) LG22:28.4(-3.9) LG22:29.9(-3.8) LG12:15.3(-3.8) LG26:29.6(-3.8) LG17:6.6(-3.7)
+weight pooled  n_snp 8283 inflation 5.21 max|t| 8.6  chr38 best 7.32Mb t=4.91 rank 222  top: LG33:28.5(-8.6) 002739F|arrow|pilon:0.1(8.0) LG26:22.4(7.7) 004412F|arrow|pilon:0.0(7.6) LG24:12.0(-7.6) 004673F|arrow|pilon:0.1(-7.4)
+weight cross   n_snp 8251 inflation 5.32 max|t| 8.6  chr38 best 7.32Mb t=4.91 rank 243  top: 004412F|arrow|pilon:0.0(8.6) LG32:14.7(8.0) LG33:28.5(-8.0) LG40:7.6(7.8) LG26:22.4(7.5) LG8:24.2(-7.4)
+weight family  n_snp 7594 inflation 1.04 max|t| 4.7  chr38 best 16.39Mb t=2.43 rank 144  top: LG20:13.8(-4.7) LG19:43.3(4.1) LG12:15.3(-3.9) 007988F|arrow|pilon:0.0(-3.8) LG18:27.6(-3.5) LG20:19.0(-3.5)
+
+LG38 9594852 45656_57 pooled t=-8.8 cross t=-1.2 family t=-1.0  alt freq LxL=0.59 LxS=0.42 SxL=0.57 SxS=0.06
+LG38 9783747 74665_73 pooled t=17.1 cross t=-1.9 family t=-0.3  alt freq LxL=0.00 LxS=0.42 SxL=0.47 SxS=0.99
+LG38 10658724 97501_111 pooled t=8.3 cross t=-0.3 family t=-0.3  alt freq LxL=0.11 LxS=0.24 SxL=0.55 SxS=0.65
+LG1 12867831 15795_90 pooled t=8.3 cross t=4.3 family t=0.3  alt freq LxL=0.23 LxS=0.43 SxL=0.51 SxS=0.58
+LG1 12076997 34711_64 pooled t=-16.2 cross t=-2.2 family t=-0.9  alt freq LxL=0.78 LxS=0.48 SxL=0.29 SxS=0.00
+LG1 12868375 79824_10 pooled t=10.4 cross t=5.4 family t=0.4  alt freq LxL=0.24 LxS=0.43 SxL=0.53 SxS=0.69
+LG1 11753515 87463_133 pooled t=13.6 cross t=-0.2 family t=1.0  alt freq LxL=0.00 LxS=0.31 SxL=0.44 SxS=0.92
+LG1 12076443 98652_186 pooled t=-14.8 cross t=-2.0 family t=-1.1  alt freq LxL=0.77 LxS=0.50 SxL=0.28 SxS=0.00
+LG4 9251093 20950_166 pooled t=-16.7 cross t=-1.5 family t=-1.1  alt freq LxL=0.92 LxS=0.42 SxL=0.27 SxS=0.00
