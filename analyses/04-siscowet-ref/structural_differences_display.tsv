@@ -1,0 +1,10 @@
+position	length	sequence_present_in	where	compared_with_charr	our_leans	our_siscowet	public_leans	public_siscowet
+chr38 18,904,686	399 bp	lean and the reference	exon of a pseudogene (LOC120032199)	not resolved	5.5/0 4.5/0 1/0 10/0	0/8 0/4 0/7 0/8	8.5/0 11/0 8/0	0/3 4.5/4 0/5
+chr38 18,924,286	5,869 bp	siscowet	intron of PARP1 binding protein, 3.6 kb from an exon; a repeat with 13 copies in SaNama_1.0	gained in siscowet	0/6 0/6 0/2 0/2	5/0 3/0 10.5/0 14.5/0	0/14 0/6 0/12	18/0 6/8 7/0
+chr38 18,936,449	1,825 bp	lean and the reference	1.3 kb past the end of PARP1 binding protein, 14 kb from IGF-I	gained in lean	9.5/0 5.5/0 5/0 7/0	0/6 0/7 0/6 0/11	10/0 9/0 9.5/0	0/11 3.5/3 0/11
+chr38 18,956,919	314 bp	lean and the reference	IGF-I intron	lost in siscowet	7.5/0 3/0 6/0 12/0	0/7 0/6 0/8 0/12	7.5/0 9.5/0 11/0	0/14 4.5/2 0/11
+chr38 18,961,928	2,666 bp	lean and the reference	IGF-I intron 2	gained in lean	11/0 5/0 4.5/0 4/0	0/5 0/4 0/10 0/11	6/0 5.5/0 11.5/0	0/1 3/1 0/7
+chr38 19,973,973	655 bp	lean and the reference	between MTMR5-like and ADM2-like, 5.6 kb from an exon	lost in siscowet	12.5/0 4.5/0 6/0 8/0	0/6 0/3 0/6 0/12	5/0 3.5/0 11.5/0	6/1 0/3 0/8
+chr23 28,578,997	531 bp	lean and the reference	ift80 intron	lost in siscowet	9.5/0 3.5/0 7/0 7/0	1.5/1 0/3 0/2 0/12	8/0 10.5/0 10.5/0	0/2 0/1 2.5/4
+chr23 28,586,821	6,882 bp	siscowet	ift80 intron, 14.5 kb from an exon; a repeat with 60 copies in SaNama_1.0	gained in siscowet	0/9 0/8 0/3 0/6	6.5/4 6/0 9.5/0 16/0	0/4 0/2 0/12	17/0 10/0 3/1
+chr23 28,593,050	511 bp	lean and the reference	ift80 intron	gained in lean	7/0 4.5/0 4/0 4.5/0	2.5/10 0/8 0/5 0/17	7/0 8.5/0 5.5/0	0/3 0/4 3.5/2

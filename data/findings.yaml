@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. A third region, chr23 at 28.5 Mb, also holds in the public and wild fish and carries two protein changes new in siscowet, in ift80 and trim59. Across all our near-fixed differences about 28% hold in the public genomes. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Liver methylation differs at few windows in these regions; where it could be tested inside one fish it mostly follows the haplotype, but not at any of the top regions. Public liver RNA-seq shows no expression difference by haplotype where it can be tested (ptprc, and a gene at chr1 69.5 Mb); IGF1 has too few reads over its differences to test, and the ecotype labels of those RNA-seq fish do not follow the haplotypes.
+    rearrangement, and what differs at the gene is intronic insertions and deletions and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. A third region, chr23 at 28.5 Mb, also holds in the public and wild fish and carries two protein changes new in siscowet, in ift80 and trim59. Across all our near-fixed differences about 28% hold in the public genomes. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Liver methylation differs at few windows in these regions; where it could be tested inside one fish it mostly follows the haplotype, but not at any of the top regions. Public liver RNA-seq shows no expression difference by haplotype where it can be tested (ptprc, and a gene at chr1 69.5 Mb); IGF1 has too few reads over its differences to test, and the ecotype labels of those RNA-seq fish do not follow the haplotypes. The top regions are found again with the siscowet assembly as reference, which also shows what the lean reference could not - nine insertions or deletions of 0.3 to 6.9 kb at IGF1, chr38 19.97 Mb and ift80 that separate the ecotypes in our fish and the public genomes, two of them repeat insertions only siscowet carry. None touches a coding exon, and two of the methylation differences sit beside them.
 # key_results: the strip at the top of Results - the few regions that hold up, each with the same
 # four questions. state: yes | no | partly | unknown. card: the claim of the card that opens when
 # the region is clicked (word for word). Revise with the answer above.
@@ -30,8 +30,8 @@ key_results:
       card: Two deletions in IGF-I introns track ecotype as tightly as the SNVs
       rows:
         - {q: Holds in other fish, state: "yes", text: "244 of 245 SNVs hold in the public genomes. In wild fish the siscowet allele is at 1 to 4% in lean and 55 to 62% in siscowet."}
-        - {q: Changes a protein, state: "no", text: "No protein change. Two intronic indels and eight differences in the 3'UTR."}
-        - {q: Changes expression or methylation, state: unknown, text: "Too few RNA reads to test. One 2 kb stretch past the 3' end is less methylated on the siscowet haplotype."}
+        - {q: Changes a protein, state: "no", text: "No protein change. Five insertions or deletions of 0.3 to 5.9 kb in introns and beside the gene, and eight differences in the 3'UTR."}
+        - {q: Changes expression or methylation, state: unknown, text: "Too few RNA reads to test. One 2 kb stretch is less methylated on the siscowet haplotype, beside a 1.8 kb sequence siscowet lacks."}
         - {q: Affects fat or growth, state: "no", text: "27 marker SNPs show no effect on fat, weight or length among siblings."}
     - region: chr38 19.8-20.1 Mb
       name: MTMR5-like, ANKRD16-like, pendrin-like
@@ -39,7 +39,7 @@ key_results:
       rows:
         - {q: Holds in other fish, state: "yes", text: "295 of 312 SNVs hold in the public genomes. Confirmed in wild fish (Fst 0.17)."}
         - {q: Changes a protein, state: "yes", text: "V164A in myotubularin-related protein 5-like, new in siscowet, and S295G in ankyrin repeat domain 16-like. Both hold in the public genomes."}
-        - {q: Changes expression or methylation, state: unknown, text: "No RNA-seq fish carries only the siscowet haplotype. Three windows differ in methylation, untested inside a fish."}
+        - {q: Changes expression or methylation, state: unknown, text: "No RNA-seq fish carries only the siscowet haplotype. Three windows differ in methylation, the largest at a 655 bp sequence siscowet lacks."}
         - {q: Affects fat or growth, state: unknown, text: "No cross SNP marks the haplotype. The parent test, on five parents, puts fat in the top 3% of the genome."}
     - region: chr10 43.8-43.9 Mb
       name: ptprc (CD45)
@@ -55,7 +55,7 @@ key_results:
       rows:
         - {q: Holds in other fish, state: "yes", text: "64 of 64 SNVs hold in the public genomes. In wild fish the siscowet allele is at 5% in lean and 44% in siscowet."}
         - {q: Changes a protein, state: "yes", text: "V243M in ift80 and T387I in trim59, both new in siscowet and both holding in the public genomes."}
-        - {q: Changes expression or methylation, state: unknown, text: "Almost no RNA reads over its SNVs. Two windows in ift80 are less methylated on the siscowet haplotype."}
+        - {q: Changes expression or methylation, state: unknown, text: "Almost no RNA reads over its SNVs. Two windows in ift80 are less methylated on the siscowet haplotype. Siscowet also carry a 6.9 kb insertion in an ift80 intron."}
         - {q: Affects fat or growth, state: "no", text: "No effect on fat. A lean toward shorter fish that does not pass the number of tests."}
 phases:
   - id: "4"
@@ -248,6 +248,57 @@ phases:
           show it is an insertion on the lean haplotype, while the 314 bp one is a true
           deletion in siscowet. Nothing here shows either affects the gene.
         evidence: analyses/04-igf1-deletions/hifi.genotypes.tsv, wgs.genotypes.tsv; popgen/rad.snps.tsv in the klone phase3 directory; code/04.6-igf1-deletion-genotype.py
+      - claim: The top regions are found again when the siscowet assembly is the reference
+        group: where
+        verdict: supported
+        text: >-
+          Everything above was called against SaNama_1.0, a Seneca Lake lean. The four top
+          regions were aligned to the siscowet assembly made from our four siscowet. Each
+          lands on one contig - IGF-I and chr38 19.8 to 20.1 Mb on ptg001861l, ptprc on
+          ptg001028l and chr23 28.5 Mb on ptg002055l - and the SNV scan run on the siscowet
+          assembly has near-fixed SNVs on each (380, 351, 219 and 77 over the regions with
+          100 kb either side). So the signal does not come from the choice of reference.
+          The ptprc region has no difference of 300 bp or more between the two assemblies.
+          Not yet done on this reference - the SNV check in the six public genomes, which
+          needs those genomes aligned to it.
+        evidence: analyses/04-siscowet-ref/regions_on_siscowet.contigs.tsv, regions_on_siscowet.indels.tsv; code/04.19-siscowet-ref-regions.py
+      - claim: Insertions and deletions of 300 bp or more at the top regions separate the ecotypes
+        group: where
+        verdict: supported
+        text: >-
+          Comparing the two assemblies inside the peaks gave nine differences of 300 bp or
+          more that sort our eight fish by ecotype with no read on the wrong side, bar one
+          siscowet (bc2071) carrying both forms at chr23. Seven are sequence the lean
+          haplotype has and the siscowet lacks - four at IGF-I (399, 1,825, 314 and 2,666
+          bp, the last two reported above), one at chr38 19.97 Mb (655 bp) and two in ift80
+          on chr23 (531 and 511 bp). Two are sequence only siscowet has, which alignments to
+          the lean reference could not show - 5,869 bp in an intron of PARP1 binding
+          protein, 28 kb from IGF-I, and 6,882 bp in an intron of ift80. Both are copies
+          of repeats (13 and 60 copies in SaNama_1.0), sit 3.6 and 14.5 kb from the nearest
+          exon, and are 82 to 96% methylated in siscowet liver. All nine hold in the six
+          public genomes - no public lean has a read for the siscowet form, and each public
+          siscowet carries it, one or two of them on one chromosome only. Charr genomes say
+          the two large insertions are new in siscowet, the 314, 655 and 531 bp sequences
+          were lost in siscowet, and the 1,825, 2,666 and 511 bp sequences were gained in
+          lean. None touches a coding exon; the 399 bp one removes an exon of a pseudogene.
+          Whether any changes how a nearby gene is used is not tested.
+        evidence: analyses/04-siscowet-ref/structural_differences_display.tsv, indels.hifi.SaNama_1.0.tsv, indels.hifi.siscowet_prepurge.tsv, indels.public.SaNama_1.0.tsv, insertions.public.SaNama_1.0.tsv, indels.outgroups.SaNama_1.0.tsv; code/04.6-igf1-deletion-genotype.py, 04.22-insertion-breakpoint-reads.py
+      - claim: The methylation differences at IGF-I and chr38 19.97 Mb sit beside deletions
+        group: meth
+        verdict: supported
+        text: >-
+          The largest methylation difference at the top regions, the window at chr38 19.974
+          to 19.975 Mb (0.17 on the siscowet haplotype against 0.87), is the 655 bp sequence
+          siscowet lacks. The 2 kb on either side is also less methylated in the fish
+          without it - 0.04 to 0.52 before and 0.16 to 0.61 after, against 0.62 to 0.82 and
+          0.71 to 1.00 in the four leans. The less methylated stretch at IGF-I, 18.938 to
+          18.940 Mb, starts where the 1,825 bp sequence ends - 0.36 to 0.46 in three
+          siscowet against 0.83 to 0.97 in the leans, on 11 to 35 calls a fish. At chr23
+          the flanks of the three differences hardly differ. So at two regions methylation
+          differs where the DNA itself differs, which fits methylation following sequence.
+          No fish carries both forms with enough reads to test it inside one liver, and
+          reads with a large gap are few, so the siscowet numbers rest on 1 to 9 reads.
+        evidence: analyses/04-siscowet-ref/indel_methylation.SaNama_1.0.tsv, indel_methylation.siscowet_prepurge.tsv; code/04.21-insertion-methylation.py
       - claim: The scan peaks are differentiated in wild lean and siscowet
         group: wild
         verdict: supported
@@ -929,6 +980,19 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: Insertions and deletions of 300 bp or more that separate lean from siscowet at the top regions. Read counts are with the sequence / without it, one pair per fish. Positions are on SaNama_1.0.
+      card: Insertions and deletions of 300 bp or more at the top regions separate the ecotypes
+      file: analyses/04-siscowet-ref/structural_differences_display.tsv
+      columns:
+        - {key: position, label: Position}
+        - {key: length, label: Length}
+        - {key: sequence_present_in, label: Sequence present in}
+        - {key: where, label: Where}
+        - {key: compared_with_charr, label: Compared with charr}
+        - {key: our_leans, label: Our leans}
+        - {key: our_siscowet, label: Our siscowet}
+        - {key: public_leans, label: Public leans}
+        - {key: public_siscowet, label: Public siscowet}
     - title: Liver RNA-seq fish of each ecotype label by the haplotypes they carry, called from their own reads, for peaks with at least 10 fish genotyped.
       card: The haplotype at a scan peak changes how much its genes are expressed in liver
       file: analyses/04-ase/haplotype.labels.tsv

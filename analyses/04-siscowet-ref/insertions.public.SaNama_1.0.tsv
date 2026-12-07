@@ -1,0 +1,13 @@
+site	sample	group	clipped_reads	straight_reads
+IGF-I_18924286_ins5869	LS09	siscowet	18	0
+IGF-I_18924286_ins5869	LS08	siscowet	6	8
+IGF-I_18924286_ins5869	LS05	siscowet	7	0
+IGF-I_18924286_ins5869	LS07	lean	0	14
+IGF-I_18924286_ins5869	LS02	lean	0	6
+IGF-I_18924286_ins5869	LS01	lean	0	12
+chr23_28586821_ins6882	LS09	siscowet	17	0
+chr23_28586821_ins6882	LS08	siscowet	10	0
+chr23_28586821_ins6882	LS05	siscowet	3	1
+chr23_28586821_ins6882	LS07	lean	0	4
+chr23_28586821_ins6882	LS02	lean	0	2
+chr23_28586821_ins6882	LS01	lean	0	12

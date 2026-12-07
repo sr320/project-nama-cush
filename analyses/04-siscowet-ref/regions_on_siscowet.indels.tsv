@@ -1,0 +1,91 @@
+region	contig	copy	kind	sanama_pos	contig_pos	length	sequence_in
+NC_052316.1:43700000-44000000	ptg001028l	same region	within alignment	43734957	139807	217	SaNama_1.0 only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43949280	101154	126	SaNama_1.0 only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43968895	120611	66	siscowet contig only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43970108	121841	4248	siscowet contig only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43970481	126445	4893	SaNama_1.0 only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43983048	134150	94	siscowet contig only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43984758	137738	97	SaNama_1.0 only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43988069	140957	2375	siscowet contig only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43995221	150459	66	SaNama_1.0 only
+NC_052316.1:43700000-44000000	ptg007491l	same region	within alignment	43995611	150783	165	SaNama_1.0 only
+NC_052316.1:43700000-44000000	ptg007491l	same region	between alignments	43940177	89786	87	SaNama_1.0 only
+NC_052316.1:43700000-44000000	ptg007491l	same region	between alignments	43941010	90532	1943	siscowet contig only
+NC_052316.1:43700000-44000000	ptg007491l	same region	between alignments	43946682	98147	410	siscowet contig only
+NC_052316.1:43700000-44000000	ptg007491l	same region	between alignments	43984000	135196	1784	siscowet contig only
+NC_052316.1:43700000-44000000	ptg017664l	same region	within alignment	43725235	14042	289	siscowet contig only
+NC_052316.1:43700000-44000000	ptg017664l	same region	within alignment	43724998	14568	62	siscowet contig only
+NC_052316.1:43700000-44000000	ptg017664l	same region	within alignment	43719292	20415	176	siscowet contig only
+NC_052316.1:43700000-44000000	ptg017664l	same region	within alignment	43713518	26361	69	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28597824	134122	61	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28597062	134862	62	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28593050	138364	511	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28586821	144593	6882	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28578997	158727	531	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28558957	178745	215	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28500853	236965	172	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28499654	237072	1092	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28498602	237605	519	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28686338	42423	64	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28660219	68557	64	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28656175	72551	70	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28649491	78870	367	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28646317	82057	267	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28637848	90507	279	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28619659	108173	115	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28616383	111554	1235	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28615899	113235	214	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28629713	98563	104	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28629492	98906	94	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28624655	103853	133	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28623401	105629	129	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28598452	132787	250	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28598297	133192	167	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	within alignment	28598232	133424	62	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	between alignments	28629947	98310	88	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	between alignments	28623706	105279	342	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	between alignments	28620063	107916	1351	SaNama_1.0 only
+NC_052329.1:28400000-28700000	ptg002055l	same region	between alignments	28598824	129521	1911	siscowet contig only
+NC_052329.1:28400000-28700000	ptg002055l	same region	between alignments	28597988	133741	208	siscowet contig only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18906182	1491229	246	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18904686	1492338	399	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18903856	1493086	72	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18901028	1495870	52	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18875366	1521492	102	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18853826	1542310	667	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18836502	1559552	56	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	19031184	1363124	82	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	19017129	1374271	2907	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	19013802	1377121	487	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	19010307	1380616	8940	siscowet contig only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	19005116	1392356	2391	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18966616	1430509	68	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18961936	1432523	2666	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18956921	1437223	314	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18936449	1455416	1825	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18924286	1467579	5869	siscowet contig only
+NC_052344.1:18800000-19100000	ptg001861l	same region	within alignment	18915872	1481809	82	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	between alignments	19032968	1361795	51	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	between alignments	19031564	1362379	390	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	between alignments	18982178	1414750	283	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	between alignments	18943892	1446694	1996	SaNama_1.0 only
+NC_052344.1:18800000-19100000	ptg001861l	same region	between alignments	18943122	1448822	1705	siscowet contig only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	20177380	215328	73	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	20168197	222941	1572	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	20153463	237637	127	siscowet contig only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	20130215	260984	57	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	20082953	308133	99	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	20059019	332031	980	siscowet contig only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19988163	403818	60	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19909888	488045	74	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19909562	488303	72	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19909340	488525	71	siscowet contig only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19887631	510205	93	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19768333	590745	315	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19973973	417341	655	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19734752	624010	360	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	within alignment	19732106	625720	360	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	between alignments	19974750	417151	50	siscowet contig only
+NC_052344.1:19700000-20200000	ptg001861l	same region	between alignments	19946831	439357	6795	siscowet contig only
+NC_052344.1:19700000-20200000	ptg001861l	same region	between alignments	19733075	625172	576	SaNama_1.0 only
+NC_052344.1:19700000-20200000	ptg001861l	same region	between alignments	19724149	626271	3195	SaNama_1.0 only
