@@ -1,0 +1,47 @@
+peak	chromosome	confirmed_in_wild	gene	biotype	product	splice_donor	splice_acceptor	frameshift	inframe_indel	splice_region	utr5	utr3	promoter_1kb	noncoding_exon
+1	chr1	yes	LOC120047954	protein_coding	ubiquitin carboxyl-terminal hydrolase CYLD-like, transcript variant X4	0	0	0	0	0	1	0	1	0
+1	chr1	yes	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	0	0	0	0	1	1	3	5	0
+1	chr1	yes	LOC120048030	protein_coding	bromodomain-containing protein 7-like	0	0	0	0	0	0	0	5	0
+1	chr1	yes	LOC120048045	protein_coding	terminal nucleotidyltransferase 4B-like	0	0	0	0	0	0	1	0	0
+1	chr1	yes	LOC120056549	protein_coding	protein naked cuticle homolog 1-like	0	0	0	0	2	0	0	1	0
+1	chr1	yes	LOC120056567	protein_coding	nuclear envelope phosphatase-regulatory subunit 1, transcript variant X2	0	0	0	0	1	0	0	0	0
+1	chr1	yes	LOC120056583	protein_coding	arylamine N-acetyltransferase, pineal gland isozyme NAT-10-like	0	0	0	0	0	0	2	0	0
+1	chr1	yes	LOC120056593	protein_coding	short-chain dehydrogenase/reductase family 42E member 1-like	0	0	0	0	0	0	1	0	0
+1	chr1	yes	LOC120056609	protein_coding	glucose-6-phosphate isomerase-like, transcript variant X2	0	0	0	0	0	0	0	1	0
+1	chr1	yes	nod2	protein_coding	nucleotide-binding oligomerization domain containing 2, transcript variant X3	0	0	0	0	0	2	1	3	0
+2	chr38	yes	LOC120031768	protein_coding	myotubularin-related protein 5-like, transcript variant X4	0	0	0	0	0	0	1	0	0
+2	chr38	yes	LOC120031982	protein_coding	transcription termination factor 1-like, transcript variant X1	0	0	0	0	0	0	0	1	0
+2	chr38	yes	LOC120032009	protein_coding	rab GDP dissociation inhibitor beta-like	0	0	0	0	0	0	1	0	0
+2	chr38	yes	LOC120032186	protein_coding	pendrin-like, transcript variant X2	0	0	0	0	0	0	1	4	0
+2	chr38	yes	LOC120032188	protein_coding	protein ADM2-like	0	0	0	0	0	0	1	0	0
+2	chr38	yes	trnay-gua	tRNA	tRNA-Tyr	0	0	0	0	0	0	0	1	0
+4	chr10	yes	dda1	protein_coding	DET1 and DDB1 associated 1	0	0	0	0	1	0	0	0	0
+4	chr10	yes	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	0	0	0	0	3	2	10	2	0
+5	chr38	yes	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	0	0	0	0	0	0	8	0	0
+5	chr38	yes	LOC120032198	protein_coding	PARP1 binding protein	0	0	0	0	0	1	4	5	0
+5	chr38	yes	LOC120032217	protein_coding	WASH complex subunit 3-like	0	0	0	0	0	1	2	9	0
+6	chr19	yes	LOC120063755	protein_coding	importin subunit alpha-4	0	0	0	0	0	0	0	2	0
+6	chr19	yes	LOC120064203	protein_coding	SPRY domain-containing protein 7-like	0	0	0	0	0	0	0	4	0
+7	chr1	yes	LOC120049221	protein_coding	transcription factor SOX-6-like	0	0	0	0	0	0	9	0	0
+10	chr37	no	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	0	0	1	0	2	0	6	0	0
+13	chr3	yes	LOC120044071	protein_coding	uncharacterized LOC120044071	0	0	1	0	0	0	0	0	0
+13	chr3	yes	adgrl1a	protein_coding	adhesion G protein-coupled receptor L1a	0	0	0	0	1	0	0	0	0
+14	chr19	yes	ormdl1	protein_coding	ORMDL sphingolipid biosynthesis regulator 1, transcript variant X2	0	0	0	0	0	0	0	1	0
+14	chr19	yes	pms1	protein_coding	PMS1 homolog 1, mismatch repair system component, transcript variant X1	0	0	0	1	1	0	0	3	0
+15	chr1	yes	LOC120052635	protein_coding	fibulin-7-like	0	0	0	0	1	0	0	6	0
+16	chr41	no	LOC120034358	protein_coding	interferon a3-like	0	0	0	0	0	1	0	12	0
+16	chr41	no	LOC120034500	protein_coding	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like	0	0	0	0	0	0	0	5	0
+17	chr14	no	selenok	protein_coding	selenoprotein K	0	0	0	0	0	0	1	0	0
+18	chr4	no	LOC120045614	protein_coding	melanopsin-A-like, transcript variant X2	0	0	0	0	1	0	0	0	0
+19	chr42	no	LOC120035151	protein_coding	N-acylneuraminate cytidylyltransferase-like	0	0	0	0	0	0	0	2	0
+20	chr13	no	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	0	0	1	0	1	0	6	0	0
+20	chr13	no	LOC120058445	protein_coding	B-cell CLL/lymphoma 9 protein-like, transcript variant X1	0	0	0	1	1	0	0	0	0
+23	chr19	yes	LOC120064299	protein_coding	uncharacterized LOC120064299, transcript variant X2	0	0	0	0	0	1	1	0	0
+24	chr23	yes	LOC120018261	protein_coding	importin subunit alpha-3-like	0	0	0	0	0	0	2	2	0
+24	chr23	yes	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	0	0	0	0	0	2	0	6	0
+24	chr23	yes	smc4	protein_coding	structural maintenance of chromosomes 4	0	0	0	0	0	0	1	0	0
+25	chr8	no	LOC120051977	protein_coding	E3 ubiquitin-protein ligase TRIM39-like	0	0	0	0	0	0	0	2	0
+26	chr13	yes	LOC120058352	protein_coding	cyclin-Y-like protein 1, transcript variant X3	0	0	0	0	0	0	0	1	0
+27	chr21	no	LOC120066131	protein_coding	bromodomain-containing protein 1-like, transcript variant X3	0	0	0	0	0	0	1	1	0
+29	chr3	yes	LOC120037310	protein_coding	rho GTPase-activating protein 27-like, transcript variant X1	0	0	0	0	0	0	1	0	0
+29	chr3	yes	LOC120037529	protein_coding	cytochrome c oxidase assembly factor 3 homolog, mitochondrial-like	0	0	0	0	0	0	1	0	0

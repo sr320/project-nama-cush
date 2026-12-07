@@ -1,0 +1,61 @@
+peak	chromosome	confirmed_in_wild	gene	product	transcripts	fish_used	transcript_most_changed	share_lean	share_siscowet	t_ecotype	p_permutation	note
+1	chr1	yes	LOC120047996	uncharacterized LOC120047996	5	24	XM_038993684.1	0.325	0.191	-2.67	0.0372	
+1	chr1	yes	LOC120056567	nuclear envelope phosphatase-regulatory subunit 1	2	24	XM_039004766.1	0.465	0.307	-1.77	0.0928	
+2	chr38	yes	LOC120031769	serine/threonine-protein phosphatase 6 regulatory subunit 2-like	5	24	XM_038977579.1	0.280	0.107	-1.95	0.2144	
+34	chr2	no	myl6	myosin, light chain 6, alkali, smooth muscle and non-muscle	2	24	XM_039010779.1	0.069	0.051	-1.21	0.2456	
+19	chr42	no	vps37c	VPS37C subunit of ESCRT-I	2	24	XM_038981636.1	0.221	0.110	-1.08	0.2807	
+12	chr18	yes	dhx37	DEAH (Asp-Glu-Ala-His) box polypeptide 37	2	18	XM_039013490.1	1.000	1.000	1.42	0.2895	
+23	chr19	yes	LOC120064298	RCC1 and BTB domain-containing protein 1-like	7	24	XM_039014763.1	0.015	0.109	1.89	0.3287	
+20	chr13	no	LOC120058445	B-cell CLL/lymphoma 9 protein-like	4	23	XM_039007102.1	0.085	0.008	-1.61	0.4321	
+5	chr38	yes	LOC120031740	insulin-like growth factor I	3	24	XM_038977529.1	0.104	0.027	-1.28	0.4529	
+28	chr27	no	LOC120022097	retinoic acid receptor RXR-beta-A	3	24	XM_038965913.1	0.079	0.201	1.10	0.4859	
+1	chr1	yes	LOC120047954	ubiquitin carboxyl-terminal hydrolase CYLD-like	4	22	XM_038993596.1	0.000	0.071	1.51	0.5639	
+21	chr2	no	LOC120058338	bcl-2-like protein 2	2	24	XM_039006943.1	0.019	0.015	-0.23	0.8204	
+13	chr3	yes	LOC120040875	uncharacterized LOC120040875	3	23	XR_005475792.1	0.206	0.185	-0.49	0.8792	
+2	chr38	yes	LOC120031982	transcription termination factor 1-like	3	20	XM_038977875.1	0.273	0.315	0.46	0.8838	
+1	chr1	yes	LOC120056609	glucose-6-phosphate isomerase-like	2	23	XM_039004812.1	1.000	0.979	-1.00	1.0000	
+2	chr38	yes	LOC120031768	myotubularin-related protein 5-like	4	24	XM_038977574.1	0.020	0.000	-1.00	1.0000	
+2	chr38	yes	LOC120032276	ankyrin repeat and SOCS box protein 13-like	2	21	XR_005473802.1	0.000	0.003	1.02	1.0000	
+14	chr19	yes	ormdl1	ORMDL sphingolipid biosynthesis regulator 1	3	20	XM_039015011.1	0.016	0.019	0.12	1.0000	
+29	chr3	yes	LOC120037372	SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily E member 1-like	8	24	XM_038983512.1	0.017	0.000	-1.00	1.0000	
+1	chr1	yes	LOC120048030	bromodomain-containing protein 7-like	1	0						one transcript
+1	chr1	yes	LOC120048037	adenylate cyclase type 2-like	1	0						one transcript
+1	chr1	yes	LOC120048045	terminal nucleotidyltransferase 4B-like	1	0						one transcript
+1	chr1	yes	LOC120056559	HEAT repeat-containing protein 3-like	1	0						one transcript
+1	chr1	yes	LOC120056583	arylamine N-acetyltransferase, pineal gland isozyme NAT-10-like	1	0						one transcript
+2	chr38	yes	LOC120031949	E3 ubiquitin-protein ligase Hakai-like	1	0						one transcript
+2	chr38	yes	LOC120032009	rab GDP dissociation inhibitor beta-like	1	0						one transcript
+2	chr38	yes	LOC120032123	ankyrin repeat domain-containing protein 16-like	1	0						one transcript
+2	chr38	yes	LOC120032186	pendrin-like	2	8						too few reads
+2	chr38	yes	LOC120032188	protein ADM2-like	1	0						one transcript
+4	chr10	yes	dda1	DET1 and DDB1 associated 1	1	0						one transcript
+4	chr10	yes	ptprc	protein tyrosine phosphatase receptor type C	1	0						one transcript
+5	chr38	yes	LOC120032198	PARP1 binding protein	1	0						one transcript
+5	chr38	yes	LOC120032217	WASH complex subunit 3-like	1	0						one transcript
+6	chr19	yes	LOC120064203	SPRY domain-containing protein 7-like	1	0						one transcript
+7	chr1	yes	LOC120049221	transcription factor SOX-6-like	1	0						one transcript
+9	chr29	no	LOC120024364	feline leukemia virus subgroup C receptor-related protein 2-like	2	7						too few reads
+10	chr37	no	si:dkey-24p1.7	uncharacterized si:dkey-24p1.7	1	0						one transcript
+14	chr19	yes	asnsd1	asparagine synthetase domain containing 1	1	0						one transcript
+14	chr19	yes	osgepl1	O-sialoglycoprotein endopeptidase-like 1	1	0						one transcript
+14	chr19	yes	pms1	PMS1 homolog 1, mismatch repair system component	2	10						too few reads
+14	chr19	yes	zgc:136439	uncharacterized protein LOC678627 homolog	1	0						one transcript
+15	chr1	yes	LOC120047664	kinesin-like protein kif7	1	0						one transcript
+17	chr14	no	LOC120059457	semaphorin-3B-like	1	0						one transcript
+17	chr14	no	selenok	selenoprotein K	1	0						one transcript
+20	chr13	no	LOC120057964	lysophosphatidic acid phosphatase type 6-like	1	0						one transcript
+21	chr2	no	LOC120024188	adenosine receptor A1-like	1	0						one transcript
+23	chr19	yes	LOC120064299	uncharacterized LOC120064299	3	4						too few reads
+24	chr23	yes	LOC120018261	importin subunit alpha-3-like	1	0						one transcript
+24	chr23	yes	ift80	intraflagellar transport 80 homolog (Chlamydomonas)	3	16						too few reads
+26	chr13	yes	creb1b	cAMP responsive element binding protein 1b	2	13						too few reads
+27	chr21	no	LOC120066131	bromodomain-containing protein 1-like	3	12						too few reads
+28	chr27	no	LOC120022272	E3 ubiquitin-protein ligase RING2-A-like	1	0						one transcript
+28	chr27	no	LOC120022635	collagen alpha-1(V) chain-like	1	0						one transcript
+28	chr27	no	slc39a7	solute carrier family 39 member 7	1	0						one transcript
+29	chr3	yes	LOC120037310	rho GTPase-activating protein 27-like	2	5						too few reads
+29	chr3	yes	LOC120037529	cytochrome c oxidase assembly factor 3 homolog, mitochondrial-like	1	0						one transcript
+29	chr3	yes	rpl23	ribosomal protein L23	1	0						one transcript
+33	chr25	no	LOC120020312	GTP-binding protein Rheb-like	1	0						one transcript
+34	chr2	no	smarcc2	SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily c, member 2	1	0						one transcript
+34	chr2	no	tsfm	Ts translation elongation factor, mitochondrial	1	0						one transcript

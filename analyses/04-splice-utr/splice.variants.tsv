@@ -1,0 +1,184 @@
+peak	chromosome	confirmed_in_wild	pos	ref	alt	kind	lean	siscowet	effect	gene	biotype	product	transcript	detail	alt_exon
+1	chr1	yes	69635335	T	C	SNV	30/30 reads	0/41 reads	utr5	LOC120047954	protein_coding	ubiquitin carboxyl-terminal hydrolase CYLD-like, transcript variant X4	XM_038993611.1	exon 2	no
+1	chr1	yes	69638736	G	C	SNV	24/24 reads	0/32 reads	promoter_1kb	LOC120047954	protein_coding	ubiquitin carboxyl-terminal hydrolase CYLD-like, transcript variant X4	XM_038993611.1	145 bp upstream	
+1	chr1	yes	69653895	C	G	SNV	18/18 reads	0/29 reads	utr3	nod2	protein_coding	nucleotide-binding oligomerization domain containing 2, transcript variant X3	XM_038993640.1	exon 13	no
+1	chr1	yes	69662115	T	A	SNV	32/32 reads	0/31 reads	utr5	nod2	protein_coding	nucleotide-binding oligomerization domain containing 2, transcript variant X3	XM_038993632.1	exon 1	yes
+1	chr1	yes	69662116	A	T	SNV	32/32 reads	0/31 reads	utr5	nod2	protein_coding	nucleotide-binding oligomerization domain containing 2, transcript variant X3	XM_038993632.1	exon 1	yes
+1	chr1	yes	69663166	CACTT	C	DEL	2222 genotypes	0000 genotypes	promoter_1kb	nod2	protein_coding	nucleotide-binding oligomerization domain containing 2, transcript variant X3	XM_038993640.1	311 bp upstream	
+1	chr1	yes	69663590	T	A	SNV	29/29 reads	0/34 reads	promoter_1kb	nod2	protein_coding	nucleotide-binding oligomerization domain containing 2, transcript variant X3	XM_038993640.1	731 bp upstream	
+1	chr1	yes	69663833	C	T	SNV	28/28 reads	0/33 reads	promoter_1kb	nod2	protein_coding	nucleotide-binding oligomerization domain containing 2, transcript variant X3	XM_038993640.1	974 bp upstream	
+1	chr1	yes	69675278	C	T	SNV	27/27 reads	0/47 reads	promoter_1kb	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993652.1	878 bp upstream	
+1	chr1	yes	69676121	TAG	T	DEL	2222 genotypes	0000 genotypes	promoter_1kb	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993652.1	34 bp upstream	
+1	chr1	yes	69676164	G	C	SNV	0/24 reads	47/47 reads	utr5	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993652.1	exon 1	yes
+1	chr1	yes	69678331	C	A	SNV	30/30 reads	0/41 reads	utr3	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993669.1	exon 7	yes
+1	chr1	yes	69678453	C	A	SNV	28/28 reads	0/43 reads	utr3	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993669.1	exon 7	yes
+1	chr1	yes	69681319	A	G	SNV	29/29 reads	0/40 reads	promoter_1kb	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993678.1	293 bp upstream	
+1	chr1	yes	69681481	C	A	SNV	28/28 reads	0/40 reads	promoter_1kb	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993678.1	131 bp upstream	
+1	chr1	yes	69681494	G	T	SNV	28/28 reads	0/39 reads	promoter_1kb	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993678.1	118 bp upstream	
+1	chr1	yes	69682614	G	A	SNV	31/31 reads	0/42 reads	splice_region	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993652.1	intron 7, 3 to 8 bases from the exon	yes
+1	chr1	yes	69686476	A	T	SNV	34/34 reads	0/32 reads	utr3	LOC120047996	protein_coding	uncharacterized LOC120047996, transcript variant X1	XM_038993652.1	exon 10	yes
+1	chr1	yes	69726170	A	G	SNV	16/16 reads	0/27 reads	splice_region	LOC120056549	protein_coding	protein naked cuticle homolog 1-like	XM_039004735.1	first 3 bases of the exon after intron 7	
+1	chr1	yes	69736425	G	A	SNV	16/16 reads	0/38 reads	splice_region	LOC120056549	protein_coding	protein naked cuticle homolog 1-like	XM_039004735.1	intron 3, 3 to 8 bases from the exon	
+1	chr1	yes	69762702	C	A	SNV	0/25 reads	32/32 reads	promoter_1kb	LOC120056549	protein_coding	protein naked cuticle homolog 1-like	XM_039004735.1	319 bp upstream	
+1	chr1	yes	69873230	G	A	SNV	31/31 reads	0/31 reads	promoter_1kb	LOC120048030	protein_coding	bromodomain-containing protein 7-like	XM_038993706.1	737 bp upstream	
+1	chr1	yes	69873350	A	AG	INS	0000 genotypes	2222 genotypes	promoter_1kb	LOC120048030	protein_coding	bromodomain-containing protein 7-like	XM_038993706.1	617 bp upstream	
+1	chr1	yes	69873352	C	T	SNV	0/31 reads	31/31 reads	promoter_1kb	LOC120048030	protein_coding	bromodomain-containing protein 7-like	XM_038993706.1	615 bp upstream	
+1	chr1	yes	69873360	T	C	SNV	0/31 reads	31/31 reads	promoter_1kb	LOC120048030	protein_coding	bromodomain-containing protein 7-like	XM_038993706.1	607 bp upstream	
+1	chr1	yes	69873363	A	C	SNV	0/31 reads	31/31 reads	promoter_1kb	LOC120048030	protein_coding	bromodomain-containing protein 7-like	XM_038993706.1	604 bp upstream	
+1	chr1	yes	69987933	C	CCTTGAAACA	INS	2222 genotypes	0001 genotypes	utr3	LOC120048045	protein_coding	terminal nucleotidyltransferase 4B-like	XM_038993730.1	exon 12	
+1	chr1	yes	70021574	G	GAA	INS	2222 genotypes	0000 genotypes	splice_region	LOC120056567	protein_coding	nuclear envelope phosphatase-regulatory subunit 1, transcript variant X2	XM_039004766.1	intron 4, 3 to 8 bases from the exon	no
+1	chr1	yes	70023942	T	A	SNV	19/19 reads	0/35 reads	utr3	LOC120056583	protein_coding	arylamine N-acetyltransferase, pineal gland isozyme NAT-10-like	XM_039004776.1	exon 2	
+1	chr1	yes	70024048	AAT	A	DEL	2222 genotypes	0000 genotypes	utr3	LOC120056583	protein_coding	arylamine N-acetyltransferase, pineal gland isozyme NAT-10-like	XM_039004776.1	exon 2	
+1	chr1	yes	70030561	G	T	SNV	27/27 reads	0/38 reads	utr3	LOC120056593	protein_coding	short-chain dehydrogenase/reductase family 42E member 1-like	XM_039004790.1	exon 3	
+1	chr1	yes	70098567	T	TG	INS	2222 genotypes	0001 genotypes	promoter_1kb	LOC120056609	protein_coding	glucose-6-phosphate isomerase-like, transcript variant X2	XM_039004819.1	199 bp upstream	
+2	chr38	yes	19824012	ACGCACACACGCACGCACGCACGCACGCACGCACGCACG	A	DEL	0000 genotypes	2122 genotypes	promoter_1kb	LOC120032186	protein_coding	pendrin-like, transcript variant X2	XM_038978167.1	759 bp upstream	
+2	chr38	yes	19824054	G	A	SNV	0/23 reads	19/19 reads	promoter_1kb	LOC120032186	protein_coding	pendrin-like, transcript variant X2	XM_038978167.1	718 bp upstream	
+2	chr38	yes	19825598	C	A	SNV	0/23 reads	29/29 reads	promoter_1kb	LOC120032186	protein_coding	pendrin-like, transcript variant X2	XM_038978166.1	294 bp upstream	
+2	chr38	yes	19825600	C	A	SNV	0/23 reads	30/30 reads	promoter_1kb	LOC120032186	protein_coding	pendrin-like, transcript variant X2	XM_038978166.1	292 bp upstream	
+2	chr38	yes	19840275	A	G	SNV	0/28 reads	40/40 reads	utr3	LOC120032186	protein_coding	pendrin-like, transcript variant X2	XM_038978167.1	exon 21	no
+2	chr38	yes	19901614	C	T	SNV	0/26 reads	41/43 reads	utr3	LOC120031768	protein_coding	myotubularin-related protein 5-like, transcript variant X4	XM_038977575.1	exon 42	no
+2	chr38	yes	20001309	TAG	T	DEL	0000 genotypes	2.22 genotypes	utr3	LOC120032188	protein_coding	protein ADM2-like	XM_038978169.1	exon 3	
+2	chr38	yes	20032888	T	C	SNV	0/32 reads	40/40 reads	promoter_1kb	LOC120031982	protein_coding	transcription termination factor 1-like, transcript variant X1	XM_038977874.1	871 bp upstream	
+2	chr38	yes	20070126	G	T	SNV	0/19 reads	50/51 reads	promoter_1kb	trnay-gua	tRNA	tRNA-Tyr	trnay-gua-21	80 bp upstream	
+2	chr38	yes	20088685	AATTACAAAAAG	A	DEL	0000 genotypes	2222 genotypes	utr3	LOC120032009	protein_coding	rab GDP dissociation inhibitor beta-like	XM_038977916.1	exon 11	
+4	chr10	yes	43821698	G	A	SNV	0/24 reads	36/36 reads	splice_region	dda1	protein_coding	DET1 and DDB1 associated 1	XM_039002926.1	first 3 bases of the exon after intron 2	
+4	chr10	yes	43844883	T	G	SNV	0/19 reads	34/34 reads	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43844889	A	AAATAAT	INS	00.0 genotypes	2222 genotypes	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43844892	A	T	SNV	0/19 reads	32/33 reads	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43844895	A	T	SNV	0/19 reads	33/34 reads	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43844899	A	G	SNV	0/19 reads	33/34 reads	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43844973	A	T	SNV	0/19 reads	34/34 reads	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43845104	A	C	SNV	0/19 reads	35/35 reads	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43845141	T	TA	INS	00.0 genotypes	2222 genotypes	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43845172	G	T	SNV	0/19 reads	35/35 reads	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43845258	A	AATC	INS	00.0 genotypes	2222 genotypes	utr3	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 33	
+4	chr10	yes	43852758	C	T	SNV	2/22 reads	28/28 reads	splice_region	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	first 3 bases of the exon after intron 16	
+4	chr10	yes	43858298	T	A	SNV	2/24 reads	49/49 reads	splice_region	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	first 3 bases of the exon after intron 7	
+4	chr10	yes	43858307	G	T	SNV	2/24 reads	48/48 reads	splice_region	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	intron 7, 3 to 8 bases from the exon	
+4	chr10	yes	43869911	A	G	SNV	0/19 reads	31/31 reads	utr5	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 1	
+4	chr10	yes	43869960	A	AAC	INS	00.0 genotypes	2222 genotypes	utr5	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	exon 1	
+4	chr10	yes	43870274	G	T	SNV	0/17 reads	31/31 reads	promoter_1kb	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	199 bp upstream	
+4	chr10	yes	43870287	T	A	SNV	0/17 reads	31/31 reads	promoter_1kb	ptprc	protein_coding	protein tyrosine phosphatase receptor type C	XM_039001768.1	212 bp upstream	
+5	chr38	yes	18914965	G	GTTA	INS	00.0 genotypes	2222 genotypes	promoter_1kb	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	790 bp upstream	
+5	chr38	yes	18914982	AGCT	A	DEL	00.0 genotypes	.222 genotypes	promoter_1kb	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	772 bp upstream	
+5	chr38	yes	18915291	AATATACTTTTT	A	DEL	00.0 genotypes	2222 genotypes	promoter_1kb	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	463 bp upstream	
+5	chr38	yes	18915311	AT	A	DEL	00.0 genotypes	2222 genotypes	promoter_1kb	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	443 bp upstream	
+5	chr38	yes	18915709	A	AT	INS	00.0 genotypes	2222 genotypes	promoter_1kb	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	46 bp upstream	
+5	chr38	yes	18915801	C	T	SNV	0/23 reads	30/30 reads	utr5	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	exon 1	
+5	chr38	yes	18934306	T	A	SNV	0/25 reads	30/30 reads	utr3	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	exon 11	
+5	chr38	yes	18934444	A	G	SNV	0/25 reads	31/31 reads	utr3	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	exon 11	
+5	chr38	yes	18934721	TGATACAACAAA	T	DEL	0000 genotypes	2222 genotypes	utr3	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	exon 11	
+5	chr38	yes	18934904	C	G	SNV	0/28 reads	29/29 reads	utr3	LOC120032198	protein_coding	PARP1 binding protein	XM_038978177.1	exon 11	
+5	chr38	yes	18954538	T	G	SNV	0/25 reads	31/31 reads	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18954696	G	T	SNV	0/25 reads	34/34 reads	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18954763	G	A	SNV	0/25 reads	34/34 reads	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18954993	A	C	SNV	0/24 reads	33/33 reads	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18955063	GC	G	DEL	0000 genotypes	2222 genotypes	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18955065	C	G	SNV	0/29 reads	33/33 reads	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18955414	G	T	SNV	0/24 reads	34/34 reads	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18955440	T	A	SNV	0/24 reads	33/33 reads	utr3	LOC120031740	protein_coding	insulin-like growth factor I, transcript variant X2	XM_038977530.1	exon 4	no
+5	chr38	yes	18986914	A	G	SNV	0/17 reads	26/26 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	987 bp upstream	
+5	chr38	yes	18987391	A	G	SNV	0/15 reads	28/28 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	510 bp upstream	
+5	chr38	yes	18987577	G	T	SNV	0/15 reads	30/30 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	324 bp upstream	
+5	chr38	yes	18987608	G	T	SNV	0/15 reads	31/31 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	293 bp upstream	
+5	chr38	yes	18987654	C	T	SNV	0/15 reads	31/31 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	247 bp upstream	
+5	chr38	yes	18987814	G	C	SNV	0/15 reads	32/32 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	87 bp upstream	
+5	chr38	yes	18987819	A	C	SNV	0/15 reads	32/32 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	82 bp upstream	
+5	chr38	yes	18987830	C	A	SNV	0/15 reads	32/32 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	71 bp upstream	
+5	chr38	yes	18987893	A	T	SNV	0/15 reads	32/32 reads	promoter_1kb	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	8 bp upstream	
+5	chr38	yes	18987905	G	T	SNV	0/15 reads	32/32 reads	utr5	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	exon 1	
+5	chr38	yes	18992913	G	T	SNV	0/22 reads	41/41 reads	utr3	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	exon 6	
+5	chr38	yes	18993975	C	T	SNV	0/23 reads	42/42 reads	utr3	LOC120032217	protein_coding	WASH complex subunit 3-like	XM_038978204.1	exon 6	
+6	chr19	yes	17403618	A	AGGCT	INS	2122 genotypes	0000 genotypes	promoter_1kb	LOC120064203	protein_coding	SPRY domain-containing protein 7-like	XM_039014602.1	477 bp upstream	
+6	chr19	yes	17403681	TTATTTTTTAACTCACTGCATA	T	DEL	2122 genotypes	0000 genotypes	promoter_1kb	LOC120064203	protein_coding	SPRY domain-containing protein 7-like	XM_039014602.1	413 bp upstream	
+6	chr19	yes	17403848	TAAA	T	DEL	2122 genotypes	000. genotypes	promoter_1kb	LOC120064203	protein_coding	SPRY domain-containing protein 7-like	XM_039014602.1	246 bp upstream	
+6	chr19	yes	17403974	CTG	C	DEL	2122 genotypes	0000 genotypes	promoter_1kb	LOC120064203	protein_coding	SPRY domain-containing protein 7-like	XM_039014602.1	120 bp upstream	
+6	chr19	yes	17442846	TA	T	DEL	2122 genotypes	.000 genotypes	promoter_1kb	LOC120063755	protein_coding	importin subunit alpha-4	XM_039014047.1	376 bp upstream	
+6	chr19	yes	17443071	C	T	SNV	27/30 reads	0/37 reads	promoter_1kb	LOC120063755	protein_coding	importin subunit alpha-4	XM_039014047.1	152 bp upstream	
+7	chr1	yes	76770038	C	G	SNV	19/21 reads	0/26 reads	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76770103	ATGTTT	A	DEL	2122 genotypes	0000 genotypes	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76770224	A	AAT	INS	2122 genotypes	0000 genotypes	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76770826	G	A	SNV	19/21 reads	0/30 reads	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76771030	G	T	SNV	19/21 reads	0/28 reads	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76771103	G	T	SNV	19/21 reads	0/28 reads	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76771289	TC	T	DEL	2122 genotypes	0000 genotypes	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76771655	T	TTCTGCGTAGAAATCTATTTCTTGGCAGGTACC	INS	2122 genotypes	0000 genotypes	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+7	chr1	yes	76772331	A	C	SNV	0/17 reads	29/29 reads	utr3	LOC120049221	protein_coding	transcription factor SOX-6-like	XM_038995460.1	exon 17	
+10	chr37	no	9816964	T	C	SNV	0/33 reads	40/44 reads	utr3	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	exon 7	
+10	chr37	no	9816968	G	A	SNV	0/33 reads	40/44 reads	utr3	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	exon 7	
+10	chr37	no	9816976	A	AT	INS	0000 genotypes	2212 genotypes	utr3	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	exon 7	
+10	chr37	no	9816979	T	G	SNV	0/32 reads	40/44 reads	utr3	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	exon 7	
+10	chr37	no	9816982	T	A	SNV	0/32 reads	40/44 reads	utr3	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	exon 7	
+10	chr37	no	9817039	T	G	SNV	0/33 reads	40/44 reads	utr3	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	exon 7	
+10	chr37	no	9817432	T	C	SNV	0/33 reads	40/44 reads	splice_region	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	first 3 bases of the exon after intron 6	
+10	chr37	no	9818013	C	T	SNV	0/35 reads	38/42 reads	splice_region	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	first 3 bases of the exon after intron 5	
+10	chr37	no	9819396	ACACC	A	DEL	0000 genotypes	22.2 genotypes	frameshift	LOC120031600	protein_coding	sialic acid-binding Ig-like lectin 5	XM_038977405.1	exon 4, 4 bp	
+13	chr3	yes	81824557	GGAATCAA	G	DEL	000. genotypes	22.2 genotypes	frameshift	LOC120044071	protein_coding	uncharacterized LOC120044071	XM_038988658.1	exon 8, 7 bp	
+13	chr3	yes	81875543	G	A	SNV	0/24 reads	32/32 reads	splice_region	adgrl1a	protein_coding	adhesion G protein-coupled receptor L1a	XM_038988659.1	intron 18, 3 to 8 bases from the exon	
+14	chr19	yes	41329465	G	A	SNV	0/28 reads	41/42 reads	promoter_1kb	ormdl1	protein_coding	ORMDL sphingolipid biosynthesis regulator 1, transcript variant X2	XM_039015013.1	141 bp upstream	
+14	chr19	yes	41333546	AC	A	DEL	0100 genotypes	2222 genotypes	promoter_1kb	pms1	protein_coding	PMS1 homolog 1, mismatch repair system component, transcript variant X1	XM_039015015.1	815 bp upstream	
+14	chr19	yes	41334165	CTTTTTGTGCGTACAT	C	DEL	0100 genotypes	2222 genotypes	promoter_1kb	pms1	protein_coding	PMS1 homolog 1, mismatch repair system component, transcript variant X1	XM_039015015.1	196 bp upstream	
+14	chr19	yes	41338218	G	GT	INS	0100 genotypes	2222 genotypes	promoter_1kb	pms1	protein_coding	PMS1 homolog 1, mismatch repair system component, transcript variant X1	XM_039015016.1	335 bp upstream	
+14	chr19	yes	41352250	AC	A	DEL	0100 genotypes	2222 genotypes	splice_region	pms1	protein_coding	PMS1 homolog 1, mismatch repair system component, transcript variant X1	XM_039015015.1	intron 7, 3 to 8 bases from the exon	no
+14	chr19	yes	41354226	TTGGCCAGGTCAA	T	DEL	0100 genotypes	2222 genotypes	inframe_indel	pms1	protein_coding	PMS1 homolog 1, mismatch repair system component, transcript variant X1	XM_039015015.1	exon 9, 12 bp	no
+15	chr1	yes	65865495	T	C	SNV	0/22 reads	25/25 reads	splice_region	LOC120052635	protein_coding	fibulin-7-like	XM_038999674.1	intron 3, 3 to 8 bases from the exon	
+15	chr1	yes	65866618	T	G	SNV	0/25 reads	31/31 reads	promoter_1kb	LOC120052635	protein_coding	fibulin-7-like	XM_038999674.1	301 bp upstream	
+15	chr1	yes	65866692	T	C	SNV	0/26 reads	33/33 reads	promoter_1kb	LOC120052635	protein_coding	fibulin-7-like	XM_038999674.1	375 bp upstream	
+15	chr1	yes	65866861	T	A	SNV	0/27 reads	32/32 reads	promoter_1kb	LOC120052635	protein_coding	fibulin-7-like	XM_038999674.1	544 bp upstream	
+15	chr1	yes	65866964	C	T	SNV	0/26 reads	33/33 reads	promoter_1kb	LOC120052635	protein_coding	fibulin-7-like	XM_038999674.1	647 bp upstream	
+15	chr1	yes	65867099	A	G	SNV	0/30 reads	34/34 reads	promoter_1kb	LOC120052635	protein_coding	fibulin-7-like	XM_038999674.1	782 bp upstream	
+15	chr1	yes	65867224	A	G	SNV	0/30 reads	33/33 reads	promoter_1kb	LOC120052635	protein_coding	fibulin-7-like	XM_038999674.1	907 bp upstream	
+16	chr41	no	2261619	G	A	SNV	0/20 reads	53/53 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	962 bp upstream	
+16	chr41	no	2261702	T	C	SNV	0/21 reads	56/56 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	879 bp upstream	
+16	chr41	no	2261833	TTG	T	DEL	00.0 genotypes	2222 genotypes	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	747 bp upstream	
+16	chr41	no	2261837	T	C	SNV	0/21 reads	57/57 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	744 bp upstream	
+16	chr41	no	2261913	T	TA	INS	00.0 genotypes	2222 genotypes	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	668 bp upstream	
+16	chr41	no	2261939	T	A	SNV	0/21 reads	57/57 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	642 bp upstream	
+16	chr41	no	2262014	G	A	SNV	0/21 reads	57/57 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	567 bp upstream	
+16	chr41	no	2262052	G	A	SNV	0/21 reads	57/57 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	529 bp upstream	
+16	chr41	no	2262086	G	C	SNV	0/21 reads	57/57 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	495 bp upstream	
+16	chr41	no	2262121	GTA	G	DEL	00.0 genotypes	2222 genotypes	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	459 bp upstream	
+16	chr41	no	2262443	T	A	SNV	0/23 reads	53/53 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	138 bp upstream	
+16	chr41	no	2262459	A	G	SNV	0/23 reads	52/52 reads	promoter_1kb	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	122 bp upstream	
+16	chr41	no	2262647	CT	C	DEL	00.0 genotypes	2222 genotypes	utr5	LOC120034358	protein_coding	interferon a3-like	XM_038980879.1	exon 1	
+16	chr41	no	2298560	A	G	SNV	3/32 reads	36/36 reads	promoter_1kb	LOC120034500	protein_coding	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like	XM_038981089.1	51 bp upstream	
+16	chr41	no	2298581	G	A	SNV	3/32 reads	35/35 reads	promoter_1kb	LOC120034500	protein_coding	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like	XM_038981089.1	72 bp upstream	
+16	chr41	no	2298685	C	G	SNV	3/32 reads	35/35 reads	promoter_1kb	LOC120034500	protein_coding	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like	XM_038981089.1	176 bp upstream	
+16	chr41	no	2298786	T	C	SNV	3/32 reads	36/36 reads	promoter_1kb	LOC120034500	protein_coding	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like	XM_038981089.1	277 bp upstream	
+16	chr41	no	2299409	G	A	SNV	0/28 reads	36/36 reads	promoter_1kb	LOC120034500	protein_coding	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1-like	XM_038981089.1	900 bp upstream	
+17	chr14	no	36182187	T	G	SNV	36/40 reads	0/29 reads	utr3	selenok	protein_coding	selenoprotein K	XM_039008515.1	exon 5	
+18	chr4	no	40567644	A	G	SNV	2/28 reads	27/27 reads	splice_region	LOC120045614	protein_coding	melanopsin-A-like, transcript variant X2	XM_038990519.1	intron 5, 3 to 8 bases from the exon	no
+19	chr42	no	6674687	T	TCAAA	INS	0000 genotypes	2122 genotypes	promoter_1kb	LOC120035151	protein_coding	N-acylneuraminate cytidylyltransferase-like	XM_038981959.1	562 bp upstream	
+19	chr42	no	6674709	G	GC	INS	0000 genotypes	2122 genotypes	promoter_1kb	LOC120035151	protein_coding	N-acylneuraminate cytidylyltransferase-like	XM_038981959.1	540 bp upstream	
+20	chr13	no	32025805	T	C	SNV	16/17 reads	0/23 reads	splice_region	LOC120058445	protein_coding	B-cell CLL/lymphoma 9 protein-like, transcript variant X1	XM_039007102.1	intron 4, 3 to 8 bases from the exon	no
+20	chr13	no	32031969	CCAG	C	DEL	00.0 genotypes	2222 genotypes	inframe_indel	LOC120058445	protein_coding	B-cell CLL/lymphoma 9 protein-like, transcript variant X1	XM_039007102.1	exon 11, 3 bp	no
+20	chr13	no	32076654	T	C	SNV	2/20 reads	33/33 reads	utr3	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	exon 11	
+20	chr13	no	32076701	A	AT	INS	0100 genotypes	2222 genotypes	utr3	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	exon 11	
+20	chr13	no	32076731	A	T	SNV	2/20 reads	29/29 reads	utr3	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	exon 11	
+20	chr13	no	32076733	A	T	SNV	2/20 reads	33/33 reads	utr3	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	exon 11	
+20	chr13	no	32076757	G	C	SNV	2/20 reads	33/33 reads	utr3	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	exon 11	
+20	chr13	no	32076764	A	T	SNV	2/20 reads	33/33 reads	utr3	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	exon 11	
+20	chr13	no	32076971	C	CGGCCA	INS	0100 genotypes	2222 genotypes	frameshift	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	exon 11, 5 bp	
+20	chr13	no	32077100	C	CACAAAGAA	INS	0100 genotypes	2222 genotypes	splice_region	LOC120057964	protein_coding	lysophosphatidic acid phosphatase type 6-like	XM_039006447.1	intron 10, 3 to 8 bases from the exon	
+23	chr19	yes	29550728	G	GTACATTTTTTACATACA	INS	2122 genotypes	0000 genotypes	utr3	LOC120064299	protein_coding	uncharacterized LOC120064299, transcript variant X2	XM_039014767.1	exon 17	no
+23	chr19	yes	29561270	A	C	SNV	28/30 reads	0/35 reads	utr5	LOC120064299	protein_coding	uncharacterized LOC120064299, transcript variant X2	XM_039014767.1	exon 1	no
+24	chr23	yes	28520585	TACACTGATTGAGATATC	T	DEL	0.00 genotypes	1222 genotypes	promoter_1kb	LOC120018261	protein_coding	importin subunit alpha-3-like	XM_038961360.1	944 bp upstream	
+24	chr23	yes	28521024	TAC	T	DEL	0.00 genotypes	1222 genotypes	promoter_1kb	LOC120018261	protein_coding	importin subunit alpha-3-like	XM_038961360.1	505 bp upstream	
+24	chr23	yes	28531967	C	CCGT	INS	0000 genotypes	1222 genotypes	utr3	LOC120018261	protein_coding	importin subunit alpha-3-like	XM_038961360.1	exon 17	
+24	chr23	yes	28532780	TAA	T	DEL	0000 genotypes	1222 genotypes	utr3	LOC120018261	protein_coding	importin subunit alpha-3-like	XM_038961360.1	exon 17	
+24	chr23	yes	28538517	T	A	SNV	0/21 reads	28/31 reads	utr3	smc4	protein_coding	structural maintenance of chromosomes 4	XM_038961362.1	exon 23	
+24	chr23	yes	28559042	T	A	SNV	0/27 reads	35/37 reads	promoter_1kb	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961364.1	958 bp upstream	
+24	chr23	yes	28559043	GT	G	DEL	0000 genotypes	1222 genotypes	promoter_1kb	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961364.1	956 bp upstream	
+24	chr23	yes	28559045	A	C	SNV	0/27 reads	35/37 reads	promoter_1kb	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961364.1	955 bp upstream	
+24	chr23	yes	28559051	G	T	SNV	0/27 reads	35/37 reads	promoter_1kb	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961364.1	949 bp upstream	
+24	chr23	yes	28559054	A	C	SNV	0/27 reads	35/37 reads	promoter_1kb	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961364.1	946 bp upstream	
+24	chr23	yes	28559277	T	G	SNV	0/24 reads	35/37 reads	promoter_1kb	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961364.1	723 bp upstream	
+24	chr23	yes	28560023	C	T	SNV	0/23 reads	39/43 reads	utr5	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961364.1	exon 1	yes
+24	chr23	yes	28561158	ATC	A	DEL	0000 genotypes	1222 genotypes	utr5	ift80	protein_coding	intraflagellar transport 80 homolog (Chlamydomonas), transcript variant X2	XM_038961365.1	exon 1	yes
+25	chr8	no	56512011	T	TATTC	INS	00.0 genotypes	.222 genotypes	promoter_1kb	LOC120051977	protein_coding	E3 ubiquitin-protein ligase TRIM39-like	XM_038998854.1	667 bp upstream	
+25	chr8	no	56512615	AC	A	DEL	0000 genotypes	.222 genotypes	promoter_1kb	LOC120051977	protein_coding	E3 ubiquitin-protein ligase TRIM39-like	XM_038998854.1	62 bp upstream	
+26	chr13	yes	23954281	G	C	SNV	0/22 reads	25/27 reads	promoter_1kb	LOC120058352	protein_coding	cyclin-Y-like protein 1, transcript variant X3	XM_039006954.1	777 bp upstream	
+27	chr21	no	15432193	C	CAG	INS	00.0 genotypes	2222 genotypes	utr3	LOC120066131	protein_coding	bromodomain-containing protein 1-like, transcript variant X3	XM_039017272.1	exon 13	yes
+27	chr21	no	15444143	G	A	SNV	3/35 reads	44/44 reads	promoter_1kb	LOC120066131	protein_coding	bromodomain-containing protein 1-like, transcript variant X3	XM_039017272.1	955 bp upstream	
+29	chr3	yes	72794571	T	C	SNV	24/24 reads	0/29 reads	utr3	LOC120037310	protein_coding	rho GTPase-activating protein 27-like, transcript variant X1	XM_038983475.1	exon 18	no
+29	chr3	yes	72799484	TTTAC	T	DEL	22.2 genotypes	000. genotypes	utr3	LOC120037529	protein_coding	cytochrome c oxidase assembly factor 3 homolog, mitochondrial-like	XM_038983568.1	exon 2	
