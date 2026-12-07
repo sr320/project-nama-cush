@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. A third region, chr23 at 28.5 Mb, also holds in the public and wild fish and carries two protein changes new in siscowet, in ift80 and trim59. Across all our near-fixed differences about 28% hold in the public genomes. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Liver methylation differs at few windows in these regions; where it could be tested inside one fish it mostly follows the haplotype, but not at any of the top regions. Public liver RNA-seq shows no clear expression or isoform difference at either.
+    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. A third region, chr23 at 28.5 Mb, also holds in the public and wild fish and carries two protein changes new in siscowet, in ift80 and trim59. Across all our near-fixed differences about 28% hold in the public genomes. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Liver methylation differs at few windows in these regions; where it could be tested inside one fish it mostly follows the haplotype, but not at any of the top regions. Public liver RNA-seq shows no expression difference by haplotype where it can be tested (ptprc, and a gene at chr1 69.5 Mb); IGF1 has too few reads over its differences to test, and the ecotype labels of those RNA-seq fish do not follow the haplotypes.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -523,8 +523,36 @@ phases:
           survive correction for 42 genes. This rules out little. The fish are adults, not
           genotyped, sequenced with 36 bp reads, and one tissue. Allele-specific expression
           in a heterozygote, such as siscowet bc2071 or a lean x siscowet F1, would test the
-          IGF-I haplotypes directly.
+          IGF-I haplotypes directly. The next card genotypes these 24 fish from their own
+          reads and finds that their ecotype labels do not follow the haplotypes, so this
+          comparison says little about haplotype effects.
         evidence: analyses/04-expression/peak_gene_expression.tsv, de_ecotype_all24.tsv.gz; code/04.2-expression-all-fish.R, 03.4-expression-salmon.sh; gannet expression/PRJNA316738/deseq2/
+      - claim: The haplotype at a scan peak changes how much its genes are expressed in liver
+        group: genes
+        verdict: not_supported
+        text: >-
+          The 24 liver RNA-seq fish were aligned to the genome and each was given a
+          haplotype genotype per peak from its own reads over the near-fixed SNVs. The
+          ecotype labels do not follow the haplotypes. At IGF-I 15 of 20 genotyped fish
+          carry only the lean haplotype, four of the eight genotyped siscowet among them,
+          and one fish labelled lean (NPLL44) carries only the siscowet haplotype at
+          IGF-I, ptprc and chr1 69.5 Mb. Inside fish carrying both haplotypes the two
+          alleles are expressed alike where there are reads to tell - ptprc 24 of 53 reads
+          on the siscowet allele in six fish, and the best-covered gene, LOC120047996 at
+          chr1 69.5 Mb, 205 of 385 in seven fish. Between fish, none of 16 genes changes
+          with the number of siscowet-haplotype copies (lowest p 0.10). IGF-I and PARP1
+          binding protein are lower in the two or three fish with only the siscowet
+          haplotype (IGF-I 7.3 against 15.5 counts per million, p = 0.18), too few fish to
+          conclude from. ptprc rises with siscowet copies (p = 0.02) when genotyped from
+          its own reads, one of 17 tests and not backed by the within-fish balance. IGF-I
+          itself cannot be tested inside a fish - its SNVs get about one read per fish.
+          chr38 19.8 Mb has no fish with only the siscowet haplotype and chr23 almost no
+          reads. selenok at chr14 36.1 Mb shows 62% of 1,076 reads on the siscowet allele,
+          but that allele is the reference base, so mapping may favour it, and the peak
+          does not hold in the public genomes. Fish carrying a poorly expressed haplotype
+          yield fewer reads to genotype from, which could hide them. Lamprey parasitism
+          lowers IGF-I several-fold and is in the model.
+        evidence: analyses/04-ase/haplotype.between.tsv, haplotype.within.tsv, haplotype.genotypes.tsv, haplotype.labels.tsv, run.read_counts.tsv.gz; code/04.17-rnaseq-align-peaks.sh, code/04.18-rnaseq-haplotype-expression.py; gannet expression/PRJNA316738/haplotype/
       - claim: Genes in the scan peaks use different isoforms in lean and siscowet liver
         group: genes
         verdict: not_supported
@@ -536,7 +564,8 @@ phases:
           chr1, which is what chance gives in 19 tests. For IGF-I the largest shift is a
           minor transcript at 10 % of reads in lean and 3 % in siscowet, p = 0.45. ptprc has
           one annotated transcript and could not be tested. The test is weak - reads are 36
-          bp single-end, so isoform shares are inferred mostly from coverage.
+          bp single-end, so isoform shares are inferred mostly from coverage. It also
+          compares ecotype labels, which in these fish do not follow the haplotypes.
         evidence: analyses/04-isoforms/peak_isoform_tests.tsv; code/04.5-peak-isoform-test.py
       - claim: Lean and siscowet use different IGF-I isoforms in liver
         group: genes
@@ -860,6 +889,42 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: Liver RNA-seq fish of each ecotype label by the haplotypes they carry, called from their own reads, for peaks with at least 10 fish genotyped.
+      card: The haplotype at a scan peak changes how much its genes are expressed in liver
+      file: analyses/04-ase/haplotype.labels.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: label, label: Labelled}
+        - {key: lean_lean, label: Lean haplotype only, num: true}
+        - {key: both, label: Both, num: true}
+        - {key: siscowet_siscowet, label: Siscowet haplotype only, num: true}
+        - {key: not_genotyped, label: Not genotyped, num: true}
+    - title: Inside fish carrying both haplotypes - reads on the siscowet allele over all reads at the gene's near-fixed SNVs, pooled, against one half.
+      card: The haplotype at a scan peak changes how much its genes are expressed in liver
+      file: analyses/04-ase/haplotype.within.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: gene, label: Gene}
+        - {key: fish_with_both, label: Fish, num: true}
+        - {key: siscowet_allele_reads, label: Siscowet-allele reads, num: true}
+        - {key: reads, label: Reads, num: true}
+        - {key: share, label: Share}
+        - {key: p_against_half, label: p}
+        - {key: per_fish, label: Per fish}
+    - title: Between fish - expression in counts per million by haplotype genotype, and the change per siscowet-haplotype copy with parasitism in the model. The genotype leaves out the gene's own reads.
+      card: The haplotype at a scan peak changes how much its genes are expressed in liver
+      file: analyses/04-ase/haplotype.between.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: gene, label: Gene}
+        - {key: fish_lean_lean, label: Fish lean only, num: true}
+        - {key: fish_both, label: Fish both, num: true}
+        - {key: fish_siscowet_siscowet, label: Fish siscowet only, num: true}
+        - {key: cpm_lean_lean, label: cpm lean only}
+        - {key: cpm_both, label: cpm both}
+        - {key: cpm_siscowet_siscowet, label: cpm siscowet only}
+        - {key: log2_change_per_copy, label: log2 change per copy}
+        - {key: p, label: p}
     - title: Every near-fixed SNV sorted by what the six public genomes carry, outside peaks and in each scan peak. Holds - the siscowet allele's read share is at least 0.5 higher in public siscowet than public leans. Mixed - middling frequency in both.
       card: The near-fixed SNVs of our eight fish separate lean from siscowet in six unrelated genomes
       file: analyses/04-public-genomewide/public_classes.by_peak.tsv
