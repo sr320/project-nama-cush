@@ -1,0 +1,35 @@
+region	confirmed_in_wild	fish_siscowet_hap	fish_lean_hap	fish_both	windows_compared	windows_differing	differing_with_within_fish	same_sign	mean_diff_fish_there	mean_diff_within_there	all_windows_with_both	correlation_all
+chr1 69.5-70.1 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		481	6	0	0			0	nan
+chr38 19.8-20.1 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		282	3	0	0			0	nan
+chr21 15.1-15.3 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2070	bc2069	115	1	0	0			5	nan
+chr10 43.8-43.9 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2070	bc2069	84	0	0	0			6	nan
+chr38 18.9-19.0 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		93	3	0	0			0	nan
+chr19 17.3-17.5 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2069 bc2070	bc2068	85	0	0	0			27	0.21
+chr1 76.7-76.8 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2069 bc2070	bc2068	86	2	0	0			7	nan
+chr18 22.5-22.6 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		66	2	0	0			0	nan
+chr29 36.4-36.6 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		33	1	0	0			0	nan
+chr37 9.8-9.9 Mb	no	bc2071 bc2072 bc2096	bc2041 bc2068 bc2069 bc2070	bc2073	25	1	1	1	0.37	0.55	13	0.60
+chr33 8.3-8.4 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		61	0	0	0			0	nan
+chr18 22.7-22.9 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		99	1	0	0			0	nan
+chr3 81.8-81.9 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2068 bc2069 bc2070	bc2041	19	1	0	0			0	nan
+chr19 41.3-41.4 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2069 bc2070	bc2068	67	1	0	0			5	nan
+chr1 65.8-65.9 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		53	1	0	0			0	nan
+chr41 2.2-2.3 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2070	bc2069	78	12	1	1	0.37	0.32	2	nan
+chr14 36.1-36.2 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2068 bc2069 bc2070	bc2041	24	2	0	0			5	nan
+chr4 40.5-40.6 Mb	no	bc2071 bc2072 bc2096	bc2041 bc2068 bc2070	bc2069 bc2073	37	2	0	0			4	nan
+chr42 6.6-6.7 Mb	no	bc2071 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070	bc2072	39	2	2	2	0.79	0.83	11	0.84
+chr13 32.0-32.1 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2069 bc2070	bc2068	51	0	0	0			0	nan
+chr2 7.0-7.1 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		77	1	0	0			0	nan
+chr29 21.4-21.5 Mb	no	bc2071 bc2072 bc2096	bc2041 bc2068 bc2069 bc2070	bc2073	58	5	2	1	0.37	0.26	19	0.34
+chr19 29.5-29.6 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2069 bc2070	bc2068	59	0	0	0			0	nan
+chr23 28.5-28.6 Mb	yes	bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070	bc2071	72	2	0	0			25	0.29
+chr8 56.5-56.6 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2070		32	2	0	0			0	nan
+chr13 23.9-24.0 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		71	1	0	0			0	nan
+chr21 15.4-15.5 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2070	bc2069	71	2	0	0			11	-0.23
+chr27 30.2-30.3 Mb	no	bc2071 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070	bc2072	25	0	0	0			5	nan
+chr3 72.7-72.8 Mb	yes	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2070	bc2069	89	3	0	0			3	nan
+chr15 12.4-12.5 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		13	1	0	0			0	nan
+chr7 36.9-37.0 Mb	no	bc2071 bc2072 bc2096	bc2041 bc2068 bc2069 bc2070	bc2073	60	0	0	0			26	-0.00
+chr10 23.0-23.1 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2069 bc2070		70	2	0	0			0	nan
+chr25 36.1-36.2 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2069 bc2070	bc2068	28	1	0	0			0	nan
+chr2 29.6-29.7 Mb	no	bc2071 bc2072 bc2073 bc2096	bc2041 bc2068 bc2069 bc2070		9	0	0	0			0	nan

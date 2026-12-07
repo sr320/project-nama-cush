@@ -17,7 +17,7 @@ chr13 23.9-24.0 Mb	1	55	0.101	yes	0 of 55	0 of 1	LOC120058350	0	1	creb1b p=0.895
 chr3 72.7-72.8 Mb	1	54	0.076	yes	0 of 54	0 of 1	LOC120037493	0	2	LOC120037372 p=0.300	not testable	neither
 chr37 9.8-9.9 Mb	1	148	0.032	no	0 of 148	0 of 13	LOC120031600	0 of 3	6	si:dkey-24p1.7 p=0.048	fat, parent test top 34.5%	siscowet
 chr10 23.0-23.1 Mb	1	53	0.004	no	0 of 53	1 of 1	LOC120054257	0	0	no expressed gene	fat, parent test top 20.6%	neither
-chr8 56.5-56.6 Mb	1	55		no	8 of 55	0		0	2	no expressed gene	fat, parent test top 11.0%	neither
+chr8 56.5-56.6 Mb	1	55		not testable	8 of 55	0		0	2	no expressed gene	fat, parent test top 11.0%	neither
 chr13 32.0-32.1 Mb	1	75	-0.001	no	0 of 75	0		0 of 4	6	LOC120058445 p=0.011	weight, parent test top 46.1%	neither
 chr29 21.4-21.5 Mb	0	68	0.064	no	2 of 68	0		0	0	no expressed gene	fat, parent test top 25.4%	neither
 chr4 40.5-40.6 Mb	0	92	0.059	no	0 of 92	0		0 of 1	0	no expressed gene	fat, SNP test top 12.9%	neither
@@ -29,7 +29,7 @@ chr2 29.6-29.7 Mb	0	50	0.006	no	0 of 50	0		0	0	myl6 p=0.096	length, SNP test top
 chr25 36.1-36.2 Mb	0	52	0.004	no	0 of 52	0		0	0	LOC120020312 p=0.262	weight, parent test top 26.8%	neither
 chr33 8.3-8.4 Mb	0	146	0.002	no	0 of 146	0		0	0	no expressed gene	fat, parent test top 70.5%	siscowet
 chr21 15.4-15.5 Mb	0	55	0.002	no	0 of 55	0 of 1	LOC120066131	0	2	LOC120066131 p=0.429	length, parent test top 10.6%	neither
-chr41 2.2-2.3 Mb	0	104		no	2 of 104	0		0	18	no expressed gene	length, SNP test top 4.0%	neither
+chr41 2.2-2.3 Mb	0	104		not testable	2 of 104	0		0	18	no expressed gene	length, SNP test top 4.0%	neither
 chr2 7.0-7.1 Mb	0	71	-0.000	no	0 of 71	0		0	0	LOC120024188 p=0.523	fat, SNP test top 17.7%	neither
 chr7 36.9-37.0 Mb	0	53	-0.000	no	0 of 53	0		0	0	no expressed gene	length, parent test top 6.6%	neither
 chr29 36.4-36.6 Mb	0	153	-0.005	no	0 of 153	0		0	0	LOC120024364 p=0.919	fat, parent test top 9.8%	neither

@@ -12,11 +12,13 @@ counts as alt or ref by its base at the position (other bases are dropped).
 For an indel a read must be aligned from 5 bp before to 5 bp after it; it is
 an alt read if it has an insertion or deletion of exactly that length starting
 within 5 bp of the listed position (an indel in a repeat can be written at
-several positions) and a ref read otherwise.
+several positions) and a ref read otherwise. Indels longer than 50 bp are
+not handled.
 
 Used to check, in the six public genomes, the protein changes and the coding
 indels and splice-region variants found in our eight fish (04.1, 04.4).
 """
+import bisect
 import collections
 import csv
 import re
@@ -30,13 +32,20 @@ samples = [r for r in csv.reader(open(sam_f), delimiter="\t") if r and not r[0].
 by_chrom = collections.defaultdict(list)
 for i, v in enumerate(variants):
     by_chrom[v[0]].append((int(v[1]), v[2], v[3], i))
-regions = [f"{v[0]}:{max(1, int(v[1]) - 10)}-{int(v[1]) + len(v[2]) + 10}" for v in variants]
+for c in by_chrom:
+    by_chrom[c].sort()
+starts = {c: [v[0] for v in vs] for c, vs in by_chrom.items()}
+bed = out + ".regions.bed"                               # samtools reads the regions from a file, so any number will do
+with open(bed, "w") as b:
+    for c, vs in by_chrom.items():
+        for pos, r, a, i in vs:
+            b.write(f"{c}\t{max(0, pos - 11)}\t{pos + len(r) + 10}\n")
 
 with open(out, "w") as o:
     o.write("chrom\tpos\tref\talt\tlabel\tsample\tgroup\talt_reads\tref_reads\n")
     for sample, group, bam in samples:
         alt, ref = collections.defaultdict(set), collections.defaultdict(set)
-        p = subprocess.run([samtools, "view", "-F", "0x904", "-q", "20", "-M", bam] + regions, stdout=subprocess.PIPE, universal_newlines=True)
+        p = subprocess.run([samtools, "view", "-F", "0x904", "-q", "20", "-M", "-L", bed, bam], stdout=subprocess.PIPE, universal_newlines=True)
         for line in p.stdout.splitlines():
             f = line.split("\t", 10)
             vs = by_chrom.get(f[2])
@@ -55,7 +64,8 @@ with open(out, "w") as o:
                 elif c == "S":
                     qp += n
             end = rp - 1
-            for pos, r, a, i in vs:
+            lo = bisect.bisect_left(starts[f[2]], start - 60)
+            for pos, r, a, i in vs[lo:bisect.bisect_right(starts[f[2]], end + 10)]:
                 if len(r) == 1 and len(a) == 1:
                     for bs, be, bq in blocks:
                         if bs <= pos <= be:

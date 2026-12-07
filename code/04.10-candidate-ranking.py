@@ -7,7 +7,8 @@ Reads the per-peak result tables already in analyses/ and counts, for each of
 the 34 peaks of the SNV scan, how many of six independent lines of evidence
 it has:
 
-  wild      Fst in 165 wild fish (RAD-seq) above 95 % of random windows (03.14)
+  wild      Fst in 165 wild fish (RAD-seq) above 95 % of random windows (03.14);
+            "not testable" where the RAD data has no SNP in the peak
   public    at least 10 % of its near-fixed SNVs are also near-fixed in the six
             public genomes taken alone, 3 lean v 3 siscowet (03-wgs-replication)
   protein   a near-fixed SNV changes an amino acid (04.1)
@@ -61,6 +62,7 @@ for k, e in eff.items():
     name = f"{e['chromosome']} {int(e['start']) / 1e6:.1f}-{int(e['end']) / 1e6:.1f} Mb"
     nf = int(e["near_fixed"])
     wild = e["confirmed_in_wild"] == "yes"
+    no_rad = k in rad and rad[k]["snps"] in ("", "0")       # no RAD SNP in the peak: the wild fish cannot say
     npub = int(pub[k]["near_fixed_public_3v3"]) if k in pub else 0
     public = npub >= 0.1 * nf
     protein = int(e["missense"]) + int(e["nonsense"])
@@ -81,7 +83,7 @@ for k, e in eff.items():
     al, asx = int(o.get("arctic_charr_with_lean", 0)), int(o.get("arctic_charr_with_siscowet", 0))
     charr = "lean" if al >= 15 and al >= 3 * asx else "siscowet" if asx >= 15 and asx >= 3 * al else "neither"
     lines = [wild, public, hold[(k, 'protein')] > 0, hold[(k, 'coding')] > 0, bool(ex and ex[0] < 0.05), bool(best and best[0] <= 0.01)]
-    rows.append(dict(region=name, lines=sum(lines), near_fixed=nf, fst_wild=e["fst_wild"], wild="yes" if wild else "no",
+    rows.append(dict(region=name, lines=sum(lines), near_fixed=nf, fst_wild=e["fst_wild"], wild="yes" if wild else "not testable" if no_rad else "no",
                      public_genomes=f"{npub} of {nf}", protein_changes=f"{hold[(k, 'protein')]} of {protein}" if protein else "0", genes_with_protein_change=e["genes_with_protein_change"],
                      coding_indel_or_splice=f"{hold[(k, 'coding')]} of {cod}" if cod else "0", utr_or_promoter=reg,
                      expression=f"{ex[1]} p={ex[0]:.3f}" if ex else "no expressed gene",
