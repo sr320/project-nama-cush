@@ -1,0 +1,14 @@
+region	gene	product	mean_count	log2fc	pvalue	log2fc_nonparasitized	log2fc_parasitized	missense	noncoding
+chr19 29.5-29.6 Mb	LOC120064298	RCC1 and BTB domain-containing protein 1-like	231	-0.53	0.002	-0.3	-0.759	0	4
+chr19 17.3-17.5 Mb	LOC120064203	SPRY domain-containing protein 7-like	9.9	-1.34	0.003	-0.747	-1.91	0	56
+chr38 19.8-20.1 Mb	LOC120032186	pendrin-like	36.5	-1.51	0.018	nan	-1.39	0	62
+chr10 43.8-43.9 Mb	ptprc	protein tyrosine phosphatase receptor type C	66	0.48	0.028	0.327	0.632	17	121
+chr38 19.8-20.1 Mb	LOC120032009	rab GDP dissociation inhibitor beta-like	341	-0.24	0.077	-0.155	-0.324	0	12
+chr38 19.8-20.1 Mb	LOC120032188	protein ADM2-like	359	-0.59	0.143	-0.459	-0.698	0	27
+chr38 19.8-20.1 Mb	LOC120031769	serine/threonine-protein phosphatase 6 regulatory subunit 2-like	197	-0.33	0.173	-0.267	-0.384	0	2
+chr19 41.3-41.4 Mb	zgc:136439	uncharacterized protein LOC678627 homolog	38.8	-0.44	0.175	-0.114	-0.814	0	0
+chr19 41.3-41.4 Mb	osgepl1	O-sialoglycoprotein endopeptidase-like 1	28.9	-0.31	0.273	0.0534	-0.696	0	0
+chr19 41.3-41.4 Mb	asnsd1	asparagine synthetase domain containing 1	41.9	-0.2	0.289	-0.0911	-0.31	0	0
+chr1 76.7-76.8 Mb	LOC120049221	transcription factor SOX-6-like	87.5	0.16	0.334	0.041	0.269	1	160
+chr19 41.3-41.4 Mb	ormdl1	ORMDL sphingolipid biosynthesis regulator 1	60.6	0.19	0.499	0.328	0.0452	0	5
+chr38 18.9-19.0 Mb	LOC120031740	insulin-like growth factor I	160	-0.18	0.578	-0.212	-0.169	0	70

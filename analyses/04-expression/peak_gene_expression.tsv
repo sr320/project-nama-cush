@@ -1,0 +1,61 @@
+peak	chromosome	start	end	confirmed_in_wild	gene	product	mean_count	log2fc_siscowet_v_lean_all24	pvalue_all24	log2fc_nonparasitized	log2fc_parasitized	missense_snvs	noncoding_snvs_in_or_near_gene
+1	chr1	69500000	70100000	yes	LOC120047954	ubiquitin carboxyl-terminal hydrolase CYLD-like	54.1	0.08	0.727	0.0236	0.138	0	59
+1	chr1	69500000	70100000	yes	LOC120047996	uncharacterized LOC120047996	1.19e+03	-0.27	0.346	-0.356	-0.205	2	52
+1	chr1	69500000	70100000	yes	LOC120048030	bromodomain-containing protein 7-like	29.4	-0.09	0.692	0.00931	-0.198	0	17
+1	chr1	69500000	70100000	yes	LOC120048037	adenylate cyclase type 2-like	4.9	-0.42	0.339	-0.184	-0.632	1	32
+1	chr1	69500000	70100000	yes	LOC120048045	terminal nucleotidyltransferase 4B-like	19.3	-0.51	0.323	-0.291	-0.67	0	47
+1	chr1	69500000	70100000	yes	LOC120056559	HEAT repeat-containing protein 3-like	65.4	0.1	0.748	0.0701	0.124	2	4
+1	chr1	69500000	70100000	yes	LOC120056567	nuclear envelope phosphatase-regulatory subunit 1	72.2	0.3	0.344	0.519	0.0834	0	1
+1	chr1	69500000	70100000	yes	LOC120056583	arylamine N-acetyltransferase, pineal gland isozyme NAT-10-like	16.2	-0.46	0.321	-1.24	nan	0	1
+1	chr1	69500000	70100000	yes	LOC120056609	glucose-6-phosphate isomerase-like	75.8	0.3	0.487	-0.365	0.935	0	13
+2	chr38	19800000	20100000	yes	LOC120031768	myotubularin-related protein 5-like	85.7	-0.18	0.407	-0.114	-0.228	1	117
+2	chr38	19800000	20100000	yes	LOC120031769	serine/threonine-protein phosphatase 6 regulatory subunit 2-like	197	-0.33	0.173	-0.267	-0.384	0	2
+2	chr38	19800000	20100000	yes	LOC120031949	E3 ubiquitin-protein ligase Hakai-like	29.4	0.02	0.956	0.0338	0.0378	0	1
+2	chr38	19800000	20100000	yes	LOC120031982	transcription termination factor 1-like	59.8	-0.26	0.381	0.0348	-0.524	0	2
+2	chr38	19800000	20100000	yes	LOC120032009	rab GDP dissociation inhibitor beta-like	341	-0.24	0.0772	-0.155	-0.324	0	12
+2	chr38	19800000	20100000	yes	LOC120032123	ankyrin repeat domain-containing protein 16-like	20.8	0.06	0.867	0.263	-0.166	1	10
+2	chr38	19800000	20100000	yes	LOC120032186	pendrin-like	36.5	-1.51	0.0185	nan	-1.39	0	62
+2	chr38	19800000	20100000	yes	LOC120032188	protein ADM2-like	359	-0.59	0.143	-0.459	-0.698	0	27
+2	chr38	19800000	20100000	yes	LOC120032276	ankyrin repeat and SOCS box protein 13-like	39.7	-0.07	0.65	-0.166	-0.0167	0	0
+4	chr10	43800000	43900000	yes	dda1	DET1 and DDB1 associated 1	36	-0.06	0.776	0.0766	-0.182	0	24
+4	chr10	43800000	43900000	yes	ptprc	protein tyrosine phosphatase receptor type C	66	0.48	0.0278	0.327	0.632	17	121
+5	chr38	18900000	19000000	yes	LOC120031740	insulin-like growth factor I	160	-0.18	0.578	-0.212	-0.169	0	70
+5	chr38	18900000	19000000	yes	LOC120032198	PARP1 binding protein	108	-0.35	0.369	-0.0666	-0.671	0	57
+5	chr38	18900000	19000000	yes	LOC120032217	WASH complex subunit 3-like	39.3	-0.05	0.757	-0.166	0.0438	0	36
+6	chr19	17300000	17500000	yes	LOC120064203	SPRY domain-containing protein 7-like	9.9	-1.34	0.00259	-0.747	-1.91	0	56
+7	chr1	76700000	76800000	yes	LOC120049221	transcription factor SOX-6-like	87.5	0.16	0.334	0.041	0.269	1	160
+9	chr29	36400000	36600000	no	LOC120024364	feline leukemia virus subgroup C receptor-related protein 2-like	10.4	-0.05	0.919	-0.553	0.41	0	1
+10	chr37	9800000	9900000	no	si:dkey-24p1.7	uncharacterized si:dkey-24p1.7	7	0.66	0.0484	nan	0.702	0	2
+12	chr18	22700000	22900000	yes	dhx37	DEAH (Asp-Glu-Ala-His) box polypeptide 37	54.9	-0.08	0.76	0.0137	-0.161	0	0
+13	chr3	81800000	81900000	yes	LOC120040875	uncharacterized LOC120040875	195	0.01	0.987	-0.136	0.148	0	8
+14	chr19	41300000	41400000	yes	asnsd1	asparagine synthetase domain containing 1	41.9	-0.2	0.289	-0.0911	-0.31	0	0
+14	chr19	41300000	41400000	yes	ormdl1	ORMDL sphingolipid biosynthesis regulator 1	60.6	0.19	0.499	0.328	0.0452	0	5
+14	chr19	41300000	41400000	yes	osgepl1	O-sialoglycoprotein endopeptidase-like 1	28.9	-0.31	0.273	0.0534	-0.696	0	0
+14	chr19	41300000	41400000	yes	pms1	PMS1 homolog 1, mismatch repair system component	16.6	-0.27	0.479	-0.447	-0.0995	0	111
+14	chr19	41300000	41400000	yes	zgc:136439	uncharacterized protein LOC678627 homolog	38.8	-0.44	0.175	-0.114	-0.814	0	0
+15	chr1	65800000	65900000	yes	LOC120047664	kinesin-like protein kif7	14.1	0.15	0.669	-0.0288	0.375	1	2
+17	chr14	36100000	36200000	no	LOC120059457	semaphorin-3B-like	14.7	0.08	0.702	-0.0936	0.214	0	0
+17	chr14	36100000	36200000	no	selenok	selenoprotein K	2.98e+03	0.13	0.749	0.131	0.112	0	32
+19	chr42	6600000	6700000	no	vps37c	VPS37C subunit of ESCRT-I	73.5	0.2	0.0852	0.105	0.282	0	0
+20	chr13	32000000	32100000	no	LOC120057964	lysophosphatidic acid phosphatase type 6-like	10.1	0.52	0.0853	0.925	0.191	0	21
+20	chr13	32000000	32100000	no	LOC120058445	B-cell CLL/lymphoma 9 protein-like	83.1	0.62	0.0111	0.449	0.799	0	4
+21	chr2	7000000	7100000	no	LOC120024188	adenosine receptor A1-like	19.1	-0.2	0.523	-1.04	0.486	0	6
+21	chr2	7000000	7100000	no	LOC120058338	bcl-2-like protein 2	460	0.16	0.662	0.205	0.103	0	0
+23	chr19	29500000	29600000	yes	LOC120064298	RCC1 and BTB domain-containing protein 1-like	231	-0.53	0.00163	-0.3	-0.759	0	4
+23	chr19	29500000	29600000	yes	LOC120064299	uncharacterized LOC120064299	4.6	0.07	0.93	-0.0665	0.236	2	11
+24	chr23	28500000	28600000	yes	LOC120018261	importin subunit alpha-3-like	274	0	0.989	0.036	-0.0331	0	3
+24	chr23	28500000	28600000	yes	ift80	intraflagellar transport 80 homolog (Chlamydomonas)	27	0.1	0.674	-0.127	0.32	1	36
+26	chr13	23900000	24000000	yes	creb1b	cAMP responsive element binding protein 1b	24.6	-0.04	0.895	-0.387	0.311	0	5
+27	chr21	15400000	15500000	no	LOC120066131	bromodomain-containing protein 1-like	20.2	-0.16	0.429	0.0245	-0.3	1	4
+28	chr27	30200000	30300000	no	LOC120022097	retinoic acid receptor RXR-beta-A	102	-0.01	0.94	-0.0348	0.0029	0	0
+28	chr27	30200000	30300000	no	LOC120022272	E3 ubiquitin-protein ligase RING2-A-like	29.8	-0.08	0.758	-0.14	-0.0076	0	0
+28	chr27	30200000	30300000	no	LOC120022635	collagen alpha-1(V) chain-like	53.4	-0.15	0.606	0.023	-0.287	0	8
+28	chr27	30200000	30300000	no	slc39a7	solute carrier family 39 member 7	1.57e+03	-0.04	0.906	-0.066	-0.0363	0	0
+29	chr3	72700000	72800000	yes	LOC120037310	rho GTPase-activating protein 27-like	13.5	0.09	0.719	0.306	-0.152	0	9
+29	chr3	72700000	72800000	yes	LOC120037372	SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily E member 1-like	109	0.16	0.3	0.278	0.0502	0	0
+29	chr3	72700000	72800000	yes	LOC120037529	cytochrome c oxidase assembly factor 3 homolog, mitochondrial-like	52.5	-0.13	0.579	-0.147	-0.128	0	5
+29	chr3	72700000	72800000	yes	rpl23	ribosomal protein L23	1.38e+04	0.14	0.71	0.499	-0.237	0	4
+33	chr25	36100000	36200000	no	LOC120020312	GTP-binding protein Rheb-like	6.8	0.5	0.262	0.642	nan	0	0
+34	chr2	29600000	29700000	no	myl6	myosin, light chain 6, alkali, smooth muscle and non-muscle	450	-0.34	0.0963	-0.131	-0.561	0	0
+34	chr2	29600000	29700000	no	smarcc2	SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily c, member 2	41.6	-0.18	0.369	-0.226	-0.137	0	0
+34	chr2	29600000	29700000	no	tsfm	Ts translation elongation factor, mitochondrial	200	0.29	0.362	0.459	0.0969	0	0

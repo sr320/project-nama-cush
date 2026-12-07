@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat or weight, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged; at ptprc they
-    change it at 17 places.
+    change it at 17 places. Public liver RNA-seq shows no clear expression difference at either.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -139,6 +139,25 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: Genes in the confirmed peaks are expressed differently in liver
+        verdict: not_supported
+        text: >-
+          The public liver RNA-seq set PRJNA316738 was re-run with all 24 fish, 12 lean v 12
+          siscowet with lamprey parasitism as a covariate, twice the fish of the earlier 6 v
+          6 comparison. Of 21,237 genes none differs after correction and 4.3 % have p <
+          0.05, fewer than chance gives, so the dataset shows no ecotype signal anywhere. Of
+          the 42 liver-expressed genes in the 15 confirmed peaks, four have p < 0.05 where
+          two are expected, and as a group they rank like the rest of the genome. IGF-I is
+          unchanged (log2 fold change -0.18, p = 0.58), the same in both halves of the
+          design, so its 70 non-coding SNVs do not show as a liver difference here. The
+          nominal hits are an RCC1 and BTB domain protein 1-like gene at chr19 29.5 Mb, SPRY
+          domain protein 7-like at chr19 17.3 Mb, pendrin-like at chr38 19.8 Mb and ptprc;
+          each goes the same way in parasitized and non-parasitized fish, but none would
+          survive correction for 42 genes. This rules out little. The fish are adults, not
+          genotyped, sequenced with 36 bp reads, and one tissue. Allele-specific expression
+          in a heterozygote, such as siscowet bc2071 or a lean x siscowet F1, would test the
+          IGF-I haplotypes directly.
+        evidence: analyses/04-expression/peak_gene_expression.tsv, de_ecotype_all24.tsv.gz; code/04.2-expression-all-fish.R, 03.4-expression-salmon.sh; gannet expression/PRJNA316738/deseq2/
       - claim: The confirmed peaks change proteins
         verdict: partly
         text: >-
@@ -513,6 +532,19 @@ phases:
         - {key: siscowet_trio_together, label: Siscowet sibs together}
         - {key: lean_full_sibs_together, label: Lean full sibs together}
         - {key: lean_half_sibs_together, label: Lean half sibs together}
+    - title: Liver expression of genes in the confirmed peaks, 12 lean v 12 siscowet (PRJNA316738). The ten lowest p-values, then IGF-I and other named candidates. None survives correction.
+      file: analyses/04-expression/confirmed_peak_genes_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: gene, label: Gene}
+        - {key: product, label: Product}
+        - {key: mean_count, label: Mean count, num: true}
+        - {key: log2fc, label: log2 fold change siscowet v lean}
+        - {key: pvalue, label: p}
+        - {key: log2fc_nonparasitized, label: Non-parasitized only}
+        - {key: log2fc_parasitized, label: Parasitized only}
+        - {key: missense, label: Missense SNVs, num: true}
+        - {key: noncoding, label: Non-coding SNVs in or near, num: true}
     - title: Genes with a protein change among the near-fixed SNVs, in peaks confirmed in wild fish. Changes are written lean to siscowet, by residue.
       file: analyses/04-variant-effects/protein_changes_display.tsv
       columns:
