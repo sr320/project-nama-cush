@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat or weight, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement, and what differs at the gene is in its 3'UTR and in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places. Public liver RNA-seq shows no clear expression or isoform difference at either.
+    rearrangement, and what differs at the gene is two intronic deletions and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places. Public liver RNA-seq shows no clear expression or isoform difference at either.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -139,6 +139,25 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: Two deletions in IGF-I introns track ecotype as tightly as the SNVs
+        verdict: supported
+        text: >-
+          The siscowet assembly lacks 2,666 bp of IGF-I intron 2 (from 18,961,928, about
+          1.2 kb from exon 3) and 314 bp of another intron (from 18,956,919). Counting reads
+          at the breakpoints, all four lean are homozygous for the reference and all four
+          siscowet homozygous for both deletions, with no read on the wrong side - 0 of 24.5
+          and 30 of 30 fragments for the larger, 0 of 28.5 and 33 of 33 for the smaller.
+          Sniffles had typed the larger one at intermediate frequency, so it under-reported
+          again. In the six public genomes the three lean have neither deletion, siscowet
+          LS05 and LS09 are homozygous (LS09 on one read for the larger), and siscowet LS08
+          is heterozygous for both and for all seven IGF-I 3'UTR SNVs. The deletions are
+          part of the same haplotype as the SNVs. They cannot be called in the RAD set - no
+          tag falls inside either. RAD SNPs 41 to 61 kb away that match the deletions in our
+          eight fish are at 1 to 3.5 % in wild lean and 55 to 62 % in wild siscowet, so the
+          haplotype is probably not fixed in wild siscowet. The larger deletion removes
+          sequence that short reads cannot place, so it is likely a repeat. Nothing here
+          shows either deletion affects the gene.
+        evidence: analyses/04-igf1-deletions/hifi.genotypes.tsv, wgs.genotypes.tsv; popgen/rad.snps.tsv in the klone phase3 directory; code/04.6-igf1-deletion-genotype.py
       - claim: Fixed differences in the confirmed peaks break a splice site or shift a reading frame
         verdict: partly
         text: >-
@@ -187,11 +206,12 @@ phases:
           covers 18.45 to 20.39 Mb, each in one orientation and in reference order, so
           there is no inversion across IGF-I or the 19.8 to 20.1 Mb peak. Of 668 Sniffles
           calls in 17 to 22 Mb typed in enough fish, five differ strongly between ecotypes,
-          all 55 to 153 bp, at 19.60, 19.67, 20.30, 21.92 and 21.98 Mb; none is at IGF-I,
-          and none is at the chr10 ptprc peak. The siscowet contig's alignment breaks about
+          all 55 to 153 bp, at 19.60, 19.67, 20.30, 21.92 and 21.98 Mb; none is at the chr10
+          ptprc peak. Sniffles missed two deletions in IGF-I introns, of 2,666 and 314 bp,
+          that read counts show are fixed between our lean and siscowet (card above). The siscowet contig's alignment breaks about
           a dozen times between 18.9 and 20.0 Mb where the lean contig aligns in long
           pieces, which fits a diverged haplotype with many small differences. The region
-          differs by sequence, not by rearrangement.
+          differs by sequence and by indels of up to a few kb, not by rearrangement.
         evidence: analyses/04-followup/C_lean_vs_chr38.paf.gz, C_siscowet_vs_chr38.paf.gz, C_siscowet_vs_lean_contigs.paf.gz, C_sniffles_regions.tsv; code/04.3-followup-raven.sh
       - claim: Lean and siscowet use different IGF-I isoforms in liver
         verdict: not_supported
@@ -547,6 +567,16 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: Read counts for the two IGF-I intronic deletions in our eight fish and the six public genomes. A long read crosses both breakpoints and a short read one, so reference fragments are the mean over the two breakpoints.
+      file: analyses/04-igf1-deletions/genotypes_display.tsv
+      columns:
+        - {key: deletion, label: Deletion}
+        - {key: fish, label: Fish}
+        - {key: ecotype, label: Ecotype}
+        - {key: data, label: Data}
+        - {key: deletion_fragments, label: Deletion fragments, num: true}
+        - {key: reference_fragments, label: Reference fragments, num: true}
+        - {key: genotype, label: Genotype}
     - title: Splice-region, UTR, promoter and coding-indel differences by gene, in peaks confirmed in wild fish. Counts of near-fixed SNVs and ecotype-separating indels; no canonical splice site is hit.
       file: analyses/04-splice-utr/confirmed_genes_display.tsv
       columns:

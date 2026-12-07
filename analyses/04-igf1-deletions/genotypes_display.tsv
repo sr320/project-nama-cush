@@ -1,0 +1,29 @@
+deletion	fish	ecotype	data	deletion_fragments	reference_fragments	genotype
+2,666 bp, intron 2 (18,961,928)	bc2041	lean	our HiFi	0	11	ref/ref
+2,666 bp, intron 2 (18,961,928)	bc2068	lean	our HiFi	0	5	ref/ref
+2,666 bp, intron 2 (18,961,928)	bc2069	lean	our HiFi	0	4.5	ref/ref
+2,666 bp, intron 2 (18,961,928)	bc2070	lean	our HiFi	0	4	ref/ref
+2,666 bp, intron 2 (18,961,928)	bc2071	siscowet	our HiFi	5	0	del/del
+2,666 bp, intron 2 (18,961,928)	bc2072	siscowet	our HiFi	4	0	del/del
+2,666 bp, intron 2 (18,961,928)	bc2073	siscowet	our HiFi	10	0	del/del
+2,666 bp, intron 2 (18,961,928)	bc2096	siscowet	our HiFi	11	0	del/del
+314 bp (18,956,919)	bc2041	lean	our HiFi	0	7.5	ref/ref
+314 bp (18,956,919)	bc2068	lean	our HiFi	0	3	ref/ref
+314 bp (18,956,919)	bc2069	lean	our HiFi	0	6	ref/ref
+314 bp (18,956,919)	bc2070	lean	our HiFi	0	12	ref/ref
+314 bp (18,956,919)	bc2071	siscowet	our HiFi	7	0	del/del
+314 bp (18,956,919)	bc2072	siscowet	our HiFi	6	0	del/del
+314 bp (18,956,919)	bc2073	siscowet	our HiFi	8	0	del/del
+314 bp (18,956,919)	bc2096	siscowet	our HiFi	12	0	del/del
+2,666 bp, intron 2 (18,961,928)	SRR28458806 (LS09)	siscowet	public short-read genome	1	0	too few reads
+2,666 bp, intron 2 (18,961,928)	SRR28458807 (LS08)	siscowet	public short-read genome	1	3.5	ref/del
+2,666 bp, intron 2 (18,961,928)	SRR28458808 (LS05)	siscowet	public short-read genome	7	0	del/del
+2,666 bp, intron 2 (18,961,928)	SRR28458809 (LS07)	lean	public short-read genome	0	7	ref/ref
+2,666 bp, intron 2 (18,961,928)	SRR28458810 (LS02)	lean	public short-read genome	0	6.5	ref/ref
+2,666 bp, intron 2 (18,961,928)	SRR28458811 (LS01)	lean	public short-read genome	0	10	ref/ref
+314 bp (18,956,919)	SRR28458806 (LS09)	siscowet	public short-read genome	14	0	del/del
+314 bp (18,956,919)	SRR28458807 (LS08)	siscowet	public short-read genome	2	4.5	ref/del
+314 bp (18,956,919)	SRR28458808 (LS05)	siscowet	public short-read genome	11	0	del/del
+314 bp (18,956,919)	SRR28458809 (LS07)	lean	public short-read genome	0	7.5	ref/ref
+314 bp (18,956,919)	SRR28458810 (LS02)	lean	public short-read genome	0	8.5	ref/ref
+314 bp (18,956,919)	SRR28458811 (LS01)	lean	public short-read genome	0	11	ref/ref

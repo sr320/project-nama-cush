@@ -1,0 +1,17 @@
+site	sample	group	deletion_fragments	reference_fragments	deletion_share	depth_inside	depth_flanks	depth_ratio	genotype
+IGF1_intron2_del2666	bc2041	lean	0	11	0.00	10.1	9.7	1.04	ref/ref
+IGF1_intron2_del2666	bc2068	lean	0	5	0.00	4.9	4.3	1.13	ref/ref
+IGF1_intron2_del2666	bc2069	lean	0	4.5	0.00	4.0	4.7	0.86	ref/ref
+IGF1_intron2_del2666	bc2070	lean	0	4	0.00	2.9	4.6	0.63	ref/ref
+IGF1_intron2_del2666	bc2071	siscowet	5	0	1.00	0.0	3.5	0.00	del/del
+IGF1_intron2_del2666	bc2072	siscowet	4	0	1.00	0.0	2.9	0.00	del/del
+IGF1_intron2_del2666	bc2073	siscowet	10	0	1.00	0.0	6.9	0.00	del/del
+IGF1_intron2_del2666	bc2096	siscowet	11	0	1.00	0.0	8.7	0.00	del/del
+IGF1_intron_del314	bc2041	lean	0	7.5	0.00	8.0	7.5	1.07	ref/ref
+IGF1_intron_del314	bc2068	lean	0	3	0.00	3.0	3.4	0.89	ref/ref
+IGF1_intron_del314	bc2069	lean	0	6	0.00	6.0	5.5	1.09	ref/ref
+IGF1_intron_del314	bc2070	lean	0	12	0.00	11.8	10.7	1.10	ref/ref
+IGF1_intron_del314	bc2071	siscowet	7	0	1.00	0.0	6.9	0.00	del/del
+IGF1_intron_del314	bc2072	siscowet	6	0	1.00	0.0	5.9	0.00	del/del
+IGF1_intron_del314	bc2073	siscowet	8	0	1.00	0.0	8.2	0.00	del/del
+IGF1_intron_del314	bc2096	siscowet	12	0	1.00	0.0	12.4	0.00	del/del
