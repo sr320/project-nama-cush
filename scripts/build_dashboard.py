@@ -131,7 +131,7 @@ def watch(cfg):
 def findings():
     path = REPO / "data" / "findings.yaml"
     if not path.exists():
-        return {"phases": [], "panel": None, "answer": None}
+        return {"phases": [], "panel": None, "answer": None, "key_results": None}
     f = yaml.safe_load(path.read_text())
     answer = f.get("answer")
     if answer:
@@ -153,6 +153,7 @@ def findings():
                                      if (st["site"], x) in by else None for x in samples]}
                           for st in panel["sites"]]}
     phases = f.get("phases", [])
+    key = f.get("key_results")
     for ph in phases:
         # optional per-phase tables: [{title, file, columns: [{key, label, num}]}]
         # (a single `table` is accepted too)
@@ -175,7 +176,13 @@ def findings():
             if keys and f.get("group") not in keys:
                 sys.exit(f"findings.yaml: card '{f['claim']}' has no group from the phase's groups list")
         ph["tables"] = [t for t in tables if not t.get("card")]
-    return {"phases": phases, "panel": panel, "answer": answer}
+    # the key-results strip: every item must name a card that exists
+    if key:
+        claims = {c["claim"] for ph in phases for c in ph.get("findings", [])}
+        for it in key.get("items", []):
+            if it.get("card") not in claims:
+                sys.exit(f"findings.yaml: key result '{it['region']}' names a card that does not exist: {it.get('card')}")
+    return {"phases": phases, "panel": panel, "answer": answer, "key_results": key}
 
 
 def main():

@@ -17,6 +17,46 @@ answer:
     fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
     rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. A third region, chr23 at 28.5 Mb, also holds in the public and wild fish and carries two protein changes new in siscowet, in ift80 and trim59. Across all our near-fixed differences about 28% hold in the public genomes. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Liver methylation differs at few windows in these regions; where it could be tested inside one fish it mostly follows the haplotype, but not at any of the top regions. Public liver RNA-seq shows no expression difference by haplotype where it can be tested (ptprc, and a gene at chr1 69.5 Mb); IGF1 has too few reads over its differences to test, and the ecotype labels of those RNA-seq fish do not follow the haplotypes.
+# key_results: the strip at the top of Results - the few regions that hold up, each with the same
+# four questions. state: yes | no | partly | unknown. card: the claim of the card that opens when
+# the region is clicked (word for word). Revise with the answer above.
+key_results:
+  intro: >-
+    Four regions separate lean from siscowet in our eight fish, in six unrelated public genomes
+    and in wild Lake Superior fish. None has yet been shown to change fat, growth or depth.
+  items:
+    - region: chr38 18.9-19.0 Mb
+      name: IGF-I
+      card: Two deletions in IGF-I introns track ecotype as tightly as the SNVs
+      rows:
+        - {q: Holds in other fish, state: "yes", text: "244 of 245 SNVs hold in the public genomes. In wild fish the siscowet allele is at 1 to 4% in lean and 55 to 62% in siscowet."}
+        - {q: Changes a protein, state: "no", text: "No protein change. Two intronic indels and eight differences in the 3'UTR."}
+        - {q: Changes expression or methylation, state: unknown, text: "Too few RNA reads to test. One 2 kb stretch past the 3' end is less methylated on the siscowet haplotype."}
+        - {q: Affects fat or growth, state: "no", text: "27 marker SNPs show no effect on fat, weight or length among siblings."}
+    - region: chr38 19.8-20.1 Mb
+      name: MTMR5-like, ANKRD16-like, pendrin-like
+      card: chr38 19.8 to 20.1 Mb, beside IGF-I, carries protein changes that separate the ecotypes
+      rows:
+        - {q: Holds in other fish, state: "yes", text: "295 of 312 SNVs hold in the public genomes. Confirmed in wild fish (Fst 0.17)."}
+        - {q: Changes a protein, state: "yes", text: "V164A in myotubularin-related protein 5-like, new in siscowet, and S295G in ankyrin repeat domain 16-like. Both hold in the public genomes."}
+        - {q: Changes expression or methylation, state: unknown, text: "No RNA-seq fish carries only the siscowet haplotype. Three windows differ in methylation, untested inside a fish."}
+        - {q: Affects fat or growth, state: unknown, text: "No cross SNP marks the haplotype. The parent test, on five parents, puts fat in the top 3% of the genome."}
+    - region: chr10 43.8-43.9 Mb
+      name: ptprc (CD45)
+      card: The protein and coding differences in our fish also separate lean from siscowet in unrelated fish
+      rows:
+        - {q: Holds in other fish, state: "yes", text: "213 of 245 SNVs hold in the public genomes. The strongest region in wild fish (Fst 0.45)."}
+        - {q: Changes a protein, state: "yes", text: "Six changes hold in the public genomes, none in the phosphatase domains. Eleven more mark only our hatchery leans."}
+        - {q: Changes expression or methylation, state: "no", text: "The two alleles are expressed alike inside six fish. No methylation window differs."}
+        - {q: Affects fat or growth, state: "no", text: "Seven markers lean toward less fat and smaller fish per siscowet allele, no more than random windows do."}
+    - region: chr23 28.5-28.6 Mb
+      name: ift80, trim59
+      card: chr23 28.5 to 28.6 Mb carries protein changes that separate the ecotypes
+      rows:
+        - {q: Holds in other fish, state: "yes", text: "64 of 64 SNVs hold in the public genomes. In wild fish the siscowet allele is at 5% in lean and 44% in siscowet."}
+        - {q: Changes a protein, state: "yes", text: "V243M in ift80 and T387I in trim59, both new in siscowet and both holding in the public genomes."}
+        - {q: Changes expression or methylation, state: unknown, text: "Almost no RNA reads over its SNVs. Two windows in ift80 are less methylated on the siscowet haplotype."}
+        - {q: Affects fat or growth, state: "no", text: "No effect on fat. A lean toward shorter fish that does not pass the number of tests."}
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"

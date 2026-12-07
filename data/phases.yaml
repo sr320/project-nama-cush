@@ -12,7 +12,7 @@ phases:
   - id: "2"
     title: Variants and methylation
     status: in_progress
-    note: Started 2026-12-05 on both primary references (SaNama_1.0 and the pre-purge siscowet assembly). Done on both - structural variants (Sniffles2), per-fish DeepVariant genotypes, the SNV ecotype scan and CpG methylation in 1 kb windows; all are on gannet and in Results. Parentage (2026-12-06) showed three of the four siscowet are full sibs, so both scans were re-tested in fish that share no parent - an SNV difference between ecotypes remains, smaller than the scans suggested, and the methylation differences follow family. Variant effects, splice sites, UTRs and indels are annotated in the scan peaks. Still to do - phasing and the cis test beyond chr38, and DMRs.
+    note: Started 2026-12-05 on both primary references (SaNama_1.0 and the pre-purge siscowet assembly). Done on both - structural variants (Sniffles2), per-fish DeepVariant genotypes, the SNV ecotype scan and CpG methylation in 1 kb windows; all are on gannet and in Results. Parentage (2026-12-06) showed three of the four siscowet are full sibs, so both scans were re-tested in fish that share no parent - an SNV difference between ecotypes remains, smaller than the scans suggested, and the methylation differences follow family. Variant effects, splice sites, UTRs and indels are annotated in the scan peaks. The protein and coding differences were then checked in six unrelated public genomes (2026-12-07) - 15 of 51 protein changes and 6 of 21 other coding or splice changes hold, and the chr3 frameshift does not. Methylation was tested against the local haplotype at every peak - 61 of 2,612 windows differ, and 5 of the 6 that could be tested inside a fish follow the haplotype. Still to do - read-backed phasing genome-wide, DMR calling outside the scan peaks, and the same checks on the siscowet reference.
   - id: "3"
     title: Assemblies and ohnologs
     status: not_started
@@ -20,17 +20,18 @@ phases:
   - id: "4"
     title: Populations and expression
     status: in_progress
-    note: Started early, 2026-12-06. Population frequencies - the scan peaks were tested in 165 wild fish (RAD-seq), 308 wild fish (GBS) and six public genomes; 15 of 34 peaks are confirmed in wild fish. Traits - fat, weight, condition and length tested in 638 common-garden F1 fish, with no effect of any peak. Expression - public liver RNA-seq, 12 lean v 12 siscowet, shows no expression or isoform difference at the peak genes. The chr38 IGF1 region was followed up in detail. See Results. Still to do - expression in tissues other than liver, where public data allow.
+    note: Started early, 2026-12-06. Population frequencies - the scan peaks were tested in 165 wild fish (RAD-seq), 308 wild fish (GBS) and six public genomes; 15 of 34 peaks are confirmed in wild fish. All 10,898 near-fixed SNVs were then classed in the six public genomes (2026-12-07) - 28% separate the ecotypes there, 49% inside the confirmed peaks, and nearly all at IGF-I, chr38 19.8 to 20.1 Mb, ptprc and chr23 28.5 Mb. Traits - fat, weight, condition and length tested in 638 common-garden F1 fish, with no effect of any peak; marker by marker at the top peaks, the same. Expression - public liver RNA-seq, 24 fish. The ecotype labels of those fish do not follow the haplotypes, so expression was re-tested against haplotype - no gene differs between fish, and the two ptprc alleles are expressed alike inside a fish. IGF-I has too few reads to test. See Results. Still to do - expression by haplotype in muscle or another tissue, and a trait test with more families; neither can be done with public data now in hand.
   - id: "5"
     title: Pangenome integration
     status: not_started
     note: Waits on public release of the Osborne et al. 2026 assemblies and reads.
   - id: "6"
     title: Synthesis
-    status: not_started
-    note: Candidate ranking by independent lines of evidence; manuscript.
+    status: in_progress
+    note: Started 2026-12-07. The 34 scan peaks are ranked by six lines of evidence (wild fish, public genomes, protein change, other coding or splice change, expression, traits) - ptprc has 5, chr38 19.8 to 20.1 Mb has 4, four peaks have 3. Four regions hold in every set of fish and are shown as Key results. No region has yet been tied to fat, growth or depth. Manuscript not started.
 open_decisions:
   - The eight HiFi fish are hatchery crosses (parents, sex and families now recorded). Still unknown - which generation they are and how many wild founders each line had, whether the parents are related, where the founders were caught, age and size at sampling, which of bc2072 and bc2096 is F2LT-417 and which F2LT-051, and what LL means in the deformity column.
   - With three of four siscowet from one family, more siscowet families (and lean ones) would do more for the ecotype contrast than more depth. Are other F2LT fish available?
   - Whether to ask the Buffalo / USGS group for early access to the pangenome assemblies.
-  - Whether humper or redfin fish, or a second tissue, will be sequenced.
+  - Whether humper or redfin fish, or a second tissue, will be sequenced. Muscle is the tissue most wanted - liver RNA-seq cannot test IGF-I, and the published methylation (Osborne et al. 2026) is from muscle.
+  - What strain the hatchery leans are. Eleven of the 17 ptprc protein changes mark our leans but not the public leans, and only 28% of near-fixed SNVs genome-wide separate the ecotypes in the public genomes.
