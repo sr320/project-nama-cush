@@ -15,8 +15,8 @@ answer:
     mark only our hatchery families, as do the methylation differences found so far. What these
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat or weight, and argue against a large effect of
-    the IGF1 region on fat. At IGF1 the differences leave the protein unchanged; at ptprc they
-    change it at 17 places. Public liver RNA-seq shows no clear expression difference at either.
+    the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
+    rearrangement; at ptprc they change the protein at 17 places. Public liver RNA-seq shows no clear expression difference at either.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -139,6 +139,44 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: The ptprc protein differences are real and not a mapping artifact
+        verdict: supported
+        text: >-
+          Seventeen missense differences in one immune gene could come from reads of a
+          second gene copy landing on the first. They do not. The ptprc sequence matches
+          only itself in SaNama_1.0. Across the eight HiFi fish, 4 of 294 reads over the
+          gene have mapping quality under 20 and none has zero, and depth over the gene
+          matches the 1 Mb on either side. At 15 of the 17 sites three leans carry only the
+          reference allele, all four siscowet carry only the alternate, and lean bc2069 is
+          heterozygous; at the other two the reference fish has the siscowet allele and
+          the pattern is reversed. Counting only reads of mapping quality 20 or more gives
+          the same table. What the changes do to the protein is not known.
+        evidence: analyses/04-followup/B_ptprc_mapq.tsv, B_missense_AD_q0.tsv, B_missense_AD_q20.tsv, B_ptprc_vs_genome.paf; code/04.3-followup-raven.sh
+      - claim: An inversion or large structural variant separates the ecotypes on chr38
+        verdict: not_supported
+        text: >-
+          The lean and siscowet pre-purge assemblies were aligned to chr38 16.5 to 22.1 Mb.
+          One lean contig of 3.0 Mb covers 17.4 to 20.4 Mb and one siscowet contig of 1.9 Mb
+          covers 18.45 to 20.39 Mb, each in one orientation and in reference order, so
+          there is no inversion across IGF-I or the 19.8 to 20.1 Mb peak. Of 668 Sniffles
+          calls in 17 to 22 Mb typed in enough fish, five differ strongly between ecotypes,
+          all 55 to 153 bp, at 19.60, 19.67, 20.30, 21.92 and 21.98 Mb; none is at IGF-I,
+          and none is at the chr10 ptprc peak. The siscowet contig's alignment breaks about
+          a dozen times between 18.9 and 20.0 Mb where the lean contig aligns in long
+          pieces, which fits a diverged haplotype with many small differences. The region
+          differs by sequence, not by rearrangement.
+        evidence: analyses/04-followup/C_lean_vs_chr38.paf.gz, C_siscowet_vs_chr38.paf.gz, C_siscowet_vs_lean_contigs.paf.gz, C_sniffles_regions.tsv; code/04.3-followup-raven.sh
+      - claim: Lean and siscowet use different IGF-I isoforms in liver
+        verdict: not_supported
+        text: >-
+          The annotation has three IGF-I transcripts. In PRJNA316738 their shares of IGF-I
+          expression are the same in the two ecotypes - 0.03, 0.52 and 0.45 in
+          non-parasitized lean against 0.01, 0.53 and 0.46 in non-parasitized siscowet, and
+          0.17, 0.36, 0.47 against 0.13, 0.33, 0.54 in parasitized fish. These are group
+          means over sequencing runs, not a per-fish test, and reads are 36 bp. Apart from
+          ecotype, IGF-I transcript levels are about five times lower in the parasitized
+          fish of both.
+        evidence: analyses/04-followup/A_igf1_transcripts.tsv, A_igf1_exons.tsv, A_run_mapping.tsv; code/04.3-followup-raven.sh
       - claim: Genes in the confirmed peaks are expressed differently in liver
         verdict: not_supported
         text: >-
@@ -532,6 +570,20 @@ phases:
         - {key: siscowet_trio_together, label: Siscowet sibs together}
         - {key: lean_full_sibs_together, label: Lean full sibs together}
         - {key: lean_half_sibs_together, label: Lean half sibs together}
+    - title: Reads at the 17 ptprc missense sites in each fish, written reference/alternate, mapping quality 20 or more. The first four fish are lean.
+      file: analyses/04-followup/ptprc_missense_per_fish_display.tsv
+      columns:
+        - {key: position, label: chr10 position}
+        - {key: ref, label: Ref}
+        - {key: alt, label: Alt}
+        - {key: bc2041, label: bc2041}
+        - {key: bc2068, label: bc2068}
+        - {key: bc2069, label: bc2069}
+        - {key: bc2070, label: bc2070}
+        - {key: bc2071, label: bc2071}
+        - {key: bc2072, label: bc2072}
+        - {key: bc2073, label: bc2073}
+        - {key: bc2096, label: bc2096}
     - title: Liver expression of genes in the confirmed peaks, 12 lean v 12 siscowet (PRJNA316738). The ten lowest p-values, then IGF-I and other named candidates. None survives correction.
       file: analyses/04-expression/confirmed_peak_genes_display.tsv
       columns:

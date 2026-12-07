@@ -68,7 +68,7 @@ for p in 43845597 43852121 43852758 43853798 43853799 43858238 43858243 43858258
          43858291 43858298 43858678 43858681 43858750 43858767 43860070 43860081; do
   printf 'NC_052316.1\t%s\n' "$p"; done > B_missense_sites.tsv
 for q in 0 20; do
-  $BCFTOOLS mpileup -f "$REF" -T B_missense_sites.tsv -q $q -Q 13 -a FORMAT/AD -d 1000 \
+  $BCFTOOLS mpileup -f "$REF" -R B_missense_sites.tsv -q $q -Q 13 -a FORMAT/AD -d 1000 --ignore-RG \
       $(for s in $FISH; do bam $s; done) 2>/dev/null \
     | $BCFTOOLS query -H -f '%POS\t%REF\t%ALT[\t%AD]\n' > B_missense_AD_q$q.tsv
 done

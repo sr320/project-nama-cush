@@ -1,0 +1,18 @@
+# [1]POS	[2]REF	[3]ALT	[4]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2041.bam:AD	[5]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2068.bam:AD	[6]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2069.bam:AD	[7]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2070.bam:AD	[8]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2071.bam:AD	[9]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2072.bam:AD	[10]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2073.bam:AD	[11]/home/shared/16TB_HDD_01/sr320/github/project-lake-trout/analyses/05-pacbio-align/bc2096.bam:AD
+43845597	C	A,<*>	8,0,0	4,0,0	1,1,0	5,0,0	0,6,0	0,2,0	0,11,0	0,12,0
+43852121	T	C,<*>	5,0,0	7,0,0	3,2,0	14,0,0	0,9,0	0,3,0	0,7,0	0,10,0
+43852758	C	T,<*>	6,0,0	5,0,0	3,2,0	13,0,0	0,8,0	0,3,0	0,7,0	0,10,0
+43853798	C	T,<*>	0,2,0	0,3,0	0,3,0	0,8,0	11,0,0	2,0,0	8,0,0	11,0,0
+43853799	T	G,<*>	0,2,0	0,3,0	0,3,0	0,8,0	11,0,0	2,0,0	8,0,0	11,0,0
+43858238	T	C,<*>	11,0,0	6,0,0	1,2,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43858243	G	T,A,<*>	11,0,0,0	6,0,0,0	1,2,0,0	8,0,0,0	0,16,0,0	0,9,0,0	0,12,1,0	0,11,0,0
+43858258	T	A,<*>	11,0,0	6,0,0	1,2,0	8,0,0	0,16,0	0,9,0	0,12,0	0,11,0
+43858286	T	C,<*>	11,0,0	6,0,0	1,2,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43858291	G	C,<*>	11,0,0	6,0,0	1,2,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43858298	T	A,<*>	11,0,0	6,0,0	1,2,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43858678	G	C,<*>	11,0,0	6,0,0	1,2,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43858681	G	A,<*>	10,0,0	6,0,0	1,2,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43858750	A	G,<*>	11,0,0	5,0,0	1,1,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43858767	A	C,<*>	11,0,0	5,0,0	1,1,0	8,0,0	0,16,0	0,9,0	0,13,0	0,11,0
+43860070	T	G,<*>	9,0,0	5,0,0	1,1,0	8,0,0	0,12,0	0,6,0	0,11,0	0,11,0
+43860081	A	T,<*>	9,0,0	5,0,0	1,1,0	8,0,0	0,12,0	0,6,0	0,11,0	0,11,0
