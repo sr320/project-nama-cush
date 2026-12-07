@@ -1,0 +1,20 @@
+region	confirmed	gene	product	transcripts	fish	transcript	share_lean	share_siscowet	p
+chr1 69.5-70.1 Mb	yes	LOC120047996	uncharacterized LOC120047996	5	24	XM_038993684.1	0.325	0.191	0.0372
+chr1 69.5-70.1 Mb	yes	LOC120056567	nuclear envelope phosphatase-regulatory subunit 1	2	24	XM_039004766.1	0.465	0.307	0.0928
+chr38 19.8-20.1 Mb	yes	LOC120031769	serine/threonine-protein phosphatase 6 regulatory subunit 2-like	5	24	XM_038977579.1	0.280	0.107	0.2144
+chr2 29.6-29.7 Mb	no	myl6	myosin, light chain 6, alkali, smooth muscle and non-muscle	2	24	XM_039010779.1	0.069	0.051	0.2456
+chr42 6.6-6.7 Mb	no	vps37c	VPS37C subunit of ESCRT-I	2	24	XM_038981636.1	0.221	0.110	0.2807
+chr18 22.7-22.9 Mb	yes	dhx37	DEAH (Asp-Glu-Ala-His) box polypeptide 37	2	18	XM_039013490.1	1.000	1.000	0.2895
+chr19 29.5-29.6 Mb	yes	LOC120064298	RCC1 and BTB domain-containing protein 1-like	7	24	XM_039014763.1	0.015	0.109	0.3287
+chr13 32.0-32.1 Mb	no	LOC120058445	B-cell CLL/lymphoma 9 protein-like	4	23	XM_039007102.1	0.085	0.008	0.4321
+chr38 18.9-19.0 Mb	yes	LOC120031740	insulin-like growth factor I	3	24	XM_038977529.1	0.104	0.027	0.4529
+chr27 30.2-30.3 Mb	no	LOC120022097	retinoic acid receptor RXR-beta-A	3	24	XM_038965913.1	0.079	0.201	0.4859
+chr1 69.5-70.1 Mb	yes	LOC120047954	ubiquitin carboxyl-terminal hydrolase CYLD-like	4	22	XM_038993596.1	0.000	0.071	0.5639
+chr2 7.0-7.1 Mb	no	LOC120058338	bcl-2-like protein 2	2	24	XM_039006943.1	0.019	0.015	0.8204
+chr3 81.8-81.9 Mb	yes	LOC120040875	uncharacterized LOC120040875	3	23	XR_005475792.1	0.206	0.185	0.8792
+chr38 19.8-20.1 Mb	yes	LOC120031982	transcription termination factor 1-like	3	20	XM_038977875.1	0.273	0.315	0.8838
+chr1 69.5-70.1 Mb	yes	LOC120056609	glucose-6-phosphate isomerase-like	2	23	XM_039004812.1	1.000	0.979	1.0000
+chr38 19.8-20.1 Mb	yes	LOC120031768	myotubularin-related protein 5-like	4	24	XM_038977574.1	0.020	0.000	1.0000
+chr38 19.8-20.1 Mb	yes	LOC120032276	ankyrin repeat and SOCS box protein 13-like	2	21	XR_005473802.1	0.000	0.003	1.0000
+chr19 41.3-41.4 Mb	yes	ormdl1	ORMDL sphingolipid biosynthesis regulator 1	3	20	XM_039015011.1	0.016	0.019	1.0000
+chr3 72.7-72.8 Mb	yes	LOC120037372	SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily E member 1-like	8	24	XM_038983512.1	0.017	0.000	1.0000

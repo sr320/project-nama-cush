@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat or weight, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement; at ptprc they change the protein at 17 places. Public liver RNA-seq shows no clear expression difference at either.
+    rearrangement, and what differs at the gene is in its 3'UTR and in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places. Public liver RNA-seq shows no clear expression or isoform difference at either.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -139,6 +139,33 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: Fixed differences in the confirmed peaks break a splice site or shift a reading frame
+        verdict: partly
+        text: >-
+          Indels were added to the SNVs - 906 that separate the ecotypes in the 15 confirmed
+          peaks, beside 2,861 near-fixed SNVs - and every variant was checked against splice
+          sites, UTRs and promoters. None hits a canonical splice donor or acceptor. One
+          shifts a reading frame, a 7 bp deletion in uncharacterized LOC120044071 on chr3,
+          and pms1 has a 12 bp in-frame deletion. Eleven lie within a few bases of a
+          splice junction, three of them in ptprc. Most of what is there is regulatory - 11
+          in 5'UTRs, 51 in 3'UTRs and 63 within 1 kb upstream of a gene. IGF-I has seven SNVs
+          and a 1 bp deletion in its 3'UTR and nothing else, and its neighbours PARP1 binding
+          protein and WASH complex subunit 3-like carry 10 and 12 UTR or promoter
+          differences. Whether any of these changes expression is not shown; liver RNA-seq
+          shows no difference at these genes.
+        evidence: analyses/04-splice-utr/splice.variants.tsv, splice.genes.tsv, splice.peaks.tsv; code/04.4-peak-splice-utr.py
+      - claim: Genes in the scan peaks use different isoforms in lean and siscowet liver
+        verdict: not_supported
+        text: >-
+          A per-fish test in PRJNA316738, 12 lean v 12 siscowet with parasitism as a
+          covariate. Of the 60 liver-expressed genes in the 34 peaks, 33 have one annotated
+          transcript and 8 have too few reads, leaving 19 tested, 14 of them in confirmed
+          peaks. The smallest permutation p is 0.037, in uncharacterized LOC120047996 on
+          chr1, which is what chance gives in 19 tests. For IGF-I the largest shift is a
+          minor transcript at 10 % of reads in lean and 3 % in siscowet, p = 0.45. ptprc has
+          one annotated transcript and could not be tested. The test is weak - reads are 36
+          bp single-end, so isoform shares are inferred mostly from coverage.
+        evidence: analyses/04-isoforms/peak_isoform_tests.tsv; code/04.5-peak-isoform-test.py
       - claim: The ptprc protein differences are real and not a mapping artifact
         verdict: supported
         text: >-
@@ -520,6 +547,31 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: Splice-region, UTR, promoter and coding-indel differences by gene, in peaks confirmed in wild fish. Counts of near-fixed SNVs and ecotype-separating indels; no canonical splice site is hit.
+      file: analyses/04-splice-utr/confirmed_genes_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: gene, label: Gene}
+        - {key: product, label: Product}
+        - {key: frameshift, label: Frameshift, num: true}
+        - {key: inframe_indel, label: In-frame indel, num: true}
+        - {key: splice_region, label: Splice region, num: true}
+        - {key: utr5, label: "5'UTR", num: true}
+        - {key: utr3, label: "3'UTR", num: true}
+        - {key: promoter_1kb, label: Within 1 kb upstream, num: true}
+    - title: Per-fish isoform test for the 19 testable genes in the scan peaks, 12 lean v 12 siscowet liver (PRJNA316738). The transcript whose share of the gene's reads differs most, with a permutation p for the gene. Low power - 36 bp reads.
+      file: analyses/04-isoforms/tested_genes_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: confirmed, label: Confirmed in wild}
+        - {key: gene, label: Gene}
+        - {key: product, label: Product}
+        - {key: transcripts, label: Transcripts, num: true}
+        - {key: fish, label: Fish used, num: true}
+        - {key: transcript, label: Transcript most changed}
+        - {key: share_lean, label: Share in lean}
+        - {key: share_siscowet, label: Share in siscowet}
+        - {key: p, label: p}
     - title: The eight fish and their parents, from the parentage results. Barcodes were matched to fish by relatedness and sex.
       file: metadata/hifi_crosses.tsv
       columns:
