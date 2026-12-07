@@ -341,9 +341,27 @@ phases:
           and lean matching the other three, which points to one block arriving together by
           gene conversion or old hybridisation. Where outgroups disagree, the commonest case
           in both peaks is Arctic charr alone carrying the lean allele (53 and 52 sites,
-          against 5 and 11 for the mirror image); that needs a genome-wide baseline before
-          it can be read. Each outgroup is one genome.
+          against 5 and 11 for the mirror image); the next card tests that against the rest
+          of the genome. Each outgroup is one genome.
         evidence: analyses/04-outgroup/polarise.snvs.tsv, polarise.deletions.tsv, polarise.summary.tsv; code/04.7-outgroup-polarise.py
+      - claim: In several scan peaks one ecotype's haplotype is closer to Arctic charr than to the other ecotype's
+        group: genes
+        verdict: partly
+        text: >-
+          All 10,898 near-fixed SNVs were compared with brook trout, Arctic charr and Dolly
+          Varden. Outside the peaks, sites where Arctic charr alone carries the lean allele
+          and sites where it alone carries the siscowet allele balance (191 against 165)
+          and make up 9 % of the total, so the pattern is not a quirk of that assembly.
+          Inside peaks it is common and one-sided, and the side varies. Lean matches Arctic
+          charr at chr3 81.8 Mb (86 sites against 1, two thirds of the peak), at ptprc (51
+          against 11) and at IGF-I (53 against 5); siscowet matches it at chr21 15.1 Mb (44
+          against 2), chr37 9.8 Mb, chr19 17.3 Mb and chr33 8.3 Mb. The largest peak, chr1
+          69.5 Mb, shows nothing. So it is not a property of the lean haplotype. It fits
+          haplotypes that are very old, or that entered lake trout by hybridisation with an
+          Arctic-charr-like lineage, and one genome per outgroup cannot tell these apart.
+          SNVs in a peak are inherited together, so each peak is close to one observation,
+          and peaks were chosen for many fixed differences, which favours old haplotypes.
+        evidence: analyses/04-outgroup/baseline_by_peak.tsv, baseline.sites.tsv, baseline.patterns.tsv; code/04.8-outgroup-baseline.py, 04.9-outgroup-by-peak.py
       - claim: Fixed differences in the confirmed peaks break a splice site or shift a reading frame
         group: genes
         verdict: partly
@@ -476,7 +494,9 @@ phases:
           strongest t is 1.7 and the parent scores are 0.2 to 0.3. No scan peak stands out
           for length. Across 61,216 SNPs the largest t is 4.7, on chr20 at 13.7 Mb (shorter
           and lighter per alternate allele), just under the 4.9 needed to stand out and not
-          in a scan peak. Ten parents can only detect a fairly large effect, and the
+          in a scan peak. The parent test gives it modest support - windows from 13 to 17
+          Mb are in the top 1 to 6 % of the genome for length and weight - with an ecotype
+          score near zero, so it is a possible size locus unrelated to ecotype. Ten parents can only detect a fairly large effect, and the
           fish were measured from age 3, so early growth is not covered.
         evidence: analyses/03-cross-traits/cross.peaks.tsv, cross.windows.tsv, cross.parent_peaks.tsv, cross.parent_windows.tsv; code/03.16-cross-trait-test.py, 03.17-cross-parent-test.py
       - claim: The published chr38 fat QTL is an effect on fat among siblings
@@ -683,6 +703,17 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: Outgroup alleles at near-fixed SNVs, outside peaks and in each scan peak. Informative SNVs are those where brook trout, Arctic charr and Dolly Varden each carry one of the two alleles; the last columns count sites where Arctic charr alone carries the other allele.
+      card: In several scan peaks one ecotype's haplotype is closer to Arctic charr than to the other ecotype's
+      file: analyses/04-outgroup/baseline_by_peak.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: confirmed_in_wild, label: Confirmed in wild}
+        - {key: informative, label: Informative SNVs, num: true}
+        - {key: all_lean_allele, label: All three carry lean allele, num: true}
+        - {key: all_siscowet_allele, label: All three carry siscowet allele, num: true}
+        - {key: arctic_charr_with_lean, label: Arctic charr alone with lean, num: true}
+        - {key: arctic_charr_with_siscowet, label: Arctic charr alone with siscowet, num: true}
     - title: The 17 ptprc protein changes, written lean to siscowet, by part of the protein, with which haplotype each outgroup matches.
       card: The ptprc protein changes fall in its phosphatase domains
       file: analyses/04-outgroup/ptprc_changes_display.tsv
