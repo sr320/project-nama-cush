@@ -13,8 +13,10 @@ answer:
     regions stand above the whole genome. About a dozen more of our regions, on chr1, chr19 and
     chr18 among others, also differ in the wild fish but are not fixed. A few of our regions
     mark only our hatchery families, as do the methylation differences found so far. What these
-    haplotypes do to growth, fat or depth is not shown - a first test in 638 common-garden F1
-    fish found no clear effect of any region on fat or weight, though that test is weak.
+    haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
+    fish found no effect of any region on fat or weight, and argue against a large effect of
+    the IGF1 region on fat. At IGF1 the differences leave the protein unchanged; at ptprc they
+    change it at 17 places.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -137,6 +139,47 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: The confirmed peaks change proteins
+        verdict: partly
+        text: >-
+          Each of the 4,601 near-fixed SNVs in the 34 scan peaks was given its most severe
+          effect on an annotated gene. In the 15 peaks that are also differentiated in wild
+          fish there are 2,861 - 35 missense, 35 synonymous, 43 in UTRs or non-coding exons,
+          1,307 intronic, 550 within 5 kb of a gene and 891 intergenic. None makes or removes
+          a stop codon. Sixteen genes carry a protein change. Half of the 35 are in one
+          gene, ptprc on chr10 (17 missense, 10 synonymous) - an immune receptor, CD45, of a
+          kind that often evolves fast, so it may mark immune divergence and not growth or
+          fat. The chr1 69.5 to 70.1 Mb peak has seven changes in five genes, among them nod2,
+          also immune. At chr38 IGF-I, the most differentiated region in wild fish, no
+          protein changes - IGF-I has 7 SNVs in its UTRs, 40 in introns and 23 within 5 kb,
+          so if the region matters it acts through regulation. The chr19 17.3 Mb, chr18
+          22.5 Mb (ephrin-A5-like introns) and chr19 41.3 Mb (pms1 introns, beside ormdl1)
+          peaks have no protein change either. Indels and structural variants are not
+          counted, two SNVs in one codon are scored separately (ptprc residue 641), and 16
+          genes are too few for a test of shared function.
+        evidence: analyses/04-variant-effects/peak_effects.peaks.tsv, peak_effects.genes.tsv, peak_effects.variants.tsv; code/04.1-peak-variant-effects.py; gannet variants/peak_effects/
+      - claim: Offspring that inherit a siscowet-like segment at a scan peak are fatter or heavier
+        verdict: not_supported
+        text: >-
+          The same crosses, tested by following chromosomes instead of single SNPs. 43 of
+          the 69 sires and dams were matched to a sequenced wild parent from genotypes (all
+          43 of the expected ecotype, none used twice), covering about 537 of the
+          638 F1 fish. In each 2 Mb window, SNPs where a parent is heterozygous and its mate
+          homozygous show which of the parent's two segments each offspring received; the
+          two groups of sibs are compared, and parents are combined by how much more
+          siscowet-like one segment is than the other. Across 1,504 genome windows this
+          score behaves as chance predicts. No peak stands out. At IGF-I on chr38, ten
+          informative parents give a combined score of -0.02 for fat - one lean sire shows
+          the expected effect (z = 2.9) and nine show none. The chr10 ptprc and chr1 69.5 to
+          70.1 Mb windows give -0.9 and -1.7. The largest is chr38 19.0 to 20.9 Mb, 2.3 for
+          fat and 2.5 for condition from five parents, the kind of value a few of 27 peaks
+          reach by chance. With ten parents of about 30 offspring each, a segment that moved
+          fat by 0.3 to 0.4 standard deviations should have scored near 3, so a large effect
+          of the IGF-I region on Fatmeter fat in these fish is unlikely; a small one, or an
+          effect on depth, buoyancy or early growth, is not ruled out. Neither test
+          reproduces the chr38 QTL of Euclide et al., and genotypes from about five reads
+          carry 4 to 6 % error.
+        evidence: analyses/03-cross-traits/cross.parent_peaks.tsv, cross.parent_windows.tsv, cross.parent_detail.tsv, cross.parentage.tsv; code/03.17-cross-parent-test.py
       - claim: The scan peaks predict fat or weight in the common-garden crosses
         verdict: not_supported
         text: >-
@@ -155,8 +198,9 @@ phases:
           heterozygous, so sibs cannot be compared, and that is worst at the most
           differentiated regions. Markers are sparse, and a SNP-by-SNP test also misses the
           chr38 fat QTL that Euclide et al. found by tracking parental chromosomes (best SNP
-          in their interval ranks 125th). The test by cross type is too inflated by family
-          to use. A parent-by-parent test is the next step.
+          in their interval ranks 125th). The same test on the authors' own genotype calls
+          misses it too, so low-depth genotypes are not the reason. The test by cross type is too inflated by family
+          to use. The card above repeats the test parent by parent.
         evidence: analyses/03-cross-traits/cross.peaks.tsv, cross.windows.tsv, diagnostic_snps.tsv; metadata/euclide2022/; code/03.15-cross-call-klone.sbatch, 03.16-cross-trait-test.py
       - claim: The GBS population set confirms the scan peaks
         verdict: partly
@@ -469,6 +513,17 @@ phases:
         - {key: siscowet_trio_together, label: Siscowet sibs together}
         - {key: lean_full_sibs_together, label: Lean full sibs together}
         - {key: lean_half_sibs_together, label: Lean half sibs together}
+    - title: Genes with a protein change among the near-fixed SNVs, in peaks confirmed in wild fish. Changes are written lean to siscowet, by residue.
+      file: analyses/04-variant-effects/protein_changes_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: fst_wild, label: Fst in wild fish}
+        - {key: gene, label: Gene}
+        - {key: product, label: Product}
+        - {key: missense, label: Missense, num: true}
+        - {key: synonymous, label: Synonymous, num: true}
+        - {key: other_in_gene, label: Intron or UTR, num: true}
+        - {key: changes, label: Protein changes}
     - title: The four SNPs that separate wild lean from siscowet and were also genotyped in the crosses. Fat is the change in standardised Fatmeter score per siscowet allele, within family; t above about 4.9 would be needed to stand out across the genome.
       file: analyses/03-cross-traits/diagnostic_snps.tsv
       columns:

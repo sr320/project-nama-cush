@@ -1,0 +1,17 @@
+region	fst_wild	gene	product	missense	synonymous	other_in_gene	changes
+chr1 69.5-70.1 Mb	0.276	nod2	nucleotide-binding oligomerization domain containing 2	1	3	13	S609L
+chr1 69.5-70.1 Mb	0.276	LOC120047996	uncharacterized LOC120047996	2	0	24	G21S, R244H
+chr1 69.5-70.1 Mb	0.276	LOC120048037	adenylate cyclase type 2-like	1	1	29	K796Q
+chr1 69.5-70.1 Mb	0.276	LOC120056559	HEAT repeat-containing protein 3-like	2	0	4	V553A, L268Q
+chr1 69.5-70.1 Mb	0.276	LOC120056600	Wilms tumor protein 1-interacting protein homolog	1	2	3	A426P
+chr38 19.8-20.1 Mb	0.166	LOC120031768	myotubularin-related protein 5-like	1	1	110	V164A
+chr38 19.8-20.1 Mb	0.166	LOC120032123	ankyrin repeat domain-containing protein 16-like	1	1	3	S295G
+chr10 43.8-43.9 Mb	0.445	ptprc	protein tyrosine phosphatase receptor type C	17	10	118	E1372D, N770S, D714N, N641S, R641S, N263D, T261N, D256V, K247E, T245R, T243S, T224S, P223L, I200T, F194L, T27P, V23D
+chr1 76.7-76.8 Mb	0.314	LOC120049221	transcription factor SOX-6-like	1	1	153	Q346P
+chr1 65.8-65.9 Mb	0.125	LOC120047664	kinesin-like protein kif7	1	0	0	S479F
+chr1 65.8-65.9 Mb	0.125	LOC120052635	fibulin-7-like	1	1	11	E192A
+chr19 29.5-29.6 Mb	0.325	LOC120064299	uncharacterized LOC120064299	2	0	8	R434K, G7S
+chr23 28.5-28.6 Mb	0.169	trim59	tripartite motif containing 59	1	0	4	T387I
+chr23 28.5-28.6 Mb	0.169	ift80	intraflagellar transport 80 homolog (Chlamydomonas)	1	0	36	V243M
+chr13 23.9-24.0 Mb	0.101	LOC120058350	frizzled-5-like	1	1	0	C11G
+chr3 72.7-72.8 Mb	0.076	LOC120037493	carbonic anhydrase-related protein 10-like	1	0	27	V315A
