@@ -18,8 +18,9 @@ it has:
             score (03.16, 03.17). Six values are looked at per peak, so the
             bar is 1 % and not 5 %.
 
-The 7 bp deletion in LOC120044071 (chr3, peak 13) is left out of the coding
-count: all six public genomes carry it, lean and siscowet alike (04.11).
+For the protein and the coding or splice lines a variant counts only if it
+also holds in the six public genomes (04.13); the number found in our eight
+fish is listed beside the number that holds.
 
 UTR and promoter differences are listed but not scored, because nearly every
 peak has them. The expression line takes the lowest p over the genes in a peak and is
@@ -31,7 +32,6 @@ import csv
 import sys
 
 A = "analyses/"
-NOT_ECOTYPE_SPECIFIC = {"13": 1}        # peak -> coding indels that do not track ecotype in the public genomes
 def tab(f):
     return list(csv.DictReader((l for l in open(A + f) if not l.startswith("#")), delimiter="\t"))
 
@@ -47,6 +47,10 @@ for r in tab("04-expression/peak_gene_expression.tsv"):
         expr[r["peak"]].append((float(r["pvalue_all24"]), r["gene"]))
     except ValueError:
         pass
+hold = collections.Counter()
+for r in tab("04-public-check/public_check.tsv"):
+    if r["holds_in_public"] == "yes":
+        hold[(r["peak"], "protein" if r["effect"] in ("missense", "nonsense") else "coding")] += 1
 out_by = {}
 for r in tab("04-outgroup/baseline_by_peak.tsv"):
     out_by[r["region"]] = r
@@ -61,7 +65,7 @@ for k, e in eff.items():
     public = npub >= 0.1 * nf
     protein = int(e["missense"]) + int(e["nonsense"])
     s = spl.get(k, {})
-    cod = sum(int(s.get(c, 0)) for c in ("frameshift", "inframe_indel", "splice_region")) - NOT_ECOTYPE_SPECIFIC.get(k, 0)
+    cod = sum(int(s.get(c, 0)) for c in ("frameshift", "inframe_indel", "splice_region"))
     reg = sum(int(s.get(c, 0)) for c in ("utr5", "utr3", "promoter_1kb"))
     ex = min(expr[k]) if expr[k] else None
     tr = []
@@ -76,10 +80,10 @@ for k, e in eff.items():
     o = out_by.get(name, {})
     al, asx = int(o.get("arctic_charr_with_lean", 0)), int(o.get("arctic_charr_with_siscowet", 0))
     charr = "lean" if al >= 15 and al >= 3 * asx else "siscowet" if asx >= 15 and asx >= 3 * al else "neither"
-    lines = [wild, public, protein > 0, cod > 0, bool(ex and ex[0] < 0.05), bool(best and best[0] <= 0.01)]
+    lines = [wild, public, hold[(k, 'protein')] > 0, hold[(k, 'coding')] > 0, bool(ex and ex[0] < 0.05), bool(best and best[0] <= 0.01)]
     rows.append(dict(region=name, lines=sum(lines), near_fixed=nf, fst_wild=e["fst_wild"], wild="yes" if wild else "no",
-                     public_genomes=f"{npub} of {nf}", protein_changes=protein, genes_with_protein_change=e["genes_with_protein_change"],
-                     coding_indel_or_splice=cod, utr_or_promoter=reg,
+                     public_genomes=f"{npub} of {nf}", protein_changes=f"{hold[(k, 'protein')]} of {protein}" if protein else "0", genes_with_protein_change=e["genes_with_protein_change"],
+                     coding_indel_or_splice=f"{hold[(k, 'coding')]} of {cod}" if cod else "0", utr_or_promoter=reg,
                      expression=f"{ex[1]} p={ex[0]:.3f}" if ex else "no expressed gene",
                      trait=f"{best[1]} top {100 * best[0]:.1f}%" if best else "not testable",
                      arctic_charr_like=charr))

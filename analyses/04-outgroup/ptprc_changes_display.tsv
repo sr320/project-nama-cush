@@ -1,18 +1,18 @@
-change	part	pos	brook_trout	arctic_charr	dolly_varden	rainbow_trout	derived_in
-V23D	Signal peptide / N-terminus	43860081	siscowet	lean	siscowet	not aligned	outgroups disagree
-T27P	Signal peptide / N-terminus	43860070	siscowet	lean	siscowet	not aligned	outgroups disagree
-F194L	Mucin-like extracellular region	43858767	siscowet	siscowet	siscowet	siscowet	lean
-I200T	Mucin-like extracellular region	43858750	siscowet	siscowet	siscowet	siscowet	lean
-P223L	Mucin-like extracellular region	43858681	siscowet	siscowet	siscowet	siscowet	lean
-T224S	Mucin-like extracellular region	43858678	lean	lean	lean	lean	siscowet
-T243S	Mucin-like extracellular region	43858298	siscowet	lean	lean	lean	outgroups disagree
-T245R	Mucin-like extracellular region	43858291	siscowet	lean	lean	lean	outgroups disagree
-K247E	Mucin-like extracellular region	43858286	siscowet	lean	lean	lean	outgroups disagree
-D256V	Mucin-like extracellular region	43858258	siscowet	lean	lean	lean	outgroups disagree
-T261N	Mucin-like extracellular region	43858243	siscowet	lean	lean	lean	outgroups disagree
-N263D	Mucin-like extracellular region	43858238	siscowet	lean	lean	siscowet	outgroups disagree
-N641S	Extracellular, near the membrane	43853798	siscowet	siscowet	not aligned	lean	outgroups disagree
-R641S	Extracellular, near the membrane	43853799	siscowet	siscowet	not aligned	siscowet	lean
-D714N	Between membrane and phosphatase domain 1	43852758	lean	lean	lean	siscowet	outgroups disagree
-N770S	Between membrane and phosphatase domain 1	43852121	lean	lean	lean	lean	siscowet
-E1372D	C-terminal tail	43845597	lean	lean	lean	lean	siscowet
+change	part	pos	brook_trout	arctic_charr	dolly_varden	rainbow_trout	derived_in	holds_in_public
+V23D	Signal peptide / N-terminus	43860081	siscowet	lean	siscowet	not aligned	outgroups disagree	yes
+T27P	Signal peptide / N-terminus	43860070	siscowet	lean	siscowet	not aligned	outgroups disagree	yes
+F194L	Mucin-like extracellular region	43858767	siscowet	siscowet	siscowet	siscowet	lean	no
+I200T	Mucin-like extracellular region	43858750	siscowet	siscowet	siscowet	siscowet	lean	no
+P223L	Mucin-like extracellular region	43858681	siscowet	siscowet	siscowet	siscowet	lean	no
+T224S	Mucin-like extracellular region	43858678	lean	lean	lean	lean	siscowet	yes
+T243S	Mucin-like extracellular region	43858298	siscowet	lean	lean	lean	outgroups disagree	no
+T245R	Mucin-like extracellular region	43858291	siscowet	lean	lean	lean	outgroups disagree	no
+K247E	Mucin-like extracellular region	43858286	siscowet	lean	lean	lean	outgroups disagree	no
+D256V	Mucin-like extracellular region	43858258	siscowet	lean	lean	lean	outgroups disagree	no
+T261N	Mucin-like extracellular region	43858243	siscowet	lean	lean	lean	outgroups disagree	no
+N263D	Mucin-like extracellular region	43858238	siscowet	lean	lean	siscowet	outgroups disagree	no
+N641S	Extracellular, near the membrane	43853798	siscowet	siscowet	not aligned	lean	outgroups disagree	no
+R641S	Extracellular, near the membrane	43853799	siscowet	siscowet	not aligned	siscowet	lean	no
+D714N	Between membrane and phosphatase domain 1	43852758	lean	lean	lean	siscowet	outgroups disagree	yes
+N770S	Between membrane and phosphatase domain 1	43852121	lean	lean	lean	lean	siscowet	yes
+E1372D	C-terminal tail	43845597	lean	lean	lean	lean	siscowet	yes

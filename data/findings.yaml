@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places, none in its phosphatase domains. Neither ecotype's haplotype is the newer one at either gene. Scored on six lines of evidence, the ptprc region has five and the IGF1 region two. Public liver RNA-seq shows no clear expression or isoform difference at either.
+    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Public liver RNA-seq shows no clear expression or isoform difference at either.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -284,8 +284,10 @@ phases:
           165 wild fish, repeated in the six public genomes, a protein change, a coding
           indel or splice-region change, a liver expression difference, and a trait effect
           in the crosses. The ptprc peak on chr10 has five of the six and lacks only a
-          trait effect. chr38 19.8 to 20.1 Mb, next to IGF-I, has four. Six peaks have
-          three, 8 have two, 7 have one and 11 have none. The IGF-I peak itself has two,
+          trait effect. chr38 19.8 to 20.1 Mb, next to IGF-I, has four. Four peaks have
+          three, 3 have two, 11 have one and 14 have none. A protein, coding or splice
+          change is counted only if it also separates lean from siscowet in the six public
+          genomes (next card). The IGF-I peak itself has two,
           the wild fish and the public genomes - no protein change, no coding or splice
           change, no expression difference, and its best trait result, fat in the top 2.1%
           of the genome, misses the 1% bar. Only one peak, chr27 30.2 Mb, passes the trait
@@ -294,6 +296,48 @@ phases:
           lowest p among a peak's genes without correction, and three peaks could not be
           tested in the crosses.
         evidence: analyses/04-ranking/peak_ranking.tsv; code/04.10-candidate-ranking.py; gannet variants/ranking/
+      - claim: The protein and coding differences in our fish also separate lean from siscowet in unrelated fish
+        group: genes
+        verdict: partly
+        text: >-
+          Reads were counted fish by fish at the 51 protein changes and the 21 coding indels
+          and splice-region variants of the scan peaks, in the six public genomes (three
+          lean, three siscowet, wild Lake Superior fish). A difference holds when the
+          siscowet allele's share of reads is at least 0.5 higher in the public siscowet
+          than in the public leans. Fifteen of the 51 protein changes and 6 of the 21
+          others hold. In ptprc, six of the 17 protein changes hold - V23D, T27P, T224S,
+          D714N, N770S and E1372D. At the other eleven, residues 194 to 263 apart from 224,
+          and 641, all three public leans carry only the siscowet allele on 6 to 20 reads
+          each, so the lean version is found only in our hatchery leans and the reference
+          fish. That includes the 70 bp tract where siscowet matches brook trout. Both
+          protein changes at chr38 19.8 Mb hold, as do both at chr19 29.5 Mb and both at
+          chr23 28.5 Mb (trim59 and ift80), and 2 of 7 at chr1 69.5 Mb. None of the 13 at
+          chr37 9.8 Mb holds, nor its frameshift, nor the pms1 12 bp in-frame deletion,
+          which the public siscowet carry at about half their reads and one public lean
+          carries too. Three fish a side is coarse - a lean heterozygote, LS07 at many
+          sites, moves a difference a long way - and the same count in our own eight fish
+          gives the pattern the scan found.
+        evidence: analyses/04-public-check/public_check.tsv, hifi.read_counts.tsv, wgs.read_counts.tsv, variants.tsv; code/04.12-variant-read-counts.py, code/04.13-public-check-summary.py; gannet variants/public_check/
+      - claim: chr38 19.8 to 20.1 Mb, beside IGF-I, carries protein changes that separate the ecotypes
+        group: genes
+        verdict: supported
+        text: >-
+          This peak ranks second and had not been looked at closely. It has two protein
+          changes - V164A in myotubularin-related protein 5-like and S295G in ankyrin repeat
+          domain-containing protein 16-like. Both are fixed between our lean and siscowet
+          fish and both hold in the public genomes - the three public leans have no
+          siscowet-allele read at either site in about 110 reads, two public siscowet
+          carry only the siscowet allele and the third, LS09, is heterozygous. V164A is new
+          in siscowet - brook trout, Arctic charr, Dolly Varden and rainbow trout all carry
+          the lean allele. At S295G the three charr carry the lean allele and rainbow trout
+          the siscowet one. Across the peak neither haplotype is the newer - all outgroups
+          carry the lean allele at 58 SNVs and the siscowet allele at 46. The one gene with
+          a liver expression difference is pendrin-like, lower in siscowet (log2 fold
+          change -1.5, p = 0.018 without correction for the genes tested), with 55
+          near-fixed SNVs within 5 kb upstream. What either protein change does is not
+          known, and the peak shows no effect on fat, weight or length in the crosses (best
+          result fat, top 3.1% of the genome).
+        evidence: analyses/04-public-check/public_check.tsv; analyses/04-outgroup/baseline.sites.tsv; analyses/04-variant-effects/peak_effects.genes.tsv; analyses/04-expression/peak_gene_expression.tsv; analyses/04-ranking/peak_ranking.tsv
       - claim: The confirmed peaks change proteins
         group: genes
         verdict: partly
@@ -341,7 +385,7 @@ phases:
           extracellular near the membrane, 714 and 770 lie between the membrane and the
           first phosphatase domain, and 1372 is in the tail. The domains are NCBI's
           annotation of the lake trout protein; the membrane span is estimated from
-          hydrophobicity. What the changes do is not tested.
+          hydrophobicity. What the changes do is not tested. Only six of the 17 - at residues 23, 27, 224, 714, 770 and 1372 - separate lean from siscowet in the six public genomes; the other eleven, most of the mucin-like region among them, mark our hatchery leans and the reference fish.
         evidence: analyses/04-outgroup/ptprc_changes_display.tsv; NCBI protein XP_038857696.1; analyses/04-variant-effects/peak_effects.variants.tsv
       - claim: One ecotype carries the new alleles at IGF-I and ptprc
         group: genes
@@ -357,7 +401,9 @@ phases:
           siscowet (all four have it). In ptprc, nine consecutive SNVs in 70 bp, covering
           six protein changes at residues 243 to 263, all show siscowet matching brook trout
           and lean matching the other three, which points to one block arriving together by
-          gene conversion or old hybridisation. Where outgroups disagree, the commonest case
+          gene conversion or old hybridisation. The three public lean genomes carry the
+          siscowet version of this tract, so it separates our hatchery leans and the
+          reference fish from the rest and is not an ecotype difference. Where outgroups disagree, the commonest case
           in both peaks is Arctic charr alone carrying the lean allele (53 and 52 sites,
           against 5 and 11 for the mirror image); the next card tests that against the rest
           of the genome. Each outgroup is one genome.
@@ -393,8 +439,9 @@ phases:
           the last six residues and reads through the stop. In our fish it follows ecotype
           - all four siscowet carry it, three leans do not and bc2070 has one copy - but
           all six public genomes carry only deletion reads, the three leans included, on
-          1 to 6 reads each. pms1 has a 12 bp in-frame deletion, not yet checked fish by
-          fish. Eleven lie within a few bases of a
+          1 to 6 reads each. pms1 has a 12 bp in-frame deletion, which also fails in the
+          public genomes - the three siscowet carry it at about half their reads and one
+          lean carries it too. Eleven lie within a few bases of a
           splice junction, three of them in ptprc. Most of what is there is regulatory - 11
           in 5'UTRs, 51 in 3'UTRs and 63 within 1 kb upstream of a gene. IGF-I has seven SNVs
           and a 1 bp deletion in its 3'UTR and nothing else, and its neighbours PARP1 binding
@@ -727,7 +774,20 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
-    - title: The 34 scan peaks by lines of evidence met, out of six. UTR and promoter differences are not scored. Expression is the lowest p among the peak's genes; trait is the best of fat, weight and length in either cross test, as a share of the genome.
+    - title: Reads carrying the siscowet allele over all reads, fish by fish, at each protein change, coding indel and splice-region variant of the scan peaks. Our fish are bc2041, bc2068, bc2069, bc2070 (lean) and bc2071, bc2072, bc2073, bc2096 (siscowet); the public fish are LS07, LS02, LS01 (lean) and LS09, LS08, LS05 (siscowet).
+      card: The protein and coding differences in our fish also separate lean from siscowet in unrelated fish
+      file: analyses/04-public-check/public_check_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: gene, label: Gene}
+        - {key: kind, label: Kind}
+        - {key: detail, label: "Change, reference to alternate"}
+        - {key: our_lean, label: Our lean}
+        - {key: our_siscowet, label: Our siscowet}
+        - {key: public_lean, label: Public lean}
+        - {key: public_siscowet, label: Public siscowet}
+        - {key: holds, label: Holds}
+    - title: The 34 scan peaks by lines of evidence met, out of six. Protein and coding changes are written as the number that hold in the public genomes of the number found in our fish. UTR and promoter differences are not scored. Expression is the lowest p among the peak's genes; trait is the best of fat, weight and length in either cross test, as a share of the genome.
       card: A few scan peaks have several lines of evidence behind them
       file: analyses/04-ranking/peak_ranking.tsv
       columns:
@@ -735,8 +795,8 @@ phases:
         - {key: lines, label: Lines met, num: true}
         - {key: wild, label: Confirmed in wild}
         - {key: public_genomes, label: Near-fixed in public genomes}
-        - {key: protein_changes, label: Protein changes, num: true}
-        - {key: coding_indel_or_splice, label: Coding indel or splice region, num: true}
+        - {key: protein_changes, label: Protein changes}
+        - {key: coding_indel_or_splice, label: Coding indel or splice region}
         - {key: expression, label: Expression}
         - {key: trait, label: Trait}
     - title: Reads with and without the 7 bp deletion in LOC120044071 on chr3, in our eight fish and the six public genomes.
@@ -759,7 +819,7 @@ phases:
         - {key: all_siscowet_allele, label: All three carry siscowet allele, num: true}
         - {key: arctic_charr_with_lean, label: Arctic charr alone with lean, num: true}
         - {key: arctic_charr_with_siscowet, label: Arctic charr alone with siscowet, num: true}
-    - title: The 17 ptprc protein changes, written lean to siscowet, by part of the protein, with which haplotype each outgroup matches.
+    - title: The 17 ptprc protein changes, written lean to siscowet, by part of the protein, with which haplotype each outgroup matches and whether the change separates the ecotypes in the six public genomes.
       card: The ptprc protein changes fall in its phosphatase domains
       file: analyses/04-outgroup/ptprc_changes_display.tsv
       columns:
@@ -770,6 +830,7 @@ phases:
         - {key: dolly_varden, label: Dolly Varden}
         - {key: rainbow_trout, label: Rainbow trout}
         - {key: derived_in, label: Derived in}
+        - {key: holds_in_public, label: Holds in public genomes}
     - title: Which ecotype carries the derived allele at near-fixed SNVs, from four outgroup genomes. An allele is called only where all aligned outgroups agree.
       card: One ecotype carries the new alleles at IGF-I and ptprc
       file: analyses/04-outgroup/polarity_display.tsv
