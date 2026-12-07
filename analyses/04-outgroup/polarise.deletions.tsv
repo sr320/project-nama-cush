@@ -1,0 +1,3 @@
+deletion	chromosome	start	length	fontinalis_share_aligned	fontinalis_flanks_aligned	alpinus_share_aligned	alpinus_flanks_aligned	malma_share_aligned	malma_flanks_aligned	mykiss_share_aligned	mykiss_flanks_aligned	reading
+IGF1_intron2_del2666	chr38	18961928	2666	0.00	1.00	0.00	0.88	0.00	0.99	0.00	0.99	outgroups lack the sequence: gained in lean and the reference
+IGF1_intron_del314	chr38	18956919	314	1.00	1.00	1.00	1.00	1.00	1.00	0.99	0.91	outgroups have the sequence: lost in siscowet

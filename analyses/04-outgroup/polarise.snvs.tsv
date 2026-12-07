@@ -1,0 +1,505 @@
+region	chromosome	pos	ref	alt	siscowet_allele	effect	gene	change_ref_to_alt	fontinalis	alpinus	malma	mykiss	outgroups_aligned	ancestral	derived_in
+ptprc peak, chr10	chr10	43807679	C	A	A	intron	ano8b		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43808089	T	C	C	intron	ano8b		-	-	-	-	4		unresolved
+ptprc peak, chr10	chr10	43821567	A	G	G	intron	dda1		G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43821698	G	A	A	synonymous	dda1	N31N	G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43822061	C	G	G	intron	dda1		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43822299	A	C	C	intron	dda1		C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43825250	T	A	A	upstream_5kb	dda1		T	A	T	A	4		unresolved
+ptprc peak, chr10	chr10	43825302	C	T	T	upstream_5kb	dda1		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43825354	T	C	C	upstream_5kb	dda1		C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43825406	T	A	A	upstream_5kb	dda1		T	T	T	T	4	T	siscowet
+ptprc peak, chr10	chr10	43825453	A	C	C	upstream_5kb	dda1		A	A	A	A	4	A	siscowet
+ptprc peak, chr10	chr10	43825625	C	T	T	upstream_5kb	dda1		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43825684	C	T	T	upstream_5kb	dda1		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43825805	T	C	C	upstream_5kb	dda1		T	T	T	T	4	T	siscowet
+ptprc peak, chr10	chr10	43825887	G	A	A	upstream_5kb	dda1		G	G	G	-	4		unresolved
+ptprc peak, chr10	chr10	43825932	C	G	G	upstream_5kb	dda1		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43825960	G	A	A	upstream_5kb	dda1		A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43826061	A	C	C	upstream_5kb	dda1		C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43826418	C	G	G	upstream_5kb	dda1		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43826573	A	G	G	upstream_5kb	dda1		A	A	A	A	4	A	siscowet
+ptprc peak, chr10	chr10	43827116	C	G	G	upstream_5kb	dda1		G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43827309	T	C	C	upstream_5kb	dda1		C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43827481	T	A	A	upstream_5kb	dda1		A	T	A	T	4		unresolved
+ptprc peak, chr10	chr10	43827484	A	T	T	upstream_5kb	dda1		A	A	A	A	4	A	siscowet
+ptprc peak, chr10	chr10	43827488	G	T	T	upstream_5kb	dda1		T	-	T	-	4		unresolved
+ptprc peak, chr10	chr10	43827822	G	A	A	upstream_5kb	dda1		G	A	.	G	3		unresolved
+ptprc peak, chr10	chr10	43827844	T	C	C	upstream_5kb	dda1		-	T	.	T	3		unresolved
+ptprc peak, chr10	chr10	43837321	T	A	A	intron	abhd8b		T	T	T	T	4	T	siscowet
+ptprc peak, chr10	chr10	43837980	T	C	C	intron	abhd8b		C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43838381	C	T	T	intron	abhd8b		T	T	T	T	4	T	lean
+ptprc peak, chr10	chr10	43838893	T	G	G	intron	abhd8b		T	T	T	T	4	T	siscowet
+ptprc peak, chr10	chr10	43843728	G	A	A	downstream_5kb	abhd8b		A	G	A	A	4		unresolved
+ptprc peak, chr10	chr10	43843843	A	G	G	downstream_5kb	abhd8b		G	A	G	G	4		unresolved
+ptprc peak, chr10	chr10	43843844	C	A	A	downstream_5kb	abhd8b		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43843908	T	G	G	downstream_5kb	abhd8b		G	T	G	T	4		unresolved
+ptprc peak, chr10	chr10	43844014	T	G	G	downstream_5kb	abhd8b		G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43844284	A	G	G	downstream_5kb	abhd8b		G	A	G	G	4		unresolved
+ptprc peak, chr10	chr10	43844285	A	C	C	downstream_5kb	abhd8b		C	A	C	C	4		unresolved
+ptprc peak, chr10	chr10	43844296	A	C	C	downstream_5kb	abhd8b		C	A	C	A	4		unresolved
+ptprc peak, chr10	chr10	43844426	A	T	T	downstream_5kb	abhd8b		A	T	A	A	4		unresolved
+ptprc peak, chr10	chr10	43844883	T	G	G	exon_noncoding	ptprc		T	T	T	C	4		unresolved
+ptprc peak, chr10	chr10	43844892	A	T	T	exon_noncoding	ptprc		A	A	A	A	4	A	siscowet
+ptprc peak, chr10	chr10	43844895	A	T	T	exon_noncoding	ptprc		A	A	G	A	4		unresolved
+ptprc peak, chr10	chr10	43844899	A	G	G	exon_noncoding	ptprc		G	A	G	-	4		unresolved
+ptprc peak, chr10	chr10	43844973	A	T	T	exon_noncoding	ptprc		T	-	T	-	4		unresolved
+ptprc peak, chr10	chr10	43845104	A	C	C	exon_noncoding	ptprc		C	A	C	C	4		unresolved
+ptprc peak, chr10	chr10	43845172	G	T	T	exon_noncoding	ptprc		T	G	T	T	4		unresolved
+ptprc peak, chr10	chr10	43845597	C	A	A	missense	ptprc	E1372D	C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43845747	A	G	G	synonymous	ptprc	D1322D	G	A	G	G	4		unresolved
+ptprc peak, chr10	chr10	43845841	T	C	C	intron	ptprc		C	T	C	C	4		unresolved
+ptprc peak, chr10	chr10	43845859	G	A	A	intron	ptprc		G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43845864	T	A	A	intron	ptprc		A	T	A	C	4		unresolved
+ptprc peak, chr10	chr10	43845868	T	G	G	intron	ptprc		T	T	T	G	4		unresolved
+ptprc peak, chr10	chr10	43845886	A	C	C	intron	ptprc		C	A	C	C	4		unresolved
+ptprc peak, chr10	chr10	43845926	G	T	T	intron	ptprc		T	G	T	T	4		unresolved
+ptprc peak, chr10	chr10	43846082	C	A	A	synonymous	ptprc	V1299V	A	C	A	C	4		unresolved
+ptprc peak, chr10	chr10	43846269	A	T	T	intron	ptprc		A	A	T	-	4		unresolved
+ptprc peak, chr10	chr10	43846338	A	T	T	intron	ptprc		A	A	A	T	4		unresolved
+ptprc peak, chr10	chr10	43847683	A	G	G	intron	ptprc		G	A	G	G	4		unresolved
+ptprc peak, chr10	chr10	43847723	G	T	T	intron	ptprc		G	G	G	-	4		unresolved
+ptprc peak, chr10	chr10	43847846	A	G	G	intron	ptprc		G	A	G	-	4		unresolved
+ptprc peak, chr10	chr10	43847903	G	C	C	intron	ptprc		G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43848098	A	G	G	synonymous	ptprc	Y1085Y	G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43848326	G	A	A	intron	ptprc		G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43848442	T	A	A	intron	ptprc		T	T	T	-	4		unresolved
+ptprc peak, chr10	chr10	43848476	C	T	T	intron	ptprc		C	C	C	T	4		unresolved
+ptprc peak, chr10	chr10	43848561	C	T	T	synonymous	ptprc	K1058K	T	C	T	C	4		unresolved
+ptprc peak, chr10	chr10	43848592	C	T	T	intron	ptprc		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43848593	G	C	C	intron	ptprc		G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43848654	C	T	T	intron	ptprc		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43849141	C	G	G	intron	ptprc		C	C	-	C	4		unresolved
+ptprc peak, chr10	chr10	43849347	A	G	G	intron	ptprc		-	G	-	G	4		unresolved
+ptprc peak, chr10	chr10	43849993	G	C	C	intron	ptprc		G	G	G	C	4		unresolved
+ptprc peak, chr10	chr10	43850223	C	T	C	intron	ptprc		C	C	C	-	4		unresolved
+ptprc peak, chr10	chr10	43850373	A	G	G	intron	ptprc		G	A	G	-	4		unresolved
+ptprc peak, chr10	chr10	43850376	C	A	A	intron	ptprc		A	C	A	A	4		unresolved
+ptprc peak, chr10	chr10	43850378	T	G	G	intron	ptprc		G	T	G	G	4		unresolved
+ptprc peak, chr10	chr10	43850436	A	C	C	intron	ptprc		C	A	C	A	4		unresolved
+ptprc peak, chr10	chr10	43850493	A	C	C	intron	ptprc		A	C	A	A	4		unresolved
+ptprc peak, chr10	chr10	43851033	T	C	C	synonymous	ptprc	E858E	C	T	C	C	4		unresolved
+ptprc peak, chr10	chr10	43851182	C	G	G	intron	ptprc		A	G	G	G	4		unresolved
+ptprc peak, chr10	chr10	43851308	C	A	A	intron	ptprc		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43851320	C	G	G	intron	ptprc		G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43851442	A	G	G	synonymous	ptprc	I816I	A	A	G	G	4		unresolved
+ptprc peak, chr10	chr10	43851581	C	A	A	intron	ptprc		C	A	A	C	4		unresolved
+ptprc peak, chr10	chr10	43851749	C	T	C	intron	ptprc		C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43851776	A	C	A	intron	ptprc		C	C	A	C	4		unresolved
+ptprc peak, chr10	chr10	43851778	T	G	T	intron	ptprc		G	T	T	G	4		unresolved
+ptprc peak, chr10	chr10	43851788	C	T	C	intron	ptprc		C	T	C	C	4		unresolved
+ptprc peak, chr10	chr10	43851797	G	A	G	intron	ptprc		G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43851854	A	C	A	intron	ptprc		A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43851856	T	G	T	intron	ptprc		T	T	T	T	4	T	lean
+ptprc peak, chr10	chr10	43851869	G	C	G	intron	ptprc		G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43851870	G	A	G	intron	ptprc		G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43851879	T	G	T	intron	ptprc		T	T	T	T	4	T	lean
+ptprc peak, chr10	chr10	43851924	T	C	T	intron	ptprc		-	T	C	T	4		unresolved
+ptprc peak, chr10	chr10	43851963	T	C	T	intron	ptprc		-	T	C	T	4		unresolved
+ptprc peak, chr10	chr10	43851971	C	A	C	intron	ptprc		-	C	A	A	4		unresolved
+ptprc peak, chr10	chr10	43851973	G	T	G	intron	ptprc		-	G	T	T	4		unresolved
+ptprc peak, chr10	chr10	43852121	T	C	C	missense	ptprc	N770S	T	T	T	T	4	T	siscowet
+ptprc peak, chr10	chr10	43852173	C	T	T	intron	ptprc		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43852194	C	G	G	intron	ptprc		G	C	G	G	4		unresolved
+ptprc peak, chr10	chr10	43852414	T	G	G	synonymous	ptprc	A750A	G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43852538	C	T	T	intron	ptprc		C	C	T	A	4		unresolved
+ptprc peak, chr10	chr10	43852758	C	T	T	missense	ptprc	D714N	C	C	C	T	4		unresolved
+ptprc peak, chr10	chr10	43853127	T	C	C	intron	ptprc		C	T	.	T	3		unresolved
+ptprc peak, chr10	chr10	43853130	T	G	G	intron	ptprc		G	G	.	G	3	G	lean
+ptprc peak, chr10	chr10	43853134	T	A	A	intron	ptprc		A	A	.	A	3	A	lean
+ptprc peak, chr10	chr10	43853169	T	A	A	intron	ptprc		A	A	.	T	3		unresolved
+ptprc peak, chr10	chr10	43853177	T	G	G	intron	ptprc		G	G	.	G	3	G	lean
+ptprc peak, chr10	chr10	43853183	T	G	G	intron	ptprc		G	G	.	G	3	G	lean
+ptprc peak, chr10	chr10	43853537	C	A	A	intron	ptprc		C	C	.	-	3		unresolved
+ptprc peak, chr10	chr10	43853596	C	T	T	intron	ptprc		C	C	.	T	3		unresolved
+ptprc peak, chr10	chr10	43853650	A	G	G	intron	ptprc		A	A	.	A	3	A	siscowet
+ptprc peak, chr10	chr10	43853685	A	G	G	intron	ptprc		A	A	.	A	3	A	siscowet
+ptprc peak, chr10	chr10	43853690	A	C	C	intron	ptprc		C	A	.	C	3		unresolved
+ptprc peak, chr10	chr10	43853798	C	T	C	missense	ptprc	S641N	C	C	.	T	3		unresolved
+ptprc peak, chr10	chr10	43853799	T	G	T	missense	ptprc	S641R	T	T	.	T	3	T	lean
+ptprc peak, chr10	chr10	43858238	T	C	C	missense	ptprc	N263D	C	T	T	C	4		unresolved
+ptprc peak, chr10	chr10	43858242	G	A	A	synonymous	ptprc	T261T	A	G	G	G	4		unresolved
+ptprc peak, chr10	chr10	43858243	G	T	T	missense	ptprc	T261N	T	G	G	G	4		unresolved
+ptprc peak, chr10	chr10	43858258	T	A	A	missense	ptprc	D256V	A	T	T	T	4		unresolved
+ptprc peak, chr10	chr10	43858286	T	C	C	missense	ptprc	K247E	C	T	T	T	4		unresolved
+ptprc peak, chr10	chr10	43858290	C	G	G	synonymous	ptprc	T245T	G	C	C	C	4		unresolved
+ptprc peak, chr10	chr10	43858291	G	C	C	missense	ptprc	T245R	C	G	G	G	4		unresolved
+ptprc peak, chr10	chr10	43858298	T	A	A	missense	ptprc	T243S	A	T	T	T	4		unresolved
+ptprc peak, chr10	chr10	43858307	G	T	T	intron	ptprc		T	G	G	G	4		unresolved
+ptprc peak, chr10	chr10	43858325	A	G	G	intron	ptprc		G	A	A	A	4		unresolved
+ptprc peak, chr10	chr10	43858328	A	C	C	intron	ptprc		C	A	A	A	4		unresolved
+ptprc peak, chr10	chr10	43858331	A	G	G	intron	ptprc		G	A	A	A	4		unresolved
+ptprc peak, chr10	chr10	43858346	T	A	A	intron	ptprc		A	T	T	T	4		unresolved
+ptprc peak, chr10	chr10	43858374	T	C	C	intron	ptprc		C	T	C	C	4		unresolved
+ptprc peak, chr10	chr10	43858377	T	A	A	intron	ptprc		A	T	A	T	4		unresolved
+ptprc peak, chr10	chr10	43858594	A	G	G	intron	ptprc		G	A	G	A	4		unresolved
+ptprc peak, chr10	chr10	43858636	C	A	A	intron	ptprc		C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43858678	G	C	C	missense	ptprc	T224S	G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43858681	G	A	A	missense	ptprc	P223L	A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43858750	A	G	G	missense	ptprc	I200T	G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43858767	A	C	C	missense	ptprc	F194L	C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43859435	G	A	A	intron	ptprc		G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43859438	T	G	G	intron	ptprc		T	T	T	T	4	T	siscowet
+ptprc peak, chr10	chr10	43859491	G	T	T	intron	ptprc		G	T	T	T	4		unresolved
+ptprc peak, chr10	chr10	43859870	G	A	A	intron	ptprc		A	A	A	.	3	A	lean
+ptprc peak, chr10	chr10	43860027	C	A	A	intron	ptprc		A	C	A	.	3		unresolved
+ptprc peak, chr10	chr10	43860029	A	T	T	intron	ptprc		T	T	T	.	3	T	lean
+ptprc peak, chr10	chr10	43860070	T	G	G	missense	ptprc	T27P	G	T	G	.	3		unresolved
+ptprc peak, chr10	chr10	43860080	A	T	T	synonymous	ptprc	V23V	T	A	T	.	3		unresolved
+ptprc peak, chr10	chr10	43860081	A	T	T	missense	ptprc	V23D	T	A	T	.	3		unresolved
+ptprc peak, chr10	chr10	43860101	G	A	A	intron	ptprc		A	A	A	.	3	A	lean
+ptprc peak, chr10	chr10	43860322	A	G	G	intron	ptprc		A	G	G	.	3		unresolved
+ptprc peak, chr10	chr10	43860387	A	G	G	intron	ptprc		A	A	A	.	3	A	siscowet
+ptprc peak, chr10	chr10	43860435	T	A	A	intron	ptprc		A	T	A	.	3		unresolved
+ptprc peak, chr10	chr10	43860790	T	C	C	intron	ptprc		C	T	C	.	3		unresolved
+ptprc peak, chr10	chr10	43860855	A	T	T	intron	ptprc		T	T	T	.	3	T	lean
+ptprc peak, chr10	chr10	43861081	G	T	T	intron	ptprc		T	T	T	.	3	T	lean
+ptprc peak, chr10	chr10	43861083	T	C	C	intron	ptprc		T	T	C	.	3		unresolved
+ptprc peak, chr10	chr10	43861084	A	T	T	intron	ptprc		A	A	T	.	3		unresolved
+ptprc peak, chr10	chr10	43861145	C	T	T	intron	ptprc		T	G	G	.	3		unresolved
+ptprc peak, chr10	chr10	43861185	T	C	C	intron	ptprc		C	T	T	.	3		unresolved
+ptprc peak, chr10	chr10	43861276	G	T	T	intron	ptprc		G	G	G	.	3	G	siscowet
+ptprc peak, chr10	chr10	43861500	T	C	C	intron	ptprc		C	C	C	.	3	C	lean
+ptprc peak, chr10	chr10	43861709	T	C	C	intron	ptprc		C	C	C	.	3	C	lean
+ptprc peak, chr10	chr10	43861738	C	T	T	intron	ptprc		C	C	C	.	3	C	siscowet
+ptprc peak, chr10	chr10	43861768	T	A	A	intron	ptprc		A	T	A	.	3		unresolved
+ptprc peak, chr10	chr10	43861793	G	T	T	intron	ptprc		T	G	T	.	3		unresolved
+ptprc peak, chr10	chr10	43861804	C	T	T	intron	ptprc		T	C	T	.	3		unresolved
+ptprc peak, chr10	chr10	43861806	A	G	G	intron	ptprc		G	A	G	.	3		unresolved
+ptprc peak, chr10	chr10	43861837	T	C	C	intron	ptprc		C	-	C	.	3		unresolved
+ptprc peak, chr10	chr10	43861867	T	A	A	intron	ptprc		A	-	A	.	3		unresolved
+ptprc peak, chr10	chr10	43861892	T	G	T	intron	ptprc		T	-	T	.	3		unresolved
+ptprc peak, chr10	chr10	43864622	A	T	T	intron	ptprc		T	T	T	.	3	T	lean
+ptprc peak, chr10	chr10	43866040	G	T	T	intron	ptprc		G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43867792	T	C	C	intron	ptprc		T	T	T	.	3	T	siscowet
+ptprc peak, chr10	chr10	43868000	T	A	A	intron	ptprc		A	A	A	.	3	A	lean
+ptprc peak, chr10	chr10	43868298	C	G	G	intron	ptprc		G	C	G	.	3		unresolved
+ptprc peak, chr10	chr10	43868306	G	A	A	intron	ptprc		G	G	G	.	3	G	siscowet
+ptprc peak, chr10	chr10	43868322	C	T	T	intron	ptprc		C	C	C	.	3	C	siscowet
+ptprc peak, chr10	chr10	43868354	A	T	T	intron	ptprc		T	A	T	.	3		unresolved
+ptprc peak, chr10	chr10	43868411	T	G	G	intron	ptprc		T	T	T	.	3	T	siscowet
+ptprc peak, chr10	chr10	43868518	A	C	C	intron	ptprc		C	A	C	.	3		unresolved
+ptprc peak, chr10	chr10	43868519	A	C	C	intron	ptprc		C	A	C	.	3		unresolved
+ptprc peak, chr10	chr10	43869344	T	G	G	intron	ptprc		G	G	G	.	3	G	lean
+ptprc peak, chr10	chr10	43869498	G	A	A	intron	ptprc		G	G	G	.	3	G	siscowet
+ptprc peak, chr10	chr10	43869499	G	A	A	intron	ptprc		G	G	G	.	3	G	siscowet
+ptprc peak, chr10	chr10	43869911	A	G	G	exon_noncoding	ptprc		A	A	A	.	3	A	siscowet
+ptprc peak, chr10	chr10	43870274	G	T	T	upstream_5kb	ptprc		G	T	G	.	3		unresolved
+ptprc peak, chr10	chr10	43870287	T	A	A	upstream_5kb	ptprc		T	A	T	.	3		unresolved
+ptprc peak, chr10	chr10	43874407	G	T	T	upstream_5kb	ptprc		G	T	G	.	3		unresolved
+ptprc peak, chr10	chr10	43875527	A	C	C	intergenic			C	C	C	.	3	C	lean
+ptprc peak, chr10	chr10	43875626	T	G	G	intergenic			G	G	G	.	3	G	lean
+ptprc peak, chr10	chr10	43875972	A	T	T	intergenic			T	T	T	.	3	T	lean
+ptprc peak, chr10	chr10	43875984	C	G	G	intergenic			G	G	G	.	3	G	lean
+ptprc peak, chr10	chr10	43876649	A	G	G	intergenic			G	A	G	G	4		unresolved
+ptprc peak, chr10	chr10	43877422	G	A	A	intergenic			G	A	G	G	4		unresolved
+ptprc peak, chr10	chr10	43878326	C	T	T	intergenic			T	C	T	T	4		unresolved
+ptprc peak, chr10	chr10	43878348	C	A	A	intergenic			A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43878371	T	A	A	intergenic			T	T	T	A	4		unresolved
+ptprc peak, chr10	chr10	43878431	C	A	A	intergenic			A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43878453	C	G	G	intergenic			G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43878458	G	T	T	intergenic			G	T	G	G	4		unresolved
+ptprc peak, chr10	chr10	43878563	C	A	A	intergenic			A	C	A	A	4		unresolved
+ptprc peak, chr10	chr10	43878576	T	C	C	intergenic			T	T	T	C	4		unresolved
+ptprc peak, chr10	chr10	43878598	A	T	T	intergenic			A	A	A	A	4	A	siscowet
+ptprc peak, chr10	chr10	43878667	T	A	A	intergenic			A	A	A	T	4		unresolved
+ptprc peak, chr10	chr10	43878729	T	C	C	intergenic			C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43878899	G	T	T	intergenic			T	G	T	T	4		unresolved
+ptprc peak, chr10	chr10	43878929	C	T	T	intergenic			T	C	T	C	4		unresolved
+ptprc peak, chr10	chr10	43878946	C	G	G	intergenic			G	C	G	A	4		unresolved
+ptprc peak, chr10	chr10	43878984	A	C	C	intergenic			C	A	C	A	4		unresolved
+ptprc peak, chr10	chr10	43879080	T	A	A	intergenic			T	T	T	T	4	T	siscowet
+ptprc peak, chr10	chr10	43879081	A	T	T	intergenic			A	A	A	A	4	A	siscowet
+ptprc peak, chr10	chr10	43879172	A	G	A	intergenic			G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43879179	T	C	T	intergenic			C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43879216	C	T	C	intergenic			C	T	C	C	4		unresolved
+ptprc peak, chr10	chr10	43879256	T	C	T	intergenic			C	C	C	C	4	C	siscowet
+ptprc peak, chr10	chr10	43879296	C	G	G	intergenic			-	-	C	-	4		unresolved
+ptprc peak, chr10	chr10	43879299	G	C	C	intergenic			G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43879346	A	G	A	intergenic			A	G	A	A	4		unresolved
+ptprc peak, chr10	chr10	43879538	C	A	A	intergenic			A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43879652	T	A	A	intergenic			A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43879840	G	C	C	intergenic			C	C	C	C	4	C	lean
+ptprc peak, chr10	chr10	43891493	T	A	A	intergenic			A	A	A	.	3	A	lean
+ptprc peak, chr10	chr10	43891582	G	T	T	intergenic			-	T	-	.	3		unresolved
+ptprc peak, chr10	chr10	43891640	C	G	G	intergenic			C	G	C	.	3		unresolved
+ptprc peak, chr10	chr10	43891651	C	A	A	intergenic			C	A	C	.	3		unresolved
+ptprc peak, chr10	chr10	43891659	G	T	T	intergenic			G	G	G	.	3	G	siscowet
+ptprc peak, chr10	chr10	43891684	C	T	T	intergenic			T	T	T	.	3	T	lean
+ptprc peak, chr10	chr10	43891696	T	C	C	intergenic			T	C	T	.	3		unresolved
+ptprc peak, chr10	chr10	43891735	A	C	C	intergenic			C	C	A	.	3		unresolved
+ptprc peak, chr10	chr10	43891787	G	A	A	intergenic			G	G	G	.	3	G	siscowet
+ptprc peak, chr10	chr10	43891794	A	T	T	intergenic			A	A	G	.	3		unresolved
+ptprc peak, chr10	chr10	43891910	C	T	T	intergenic			C	C	C	.	3	C	siscowet
+ptprc peak, chr10	chr10	43892126	T	A	A	intergenic			T	T	T	.	3	T	siscowet
+ptprc peak, chr10	chr10	43892665	C	T	T	intergenic			T	T	T	.	3	T	lean
+ptprc peak, chr10	chr10	43892691	T	A	A	intergenic			T	T	T	.	3	T	siscowet
+ptprc peak, chr10	chr10	43892692	T	G	G	intergenic			G	A	G	.	3		unresolved
+ptprc peak, chr10	chr10	43892778	A	C	C	intergenic			C	C	C	.	3	C	lean
+ptprc peak, chr10	chr10	43892841	T	G	G	intergenic			G	G	G	.	3	G	lean
+ptprc peak, chr10	chr10	43892869	T	C	C	intergenic			T	T	T	.	3	T	siscowet
+ptprc peak, chr10	chr10	43892870	G	A	A	intergenic			G	G	G	G	4	G	siscowet
+ptprc peak, chr10	chr10	43892912	T	A	A	intergenic			A	A	A	A	4	A	lean
+ptprc peak, chr10	chr10	43893042	A	C	C	intergenic			A	A	A	G	4		unresolved
+ptprc peak, chr10	chr10	43893067	T	A	A	intergenic			T	T	T	C	4		unresolved
+ptprc peak, chr10	chr10	43893107	G	T	T	intergenic			G	-	G	G	4		unresolved
+ptprc peak, chr10	chr10	43893154	A	T	T	intergenic			A	-	A	A	4		unresolved
+ptprc peak, chr10	chr10	43893367	A	G	A	intergenic			G	-	G	.	3		unresolved
+ptprc peak, chr10	chr10	43893570	T	A	A	intergenic			T	-	T	T	4		unresolved
+ptprc peak, chr10	chr10	43893664	G	T	T	intergenic			G	-	G	G	4		unresolved
+ptprc peak, chr10	chr10	43893674	T	C	C	intergenic			T	-	T	T	4		unresolved
+ptprc peak, chr10	chr10	43893677	A	C	C	intergenic			A	-	A	A	4		unresolved
+ptprc peak, chr10	chr10	43893682	A	T	T	intergenic			A	-	A	A	4		unresolved
+ptprc peak, chr10	chr10	43893812	G	A	A	intergenic			G	-	G	A	4		unresolved
+ptprc peak, chr10	chr10	43893859	A	C	C	intergenic			C	-	C	C	4		unresolved
+ptprc peak, chr10	chr10	43894239	C	G	G	intergenic			G	G	G	G	4	G	lean
+ptprc peak, chr10	chr10	43895132	A	C	C	intergenic			C	.	C	.	2	C	lean
+ptprc peak, chr10	chr10	43896127	C	T	T	intergenic			C	C	C	.	3	C	siscowet
+ptprc peak, chr10	chr10	43896758	C	A	A	intergenic			A	A	A	.	3	A	lean
+ptprc peak, chr10	chr10	43899791	T	A	A	intergenic			A	A	A	A	4	A	lean
+IGF-I peak, chr38	chr38	18900098	A	G	G	downstream_5kb	LOC120031948		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18900101	C	T	T	downstream_5kb	LOC120031948		T	C	T	T	4		unresolved
+IGF-I peak, chr38	chr38	18900104	A	C	C	downstream_5kb	LOC120031948		C	A	C	C	4		unresolved
+IGF-I peak, chr38	chr38	18900105	G	T	T	downstream_5kb	LOC120031948		T	G	T	T	4		unresolved
+IGF-I peak, chr38	chr38	18900107	T	G	G	downstream_5kb	LOC120031948		G	T	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18900135	A	G	G	downstream_5kb	LOC120031948		G	A	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18900177	G	C	C	downstream_5kb	LOC120031948		C	A	C	C	4		unresolved
+IGF-I peak, chr38	chr38	18900181	A	G	G	downstream_5kb	LOC120031948		G	A	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18900388	G	A	A	downstream_5kb	LOC120031948		A	A	A	A	4	A	lean
+IGF-I peak, chr38	chr38	18900389	G	C	C	downstream_5kb	LOC120031948		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18900391	G	A	A	downstream_5kb	LOC120031948		A	C	C	C	4		unresolved
+IGF-I peak, chr38	chr38	18900392	T	C	C	downstream_5kb	LOC120031948		C	A	A	A	4		unresolved
+IGF-I peak, chr38	chr38	18900513	G	C	C	downstream_5kb	LOC120031948		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18900587	T	C	C	downstream_5kb	LOC120031948		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18900603	A	T	T	downstream_5kb	LOC120031948		A	A	A	T	4		unresolved
+IGF-I peak, chr38	chr38	18900771	G	A	A	downstream_5kb	LOC120031948		A	G	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18900803	T	C	C	downstream_5kb	LOC120031948		C	T	C	T	4		unresolved
+IGF-I peak, chr38	chr38	18900850	G	A	A	downstream_5kb	LOC120031948		A	A	A	A	4	A	lean
+IGF-I peak, chr38	chr38	18900878	T	C	C	downstream_5kb	LOC120031948		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18900910	C	G	G	downstream_5kb	LOC120031948		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18900917	G	A	A	downstream_5kb	LOC120031948		A	G	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18900928	G	C	C	downstream_5kb	LOC120031948		C	G	C	C	4		unresolved
+IGF-I peak, chr38	chr38	18900989	G	A	A	downstream_5kb	LOC120031948		A	G	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18901076	T	G	G	downstream_5kb	LOC120031948		T	-	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18901186	A	G	G	downstream_5kb	LOC120031948		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18901502	A	G	G	downstream_5kb	LOC120031948		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18901657	C	T	T	intron	LOC120032199		T	T	T	C	4		unresolved
+IGF-I peak, chr38	chr38	18901673	G	A	A	intron	LOC120032199		A	G	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18901767	C	T	T	intron	LOC120032199		T	C	T	C	4		unresolved
+IGF-I peak, chr38	chr38	18901804	C	A	A	intron	LOC120032199		A	C	A	A	4		unresolved
+IGF-I peak, chr38	chr38	18901810	T	A	A	intron	LOC120032199		A	A	A	A	4	A	lean
+IGF-I peak, chr38	chr38	18901827	A	G	G	intron	LOC120032199		G	A	G	A	4		unresolved
+IGF-I peak, chr38	chr38	18901851	T	G	G	intron	LOC120032199		G	G	G	-	4		unresolved
+IGF-I peak, chr38	chr38	18901864	G	T	T	intron	LOC120032199		T	T	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18902048	G	C	C	intron	LOC120032199		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18902099	C	A	A	intron	LOC120032199		A	C	A	C	4		unresolved
+IGF-I peak, chr38	chr38	18902187	G	T	T	intron	LOC120032199		T	G	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18902526	C	T	T	intron	LOC120032199		T	T	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18902544	C	A	A	intron	LOC120032199		A	C	A	-	4		unresolved
+IGF-I peak, chr38	chr38	18902566	A	T	T	intron	LOC120032199		T	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18902704	A	C	C	intron	LOC120032199		C	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18902759	A	G	G	intron	LOC120032199		A	-	A	-	4		unresolved
+IGF-I peak, chr38	chr38	18902917	A	C	C	intron	LOC120032199		C	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18903107	A	T	T	intron	LOC120032199		T	-	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18903151	T	C	C	intron	LOC120032199		C	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18903156	G	A	A	intron	LOC120032199		A	-	A	-	4		unresolved
+IGF-I peak, chr38	chr38	18903181	A	G	G	intron	LOC120032199		G	-	G	-	4		unresolved
+IGF-I peak, chr38	chr38	18903291	T	C	C	intron	LOC120032199		C	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18903306	A	T	T	intron	LOC120032199		T	-	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18903323	T	C	C	intron	LOC120032199		C	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18903347	G	T	T	intron	LOC120032199		T	-	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18903349	C	T	T	intron	LOC120032199		T	-	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18903379	T	C	C	intron	LOC120032199		C	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18903382	T	C	C	intron	LOC120032199		C	-	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18915801	C	T	T	exon_noncoding	LOC120032198		C	C	T	C	4		unresolved
+IGF-I peak, chr38	chr38	18915978	A	G	G	intron	LOC120032198		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18915985	G	T	T	intron	LOC120032198		T	G	T	G	4		unresolved
+IGF-I peak, chr38	chr38	18916388	C	A	A	intron	LOC120032198		A	C	A	A	4		unresolved
+IGF-I peak, chr38	chr38	18916423	A	T	T	intron	LOC120032198		T	T	T	A	4		unresolved
+IGF-I peak, chr38	chr38	18916428	A	T	T	intron	LOC120032198		T	T	T	A	4		unresolved
+IGF-I peak, chr38	chr38	18916429	C	A	A	intron	LOC120032198		A	A	A	C	4		unresolved
+IGF-I peak, chr38	chr38	18916431	T	A	A	intron	LOC120032198		T	A	T	A	4		unresolved
+IGF-I peak, chr38	chr38	18916441	C	T	T	intron	LOC120032198		C	C	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18916455	A	C	C	intron	LOC120032198		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18916510	C	T	T	intron	LOC120032198		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18916585	C	T	T	intron	LOC120032198		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18916634	A	G	G	intron	LOC120032198		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18928492	G	T	T	intron	LOC120032198		-	-	-	G	4		unresolved
+IGF-I peak, chr38	chr38	18928818	A	C	C	intron	LOC120032198		-	C	-	C	4		unresolved
+IGF-I peak, chr38	chr38	18928914	C	G	G	intron	LOC120032198		-	C	-	C	4		unresolved
+IGF-I peak, chr38	chr38	18929096	T	A	A	intron	LOC120032198		T	T	T	A	4		unresolved
+IGF-I peak, chr38	chr38	18930048	C	A	A	intron	LOC120032198		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18930098	T	C	C	intron	LOC120032198		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18930161	G	A	A	intron	LOC120032198		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18930194	A	G	G	intron	LOC120032198		G	G	G	-	4		unresolved
+IGF-I peak, chr38	chr38	18930412	G	C	C	intron	LOC120032198		-	G	-	G	4		unresolved
+IGF-I peak, chr38	chr38	18930741	A	T	T	intron	LOC120032198		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18931285	A	G	G	intron	LOC120032198		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18931523	A	T	T	intron	LOC120032198		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18931537	A	G	G	intron	LOC120032198		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18931784	G	T	T	intron	LOC120032198		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18932286	G	T	T	intron	LOC120032198		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18932629	C	A	A	intron	LOC120032198		A	A	A	A	4	A	lean
+IGF-I peak, chr38	chr38	18934306	T	A	A	exon_noncoding	LOC120032198		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18934444	A	G	G	exon_noncoding	LOC120032198		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18934904	C	G	G	exon_noncoding	LOC120032198		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18935966	T	G	G	downstream_5kb	LOC120032198		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18936133	T	G	G	downstream_5kb	LOC120032198		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18936364	A	T	T	downstream_5kb	LOC120032198		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18938615	T	C	C	downstream_5kb	LOC120032198		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18938814	T	C	C	downstream_5kb	LOC120032198		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18938816	A	C	C	downstream_5kb	LOC120032198		A	A	A	T	4		unresolved
+IGF-I peak, chr38	chr38	18938820	A	C	C	downstream_5kb	LOC120032198		-	A	A	C	4		unresolved
+IGF-I peak, chr38	chr38	18938822	T	C	C	downstream_5kb	LOC120032198		-	T	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18938915	C	A	A	downstream_5kb	LOC120032198		C	C	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18938983	T	A	A	downstream_5kb	LOC120032198		A	T	A	-	4		unresolved
+IGF-I peak, chr38	chr38	18939269	A	C	C	downstream_5kb	LOC120032198		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18939417	T	A	A	downstream_5kb	LOC120032198		A	T	A	T	4		unresolved
+IGF-I peak, chr38	chr38	18939429	A	G	G	downstream_5kb	LOC120032198		G	A	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18939436	G	T	T	downstream_5kb	LOC120032198		T	G	T	G	4		unresolved
+IGF-I peak, chr38	chr38	18939493	A	G	G	downstream_5kb	LOC120032198		G	A	G	A	4		unresolved
+IGF-I peak, chr38	chr38	18939707	A	T	T	downstream_5kb	LOC120032198		A	A	A	.	3	A	siscowet
+IGF-I peak, chr38	chr38	18939708	G	A	A	downstream_5kb	LOC120032198		A	G	A	.	3		unresolved
+IGF-I peak, chr38	chr38	18939717	C	A	A	downstream_5kb	LOC120032198		A	C	A	.	3		unresolved
+IGF-I peak, chr38	chr38	18939736	G	A	A	downstream_5kb	LOC120032198		G	G	G	.	3	G	siscowet
+IGF-I peak, chr38	chr38	18939834	T	G	G	downstream_5kb	LOC120032198		G	T	G	.	3		unresolved
+IGF-I peak, chr38	chr38	18939871	A	C	C	downstream_5kb	LOC120032198		C	A	C	.	3		unresolved
+IGF-I peak, chr38	chr38	18939885	T	C	C	downstream_5kb	LOC120032198		T	T	T	.	3	T	siscowet
+IGF-I peak, chr38	chr38	18939985	T	G	G	downstream_5kb	LOC120032198		G	T	G	.	3		unresolved
+IGF-I peak, chr38	chr38	18939990	T	A	A	downstream_5kb	LOC120032198		A	T	A	.	3		unresolved
+IGF-I peak, chr38	chr38	18940025	G	A	A	downstream_5kb	LOC120032198		A	G	A	.	3		unresolved
+IGF-I peak, chr38	chr38	18940109	T	A	A	intergenic			T	-	T	.	3		unresolved
+IGF-I peak, chr38	chr38	18940215	T	A	A	intergenic			A	T	A	.	3		unresolved
+IGF-I peak, chr38	chr38	18940315	C	A	A	intergenic			A	C	A	.	3		unresolved
+IGF-I peak, chr38	chr38	18940413	G	T	T	intergenic			T	G	T	.	3		unresolved
+IGF-I peak, chr38	chr38	18940466	G	C	C	intergenic			C	C	C	.	3	C	lean
+IGF-I peak, chr38	chr38	18940516	G	C	C	intergenic			C	G	C	.	3		unresolved
+IGF-I peak, chr38	chr38	18940557	A	G	G	intergenic			G	G	G	.	3	G	lean
+IGF-I peak, chr38	chr38	18940621	T	A	A	intergenic			A	A	A	.	3	A	lean
+IGF-I peak, chr38	chr38	18940671	T	C	C	intergenic			C	C	C	.	3	C	lean
+IGF-I peak, chr38	chr38	18940735	G	A	A	intergenic			G	G	G	.	3	G	siscowet
+IGF-I peak, chr38	chr38	18940750	C	T	T	intergenic			C	C	C	.	3	C	siscowet
+IGF-I peak, chr38	chr38	18940775	A	G	G	intergenic			G	A	G	.	3		unresolved
+IGF-I peak, chr38	chr38	18940863	G	A	A	intergenic			A	G	A	.	3		unresolved
+IGF-I peak, chr38	chr38	18940906	T	C	C	intergenic			C	T	C	.	3		unresolved
+IGF-I peak, chr38	chr38	18941088	T	C	C	intergenic			C	C	C	.	3	C	lean
+IGF-I peak, chr38	chr38	18941127	G	T	T	intergenic			T	G	T	.	3		unresolved
+IGF-I peak, chr38	chr38	18941153	G	C	C	intergenic			C	G	C	.	3		unresolved
+IGF-I peak, chr38	chr38	18941178	A	G	G	intergenic			G	G	G	.	3	G	lean
+IGF-I peak, chr38	chr38	18941358	A	G	G	intergenic			G	A	G	.	3		unresolved
+IGF-I peak, chr38	chr38	18941360	T	C	C	intergenic			C	T	C	.	3		unresolved
+IGF-I peak, chr38	chr38	18941367	G	A	A	intergenic			G	G	G	.	3	G	siscowet
+IGF-I peak, chr38	chr38	18950094	C	T	T	downstream_5kb	LOC120031740		T	C	T	C	4		unresolved
+IGF-I peak, chr38	chr38	18950098	A	G	G	downstream_5kb	LOC120031740		G	A	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18950111	A	T	T	downstream_5kb	LOC120031740		T	A	T	A	4		unresolved
+IGF-I peak, chr38	chr38	18950197	A	G	G	downstream_5kb	LOC120031740		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18950563	G	T	T	downstream_5kb	LOC120031740		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18950571	C	T	T	downstream_5kb	LOC120031740		T	C	T	C	4		unresolved
+IGF-I peak, chr38	chr38	18950689	G	T	T	downstream_5kb	LOC120031740		T	T	T	G	4		unresolved
+IGF-I peak, chr38	chr38	18951030	G	A	A	downstream_5kb	LOC120031740		A	G	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18951044	A	C	C	downstream_5kb	LOC120031740		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18951134	G	A	A	downstream_5kb	LOC120031740		A	G	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18951149	C	G	G	downstream_5kb	LOC120031740		G	C	G	C	4		unresolved
+IGF-I peak, chr38	chr38	18951180	A	T	T	downstream_5kb	LOC120031740		-	A	-	A	4		unresolved
+IGF-I peak, chr38	chr38	18951198	C	T	T	downstream_5kb	LOC120031740		-	-	-	T	4		unresolved
+IGF-I peak, chr38	chr38	18951199	T	A	A	downstream_5kb	LOC120031740		-	T	-	T	4		unresolved
+IGF-I peak, chr38	chr38	18951270	A	C	C	downstream_5kb	LOC120031740		C	A	C	C	4		unresolved
+IGF-I peak, chr38	chr38	18951392	T	A	A	downstream_5kb	LOC120031740		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18951421	A	G	G	downstream_5kb	LOC120031740		G	A	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18951713	T	A	A	downstream_5kb	LOC120031740		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18951830	G	A	A	downstream_5kb	LOC120031740		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18954538	T	G	G	exon_noncoding	LOC120031740		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18954696	G	T	T	exon_noncoding	LOC120031740		-	T	-	T	4		unresolved
+IGF-I peak, chr38	chr38	18954763	G	A	A	exon_noncoding	LOC120031740		A	A	A	A	4	A	lean
+IGF-I peak, chr38	chr38	18954993	A	C	C	exon_noncoding	LOC120031740		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18955065	C	G	G	exon_noncoding	LOC120031740		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18955414	G	T	T	exon_noncoding	LOC120031740		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18955440	T	A	A	exon_noncoding	LOC120031740		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18955704	A	G	G	intron	LOC120031740		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18956194	C	A	A	intron	LOC120031740		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18956480	T	G	G	intron	LOC120031740		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18956545	C	G	G	intron	LOC120031740		C	C	C	T	4		unresolved
+IGF-I peak, chr38	chr38	18956633	T	C	C	intron	LOC120031740		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18957432	C	T	T	intron	LOC120031740		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18957827	G	T	T	intron	LOC120031740		G	G	G	-	4		unresolved
+IGF-I peak, chr38	chr38	18958350	T	G	G	intron	LOC120031740		G	G	G	-	4		unresolved
+IGF-I peak, chr38	chr38	18958372	C	T	T	intron	LOC120031740		T	T	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18958402	T	C	C	intron	LOC120031740		C	C	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18958699	T	G	G	intron	LOC120031740		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18958970	A	G	G	intron	LOC120031740		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18958987	G	A	A	intron	LOC120031740		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18959722	G	A	A	intron	LOC120031740		G	A	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18960218	G	A	A	intron	LOC120031740		G	A	G	A	4		unresolved
+IGF-I peak, chr38	chr38	18960226	A	G	G	intron	LOC120031740		G	G	G	A	4		unresolved
+IGF-I peak, chr38	chr38	18960774	T	C	C	intron	LOC120031740		-	-	-	T	4		unresolved
+IGF-I peak, chr38	chr38	18960787	G	A	A	intron	LOC120031740		G	-	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18960798	A	G	G	intron	LOC120031740		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18960800	A	G	G	intron	LOC120031740		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18960802	T	G	G	intron	LOC120031740		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18960807	A	T	T	intron	LOC120031740		A	C	A	C	4		unresolved
+IGF-I peak, chr38	chr38	18960809	A	G	G	intron	LOC120031740		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18961017	G	A	A	intron	LOC120031740		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18961057	A	T	T	intron	LOC120031740		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18961152	G	C	C	intron	LOC120031740		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18961336	A	C	C	intron	LOC120031740		C	C	C	A	4		unresolved
+IGF-I peak, chr38	chr38	18961423	G	A	A	intron	LOC120031740		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18961642	C	G	G	intron	LOC120031740		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18967041	A	C	C	intron	LOC120031740		G	G	T	.	3		unresolved
+IGF-I peak, chr38	chr38	18967244	A	G	G	intron	LOC120031740		A	A	A	.	3	A	siscowet
+IGF-I peak, chr38	chr38	18969490	C	A	A	intron	LOC120031740		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18969664	G	A	A	intron	LOC120031740		A	A	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18969975	A	G	G	intron	LOC120031740		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18971320	T	C	C	intron	LOC120031740		C	C	C	T	4		unresolved
+IGF-I peak, chr38	chr38	18971961	A	C	C	intron	LOC120031740		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18971962	C	A	A	intron	LOC120031740		A	A	A	A	4	A	lean
+IGF-I peak, chr38	chr38	18973189	C	T	T	intron	LOC120031740		C	T	C	C	4		unresolved
+IGF-I peak, chr38	chr38	18973190	T	C	C	intron	LOC120031740		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18973529	G	A	A	intron	LOC120031740		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18982213	G	C	C	upstream_5kb	LOC120031740		-	C	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18983342	T	A	A	upstream_5kb	LOC120031740		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18983343	C	G	G	upstream_5kb	LOC120031740		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18983631	G	T	T	upstream_5kb	LOC120031740		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18986882	T	G	G	upstream_5kb	LOC120032217		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18986914	A	G	G	upstream_5kb	LOC120032217		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18987391	A	G	G	upstream_5kb	LOC120032217		A	A	A	A	4	A	siscowet
+IGF-I peak, chr38	chr38	18987577	G	T	T	upstream_5kb	LOC120032217		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18987608	G	T	T	upstream_5kb	LOC120032217		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18987654	C	T	T	upstream_5kb	LOC120032217		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18987814	G	C	C	upstream_5kb	LOC120032217		G	G	G	G	4	G	siscowet
+IGF-I peak, chr38	chr38	18987819	A	C	C	upstream_5kb	LOC120032217		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18987830	C	A	A	upstream_5kb	LOC120032217		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18987893	A	T	T	upstream_5kb	LOC120032217		A	A	A	G	4		unresolved
+IGF-I peak, chr38	chr38	18987905	G	T	T	exon_noncoding	LOC120032217		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18988174	T	C	C	intron	LOC120032217		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18988836	C	T	T	intron	LOC120032217		T	C	T	-	4		unresolved
+IGF-I peak, chr38	chr38	18989060	T	G	G	intron	LOC120032217		G	-	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18989602	A	G	G	intron	LOC120032217		-	G	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18989671	T	A	A	intron	LOC120032217		-	A	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18989800	A	G	G	intron	LOC120032217		-	G	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18990168	G	A	A	intron	LOC120032217		-	A	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18990229	G	A	A	intron	LOC120032217		-	-	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18990407	G	T	T	intron	LOC120032217		-	T	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18990467	A	T	T	intron	LOC120032217		-	T	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18990512	T	G	G	intron	LOC120032217		-	T	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18990540	C	T	T	intron	LOC120032217		-	C	-	-	4		unresolved
+IGF-I peak, chr38	chr38	18990917	C	A	A	intron	LOC120032217		-	A	-	A	4		unresolved
+IGF-I peak, chr38	chr38	18990974	C	T	T	intron	LOC120032217		-	C	-	C	4		unresolved
+IGF-I peak, chr38	chr38	18991462	A	T	T	intron	LOC120032217		-	A	-	A	4		unresolved
+IGF-I peak, chr38	chr38	18991886	T	C	C	intron	LOC120032217		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18991927	C	T	T	intron	LOC120032217		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18991993	T	C	C	intron	LOC120032217		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18992374	T	C	C	intron	LOC120032217		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18992411	T	C	C	intron	LOC120032217		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18992913	G	T	T	exon_noncoding	LOC120032217		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18993975	C	T	T	exon_noncoding	LOC120032217		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18994829	C	T	T	downstream_5kb	LOC120032217		T	T	T	T	4	T	lean
+IGF-I peak, chr38	chr38	18995233	A	G	G	downstream_5kb	LOC120032217		G	G	G	G	4	G	lean
+IGF-I peak, chr38	chr38	18995515	T	G	G	downstream_5kb	LOC120032217		T	T	T	T	4	T	siscowet
+IGF-I peak, chr38	chr38	18996640	G	T	T	intron	LOC120032075		G	T	G	G	4		unresolved
+IGF-I peak, chr38	chr38	18997143	A	C	C	intron	LOC120032075		C	C	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18997375	T	C	C	intron	LOC120032075		C	C	C	-	4		unresolved
+IGF-I peak, chr38	chr38	18997378	G	A	A	intron	LOC120032075		G	G	G	-	4		unresolved
+IGF-I peak, chr38	chr38	18998416	A	C	C	intron	LOC120032075		C	C	C	C	4	C	lean
+IGF-I peak, chr38	chr38	18998615	T	C	C	intron	LOC120032075		C	C	C	A	4		unresolved
+IGF-I peak, chr38	chr38	18999184	C	T	T	intron	LOC120032075		C	C	C	C	4	C	siscowet
+IGF-I peak, chr38	chr38	18999507	G	T	T	intron	LOC120032075		T	-	T	-	4		unresolved

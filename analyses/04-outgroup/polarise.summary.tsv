@@ -1,0 +1,14 @@
+region	class	snvs	derived_in_siscowet	derived_in_lean	unresolved	not_aligned
+ptprc peak, chr10	coding	17	3	4	10	0
+ptprc peak, chr10	other	241	56	55	130	0
+IGF-I peak, chr38	other	246	53	57	136	0
+#
+# outgroup alignments (region, outgroup, sequence used, aligned bases, identity)
+# ptprc peak, chr10	alpinus	NC_092101.1	103734	0.787
+# ptprc peak, chr10	fontinalis	NC_074678.1	107084	0.732
+# ptprc peak, chr10	malma	CM190799.1	102930	0.737
+# ptprc peak, chr10	mykiss	NC_143026.1	70226	0.754
+# IGF-I peak, chr38	alpinus	NC_092122.1	120652	0.851
+# IGF-I peak, chr38	fontinalis	NC_074703.1	115081	0.856
+# IGF-I peak, chr38	malma	CM190824.1	112072	0.837
+# IGF-I peak, chr38	mykiss	NC_143036.1	88908	0.791

@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement, and what differs at the gene is two intronic deletions and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places. Public liver RNA-seq shows no clear expression or isoform difference at either.
+    rearrangement, and what differs at the gene is two intronic indels and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places, none in its phosphatase domains. Neither ecotype's haplotype is the newer one at either gene. Public liver RNA-seq shows no clear expression or isoform difference at either.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -204,8 +204,9 @@ phases:
           tag falls inside either. RAD SNPs 41 to 61 kb away that match the deletions in our
           eight fish are at 1 to 3.5 % in wild lean and 55 to 62 % in wild siscowet, so the
           haplotype is probably not fixed in wild siscowet. The larger deletion removes
-          sequence that short reads cannot place, so it is likely a repeat. Nothing here
-          shows either deletion affects the gene.
+          sequence that short reads cannot place, so it is likely a repeat; outgroup genomes
+          show it is an insertion on the lean haplotype, while the 314 bp one is a true
+          deletion in siscowet. Nothing here shows either affects the gene.
         evidence: analyses/04-igf1-deletions/hifi.genotypes.tsv, wgs.genotypes.tsv; popgen/rad.snps.tsv in the klone phase3 directory; code/04.6-igf1-deletion-genotype.py
       - claim: The scan peaks are differentiated in wild lean and siscowet
         group: wild
@@ -309,6 +310,40 @@ phases:
           the pattern is reversed. Counting only reads of mapping quality 20 or more gives
           the same table. What the changes do to the protein is not known.
         evidence: analyses/04-followup/B_ptprc_mapq.tsv, B_missense_AD_q0.tsv, B_missense_AD_q20.tsv, B_ptprc_vs_genome.paf; code/04.3-followup-raven.sh
+      - claim: The ptprc protein changes fall in its phosphatase domains
+        group: genes
+        verdict: not_supported
+        text: >-
+          The protein is 1,425 residues - an extracellular part, a membrane span at about
+          682 to 700, and two phosphatase domains at 810 to 1010 and 1120 to 1322. None of
+          the 17 changes is in either phosphatase domain. Twelve of the 16 changed residues
+          are at the outer end - two at residues 23 and 27 and ten in the mucin-like region
+          between 194 and 263, the heavily glycosylated stretch that varies most between
+          species; several add or remove a serine, threonine or proline. Residue 641 is
+          extracellular near the membrane, 714 and 770 lie between the membrane and the
+          first phosphatase domain, and 1372 is in the tail. The domains are NCBI's
+          annotation of the lake trout protein; the membrane span is estimated from
+          hydrophobicity. What the changes do is not tested.
+        evidence: analyses/04-outgroup/ptprc_changes_display.tsv; NCBI protein XP_038857696.1; analyses/04-variant-effects/peak_effects.variants.tsv
+      - claim: One ecotype carries the new alleles at IGF-I and ptprc
+        group: genes
+        verdict: not_supported
+        text: >-
+          The two peaks were aligned to brook trout, Arctic charr, Dolly Varden and rainbow
+          trout, and an allele was called ancestral only where every aligned outgroup
+          agreed. Derived alleles are split evenly - 53 in siscowet and 57 in lean at IGF-I,
+          56 and 55 at ptprc outside the protein changes, 3 and 4 among the protein changes
+          - so both haplotypes are old and neither is a recent change on one side. Of the
+          two IGF-I intron differences, the 2,666 bp one is an insertion on the lean
+          haplotype (no outgroup has the sequence) and the 314 bp one is a deletion in
+          siscowet (all four have it). In ptprc, nine consecutive SNVs in 70 bp, covering
+          six protein changes at residues 243 to 263, all show siscowet matching brook trout
+          and lean matching the other three, which points to one block arriving together by
+          gene conversion or old hybridisation. Where outgroups disagree, the commonest case
+          in both peaks is Arctic charr alone carrying the lean allele (53 and 52 sites,
+          against 5 and 11 for the mirror image); that needs a genome-wide baseline before
+          it can be read. Each outgroup is one genome.
+        evidence: analyses/04-outgroup/polarise.snvs.tsv, polarise.deletions.tsv, polarise.summary.tsv; code/04.7-outgroup-polarise.py
       - claim: Fixed differences in the confirmed peaks break a splice site or shift a reading frame
         group: genes
         verdict: partly
@@ -648,6 +683,26 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: The 17 ptprc protein changes, written lean to siscowet, by part of the protein, with which haplotype each outgroup matches.
+      card: The ptprc protein changes fall in its phosphatase domains
+      file: analyses/04-outgroup/ptprc_changes_display.tsv
+      columns:
+        - {key: change, label: Change}
+        - {key: part, label: Part of the protein}
+        - {key: brook_trout, label: Brook trout}
+        - {key: arctic_charr, label: Arctic charr}
+        - {key: dolly_varden, label: Dolly Varden}
+        - {key: rainbow_trout, label: Rainbow trout}
+        - {key: derived_in, label: Derived in}
+    - title: Which ecotype carries the derived allele at near-fixed SNVs, from four outgroup genomes. An allele is called only where all aligned outgroups agree.
+      card: One ecotype carries the new alleles at IGF-I and ptprc
+      file: analyses/04-outgroup/polarity_display.tsv
+      columns:
+        - {key: region, label: Region}
+        - {key: snvs, label: SNVs, num: true}
+        - {key: derived_in_siscowet, label: Derived in siscowet, num: true}
+        - {key: derived_in_lean, label: Derived in lean, num: true}
+        - {key: outgroups_disagree, label: Outgroups disagree, num: true}
     - title: Length in the common-garden crosses at four scan peaks. The SNP test gives the largest within-family t in the peak and the share of random windows as high; the parent test compares offspring by which segment they inherited.
       card: The IGF-I haplotype affects growth in the common-garden crosses
       file: analyses/03-cross-traits/length_display.tsv
