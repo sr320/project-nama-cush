@@ -1,0 +1,18 @@
+## README for dryad files
+
+Data S1: RAD-tag sequences for all 15 loci identified as being putatively associated with lipid content or condition factor.
+
+Data S2: A list of all genes reported on NCBI that were contained within the 95% confidence interval of the identified QTL on chromosome 38.
+
+Data S3: Master datasheet containing metadata and recorded muscle lipid content, length, sex, weight, and predicted parentage for all lake trout in the common garden experiment between 2012 and 2019. 
+
+Data S4: Master datasheet containing cross and barcode information for all individuals included in RAD sequencing.
+
+Data S5: Genotype table for all retained individuals and loci included in genetic analysis. 
+
+Data S6: A VCF file containing genotypes and associated metadata for all retained individuals and loci included in genetic analysis. 
+
+Data S7: Biochemical lipid content data collected from sacrificed who animals from 2012 to 2014.
+
+
+

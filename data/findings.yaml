@@ -5,7 +5,7 @@
 # lean a lean and a siscowet a siscowet. Rewrite it and set as_of whenever a finding below changes;
 # the page marks it as due for revision when any phase's `updated` is later than as_of.
 answer:
-  as_of: "2026-12-06"
+  as_of: "2026-12-07"
   text: >-
     So far, DNA sequence and not liver methylation. Lean and siscowet carry different haplotypes
     on chr38 at 18.9 to 20.1 Mb, around IGF1, and on chr10 at 43.8 Mb, at ptprc - in our eight
@@ -13,7 +13,8 @@ answer:
     regions stand above the whole genome. About a dozen more of our regions, on chr1, chr19 and
     chr18 among others, also differ in the wild fish but are not fixed. A few of our regions
     mark only our hatchery families, as do the methylation differences found so far. What these
-    haplotypes do to growth, fat or depth has not been tested.
+    haplotypes do to growth, fat or depth is not shown - a first test in 638 common-garden F1
+    fish found no clear effect of any region on fat or weight, though that test is weak.
 phases:
   - id: "4"
     title: "Phase 4 (started early): the chr38 IGF1 region"
@@ -61,7 +62,7 @@ phases:
         evidence: analyses/03-chr38-igf1/expression/summary.tsv, de_chr38_region.tsv; code/03.4-expression-salmon.sh, code/03.5-expression-de.R; gannet expression/PRJNA316738/salmon/, deseq2/
   - id: "2"
     title: "Phase 2: variants and methylation, genome-wide"
-    updated: "2026-12-06"
+    updated: "2026-12-07"
     summary: >-
       Structural variants and per-fish DeepVariant genotypes are done on both references, and
       the SNV scan on both references, and a first methylation comparison on SaNama_1.0.
@@ -136,6 +137,41 @@ phases:
           does. No sign that sex drives the 4 v 4 result - the split that beat the ecotype
           split puts two males on one side and one on the other.
         evidence: analyses/02-family/meth_splits_3v5.tsv; code/02.14-family-aware.py
+      - claim: The scan peaks predict fat or weight in the common-garden crosses
+        verdict: not_supported
+        text: >-
+          Euclide et al. 2022 reared lean, siscowet and hybrid F1 families together for nine
+          years and measured fat, length and weight (Dryad doi:10.5061/dryad.fxpnvx0sv). Their
+          742 RAD-seq samples (PRJNA795963) were aligned and genotyped on klone, and each of
+          61,216 SNPs was tested against fat, weight and condition in the 638 F1 fish, within
+          sire x dam family. Nothing stands out - the strongest signal anywhere is t = 4.8,
+          about what chance gives with this many tests. Of the 20 peaks with enough SNPs,
+          three beat 97 % of random windows for fat (chr21 15.1, chr23 28.5 and chr38 at
+          IGF-I), roughly one more than chance. Only four SNPs that separate wild lean from
+          siscowet were also genotyped in the crosses, two at IGF-I and two at chr1 70 Mb. At
+          all four the siscowet allele goes with more fat and more weight, by 0.1 to 0.2 of
+          the standardised fat score, t = 1.4 to 2.6 - the expected direction, not a result.
+          The test is weak. Where the parents carry different alleles every hybrid is
+          heterozygous, so sibs cannot be compared, and that is worst at the most
+          differentiated regions. Markers are sparse, and a SNP-by-SNP test also misses the
+          chr38 fat QTL that Euclide et al. found by tracking parental chromosomes (best SNP
+          in their interval ranks 125th). The test by cross type is too inflated by family
+          to use. A parent-by-parent test is the next step.
+        evidence: analyses/03-cross-traits/cross.peaks.tsv, cross.windows.tsv, diagnostic_snps.tsv; metadata/euclide2022/; code/03.15-cross-call-klone.sbatch, 03.16-cross-trait-test.py
+      - claim: The GBS population set confirms the scan peaks
+        verdict: partly
+        text: >-
+          The public GBS set PRJNA359354 (150 lean, 158 siscowet, Ion Torrent) gave only
+          24,602 SNPs, against 1.15 million from the RAD-seq set, and 5 of 34 peaks have the
+          five SNPs needed for a test. Two of those stand out - chr1 69.5 to 70.1 Mb (Fst
+          0.11 against 0.010 genome-wide, above 99.2 % of random windows) and chr23 28.5 Mb
+          (0.13, above 99.8 %) - one is marginal and two show nothing. The chr38 and chr10
+          peaks have one or two SNPs each, too few to test, but they agree with the other
+          datasets. Three SNPs across the IGF-I region are at 3 to 7 % in lean and 22 to 31 %
+          in siscowet, and the one SNP in the chr10 ptprc peak is at 46 % and 75 %. Only 70
+          SNPs in the genome differ by 0.25 or more, and three of the 70 are these. So GBS
+          agrees where it can see, but is too sparse to count as an independent test.
+        evidence: analyses/03-popgen/gbs.peaks.tsv; code/03.11-popgen-call-klone.sbatch, 03.15-cross-call-klone.sbatch, 03.14-popgen-peak-test.py
       - claim: The scan peaks are differentiated in wild lean and siscowet
         verdict: supported
         text: >-
@@ -433,6 +469,17 @@ phases:
         - {key: siscowet_trio_together, label: Siscowet sibs together}
         - {key: lean_full_sibs_together, label: Lean full sibs together}
         - {key: lean_half_sibs_together, label: Lean half sibs together}
+    - title: The four SNPs that separate wild lean from siscowet and were also genotyped in the crosses. Fat is the change in standardised Fatmeter score per siscowet allele, within family; t above about 4.9 would be needed to stand out across the genome.
+      file: analyses/03-cross-traits/diagnostic_snps.tsv
+      columns:
+        - {key: snp, label: SNP}
+        - {key: region, label: Region}
+        - {key: siscowet_allele_in_wild_lean, label: Siscowet allele in wild lean}
+        - {key: siscowet_allele_in_wild_siscowet, label: In wild siscowet}
+        - {key: f1_fish, label: F1 fish genotyped, num: true}
+        - {key: fat_per_siscowet_allele, label: Fat per siscowet allele}
+        - {key: fat_t, label: Fat t}
+        - {key: weight_t, label: Weight t}
     - title: Our 20 strongest peaks in 165 wild fish (RAD-seq, 80 lean and 85 siscowet). Fst is lean v siscowet; the last number is the percentage of random windows with Fst as high.
       file: analyses/03-popgen/rad_peaks_display.tsv
       columns:

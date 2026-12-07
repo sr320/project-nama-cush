@@ -5,3 +5,4 @@ data/raw/
 work/
 .nextflow*
 results/
+metadata/euclide2022/DataS6_*.vcf.gz
