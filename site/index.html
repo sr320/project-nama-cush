@@ -202,7 +202,7 @@
     <p class="tagline">What makes a lean a lean and a siscowet a siscowet.</p>
     <div class="card answer" id="answer" hidden></div>
     <p>Genomic and epigenomic basis of lake trout (<i>Salvelinus namaycush</i>) ecotypes, from eight PacBio HiFi genomes with native methylation and from public data.</p>
-    <p class="asklink"><a href="ask.html">Ask a question about the project →</a></p>
+    <p class="asklink"><a href="ask.html">Ask a question about the project →</a> · <a href="hypotheses.html">How the key regions might shape the ecotypes (speculation) →</a></p>
     <div class="updated" id="updated">Loading…</div>
     <div class="warn" id="warn" hidden></div>
   </header>
@@ -356,7 +356,7 @@
     const keyHtml = K && (K.items || []).length ? `<h3 class="phase-h" style="margin:0 0 4px;font-size:16px">Key results</h3><p class="lede">${esc(K.intro || "")}</p><div class="key">` +
       K.items.map((it) => `<div class="card keyitem"><h4>${esc(it.name)}</h4><div class="region">${esc(it.region)}</div><dl>` +
         it.rows.map((r) => `<dt><span>${esc(r.q)}</span><span class="verdict ${sclass[r.state] || "open"}"><span class="dot"></span>${esc(slabel[r.state] || r.state)}</span></dt><dd>${esc(r.text)}</dd>`).join("") +
-        `</dl><button type="button" data-card="${cid(it.card)}">Open the detail</button></div>`).join("") + `</div>` : "";
+        `</dl><button type="button" data-card="${cid(it.card)}">Open the detail</button></div>`).join("") + `</div><p class="lede" style="margin-top:8px"><a href="hypotheses.html">A hypothesis map: how these regions might act on fat, growth and depth (speculation, not results) →</a></p>` : "";
     const cardHtml = (f) => `<details class="card finding" id="${cid(f.claim)}"><summary><span class="claim">${esc(f.claim)}</span>` +
       `<span class="verdict ${esc(f.verdict)}"><span class="dot"></span>${esc(vlabel[f.verdict] || f.verdict)}</span></summary>` +
       `<p>${esc(f.text)}</p>` + (f.tables || []).map(tableHtml).join("") + `<div class="ev">Evidence: ${esc(f.evidence)}</div></details>`;

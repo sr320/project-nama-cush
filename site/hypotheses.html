@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecotype Hypothesis Map</title>
+<meta name="claude:search" content="A speculative hypothesis map for lake trout ecotypes: how four genomic regions that separate lean from siscowet lake trout might act on growth, fat, life at depth and parasite defence. A left-to-right flow diagram marks what is observed in the data with solid lines and what is speculation with dashed lines, followed by a test for each link and reasons the tests so far could miss an effect.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a careful lab's hypothesis sheet - clear about what is data and what is guesswork.
+   IDEA: a field biologist's causal sketch pinned beside the lake chart: genotype on the left, fish on the right.
+   PICTURE: a four-column flow - region, observed difference, possible mechanism, ecotype trait - solid where measured, dashed where guessed.
+   COLOUR and TYPE: Lake Superior deep blue ground up top, white sheet below, one coral for the single path with a statistical hint; Barlow Semi Condensed + Barlow.
+   LAYOUT: finding as title on the blue band, the diagram full width, then four region cards, then why the tests may miss it. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1a22);--ink:light-dark(#13232c,#e3edf1);--mute:light-dark(#566a74,#94aab4);
+--lake:light-dark(#0d2f3f,#08202c);--lakeink:#eaf4f8;--card:light-dark(#f3f7f9,#11262f);--line:light-dark(#c9d6dc,#26404c);
+--trait:light-dark(#e3f0f5,#14313d);--coral:light-dark(#d4553a,#ff8a6e);--no:light-dark(#7a8b93,#7f97a2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--lake);color:var(--lakeink)}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);max-width:20em}
+h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:16px}
+h3{font-size:21px}
+header p{max-width:68ch;margin:14px 0 0;color:#c4d8e0}
+.legend{display:flex;flex-wrap:wrap;gap:10px 26px;margin:22px 0 0;padding:0;list-style:none;font-size:14px;color:#d6e6ec}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend svg{flex:none}
+.figband{padding-top:24px;padding-bottom:8px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure{margin:0}
+#map{display:block;width:100%;min-width:900px;height:auto;color:var(--ink)}
+figcaption{font-size:14px;color:var(--mute);max-width:80ch;margin-top:10px}
+.hint{display:none;font-size:13px;color:var(--mute);margin:0 0 6px}
+@media(max-width:940px){.hint{display:block}}
+.bx{fill:var(--card);stroke:currentColor;stroke-width:1.2}
+.ob{fill:var(--bg);stroke:currentColor;stroke-width:1.2}
+.sp{fill:var(--bg);stroke:currentColor;stroke-width:1.2;stroke-dasharray:5 4}
+.tr{fill:var(--trait);stroke:currentColor;stroke-width:1.2}
+.t{font:12px Barlow,sans-serif;fill:currentColor}
+.tb{font:600 14px "Barlow Semi Condensed",sans-serif;fill:currentColor}
+.th{font:600 13px Barlow,sans-serif;fill:var(--mute)}
+.tm{font:12px Barlow,sans-serif;fill:var(--mute)}
+.tn{font:12px Barlow,sans-serif;fill:var(--no)}
+.tc{font:600 12px Barlow,sans-serif;fill:var(--coral)}
+.a{fill:none;stroke:currentColor;stroke-width:1.3}
+.d{stroke-dasharray:5 4}
+.c{stroke:var(--coral);stroke-width:2.4}
+.sv{fill:currentColor;stroke:none}
+.svt{font:700 9px Barlow,sans-serif;fill:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}
+.card{background:var(--card);border-radius:10px;padding:20px 22px}
+.card .loc{color:var(--mute);font-size:14px;margin:2px 0 12px}
+.card dl{margin:0;display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px 14px}
+.card dt{font-weight:600;font-size:14px;color:var(--mute)}
+.card dd{margin:0}
+.card .flag{color:var(--coral);font-weight:600}
+ul.why{margin:0;padding-left:1.2em;max-width:76ch}
+ul.why li{margin-bottom:10px}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer p{max-width:80ch;margin:0 0 6px}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <p style="margin:0 0 18px;font-size:14px"><a href="index.html" style="color:#c4d8e0">← Dashboard</a></p>
+  <h1>If the four regions do shape lean and siscowet, this is how they might</h1>
+  <p>Four regions separate lean from siscowet lake trout in our eight HiFi genomes, in six unrelated public genomes and in wild Lake Superior fish. No test so far ties any of them to fat, growth or depth. This map is speculation built on what does differ: it proposes a route from each region to an ecotype trait, and says what would test it.</p>
+  <ul class="legend">
+   <li><svg width="34" height="10" aria-hidden="true"><line x1="0" y1="5" x2="34" y2="5" stroke="#eaf4f8" stroke-width="1.6"/></svg>Observed in our data</li>
+   <li><svg width="34" height="10" aria-hidden="true"><line x1="0" y1="5" x2="34" y2="5" stroke="#eaf4f8" stroke-width="1.6" stroke-dasharray="5 4"/></svg>Speculation</li>
+   <li><svg width="34" height="10" aria-hidden="true"><line x1="0" y1="5" x2="34" y2="5" stroke="#ff8a6e" stroke-width="2.6" stroke-dasharray="5 4"/></svg>The one link with a statistical hint</li>
+   <li><svg width="18" height="18" aria-hidden="true"><path d="M9 0 18 9 9 18 0 9Z" fill="#eaf4f8"/></svg>Site of one of the nine ecotype insertions or deletions</li>
+   <li><span aria-hidden="true">✕</span>Tested in crosses, no effect</li>
+  </ul>
+ </div>
+</header>
+
+<section class="band figband">
+ <div class="wrap">
+  <p class="hint">The diagram is wide: scroll it sideways.</p>
+  <figure>
+   <div class="scroll">
+    <svg id="map" viewBox="0 0 1160 630" role="img" aria-label="Speculative flow from four genomic regions through observed differences and possible mechanisms to ecotype traits: IGF-I to growth and fat; chr38 19.8 to 20.1 Mb to fat and growth, the one link with a statistical hint; chr23 ift80 and trim59 to life at depth, fat and defence; ptprc to parasite defence. Fat feeds buoyancy and so life at depth.">
+     <defs>
+      <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker>
+      <marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#e0644a"/></marker>
+      <path id="dm" d="M0 -9 9 0 0 9 -9 0Z"/>
+     </defs>
+     <g id="g"></g>
+    </svg>
+   </div>
+   <figcaption>Columns one and two are results (data/findings.yaml, key results). Columns three and four, and every dashed arrow, are hypotheses. The coral arrow is the only link with any support: the parent-by-parent test, on five parents, puts fat in the top 3% of the genome at chr38 19.8 to 20.1 Mb.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Each region, its guess and its test</h2>
+  <div class="grid" id="cards"></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Why the tests so far could miss a real effect</h2>
+  <ul class="why">
+   <li><b>Wrong tissue or age.</b> Methylation and expression were measured in adult liver only. IGF-I timing, cilia in the eye and fat-cell precursors, and immune cells would all act elsewhere or earlier.</li>
+   <li><b>Wrong environment.</b> The crosses grew in a common garden. An effect that needs depth, cold or a sparse deep-water diet would not show among hatchery siblings.</li>
+   <li><b>Too little power.</b> Few siblings and few marker SNPs: chr23 already leans toward shorter fish but does not pass the number of tests, and chr38 19.8 to 20.1 Mb has no cross SNP to mark it at all.</li>
+   <li><b>Many small effects.</b> Siscowet fat and depth are probably many-gene traits; four regions could each add a little that no single test detects.</li>
+   <li><b>Labels that do not fit.</b> The ecotype labels of the 24 RNA-seq livers do not follow the haplotypes, so ecotype contrasts in those data blur any haplotype effect.</li>
+  </ul>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>Drawn 8 December 2026 from the key results in project-nama-cush (data/findings.yaml) and the siscowet-assembly insertion and deletion calls. Gene roles in column three come from what those genes do in other vertebrates, not from lake trout.</p>
+  <p>Ecotype traits in column four are the general lean–siscowet contrast, except parasite exposure, which is itself an assumption.</p>
+ </div>
+</footer>
+
+<script>
+{
+const X={r:20,o:258,s:540,t:900},W={r:198,o:236,s:290,t:240},H=104,HT=90;
+const Y=[118,253,388,523];
+const regions=[
+ {n:"IGF-I",l:["chr38 18.9–19.0 Mb","244 of 245 SNVs hold","in the public genomes"],note:"✕ no fat, weight or length effect",nc:"tn",sv:1},
+ {n:"MTMR5-, ANKRD16-,",n2:"pendrin-like",l:["chr38 19.8–20.1 Mb","Fst 0.17 in wild fish"],note:"parent test: fat in top 3% of genome",nc:"tc",sv:1},
+ {n:"ift80, trim59",l:["chr23 28.5–28.6 Mb","64 of 64 SNVs hold","in the public genomes"],note:"✕ no fat effect; leans shorter, n.s.",nc:"tn",sv:1},
+ {n:"ptprc (CD45)",l:["chr10 43.8–43.9 Mb","Fst 0.45 in wild fish,","the strongest region"],note:"✕ no more than random windows",nc:"tn",sv:0}];
+const obs=[
+ ["Two intronic deletions,","2.7 and 0.3 kb, in siscowet","8 SNVs in the 3′UTR","2 kb less methylated beside","1.8 kb siscowet lacks"],
+ ["V164A in MTMR5-like,","new in siscowet","S295G in ANKRD16-like","655 bp siscowet lacks,","at a methylation window"],
+ ["V243M in ift80 and T387I","in trim59, new in siscowet","6.9 kb insertion in an","ift80 intron; ift80 less","methylated in siscowet"],
+ ["Six protein changes, none","in the phosphatase domains","Both alleles expressed alike;","no methylation difference"]];
+const spec=[
+ ["Intron and UTR changes alter how","much IGF-I is made, when, or which","isoform - in juveniles, or with season","GH–IGF axis sets length vs. storage"],
+ ["MTMR5 steers lipid turnover through","membrane traffic and autophagy","Pendrin moves iodide for thyroid","hormone, so sets metabolic rate"],
+ ["IFT80 builds primary cilia: the","photoreceptor's connecting cilium,","hedgehog signal in bone and fat cells","TRIM59 tunes innate immunity"],
+ ["Extracellular CD45 changes shift","the threshold for T- and B-cell","activation, tuning the response to","a different parasite community"]];
+const traits=[
+ ["Growth","How energy splits between","length and storage"],
+ ["Fat and buoyancy","Siscowet store far more","lipid than lean"],
+ ["Life at depth","Siscowet live deeper, in","colder and dimmer water"],
+ ["Parasites and defence","Deep and shallow prey may","carry different parasites"]];
+const links=[[0,0],[0,1],[1,1,1],[1,0],[2,2],[2,1],[2,3],[3,3]];
+const lines=(x,y,arr,cls,dy=16)=>arr.map((s,i)=>`<text class="${cls}" x="${x}" y="${y+i*dy}">${s}</text>`).join("");
+let o="";
+[["Region that separates the ecotypes",X.r],["What differs (observed)",X.o],["How it might act (speculation)",X.s],["Ecotype difference",X.t]].forEach(([s,x])=>o+=`<text class="th" x="${x}" y="40">${s}</text>`);
+o+=`<line x1="20" y1="52" x2="1140" y2="52" stroke="currentColor" stroke-opacity=".25"/>`;
+regions.forEach((r,i)=>{
+ const y=Y[i]-H/2;
+ o+=`<rect class="bx" x="${X.r}" y="${y}" width="${W.r}" height="${H}" rx="8"/>`;
+ o+=`<text class="tb" x="${X.r+12}" y="${y+22}">${r.n}</text>`;
+ let k=0;if(r.n2){o+=`<text class="tb" x="${X.r+12}" y="${y+39}">${r.n2}</text>`;k=17}
+ o+=lines(X.r+12,y+42+k,r.l,"tm");
+ o+=`<text class="${r.nc}" x="${X.r+2}" y="${y+H+17}">${r.note}</text>`;
+ o+=`<rect class="ob" x="${X.o}" y="${y}" width="${W.o}" height="${H}" rx="8"/>`;
+ o+=lines(X.o+12,y+20,obs[i],"t");
+ if(r.sv)o+=`<use href="#dm" class="sv" x="${X.o+W.o}" y="${y}"/>`;
+ o+=`<rect class="sp" x="${X.s}" y="${y}" width="${W.s}" height="${H}" rx="8"/>`;
+ o+=lines(X.s+12,y+24,spec[i],"t",18);
+ o+=`<line class="a" x1="${X.r+W.r}" y1="${Y[i]}" x2="${X.o-2}" y2="${Y[i]}" marker-end="url(#ah)"/>`;
+ o+=`<line class="a d" x1="${X.o+W.o}" y1="${Y[i]}" x2="${X.s-2}" y2="${Y[i]}" marker-end="url(#ah)"/>`;
+});
+traits.forEach((t,j)=>{
+ const y=Y[j]-HT/2;
+ o+=`<rect class="tr" x="${X.t}" y="${y}" width="${W.t}" height="${HT}" rx="8"/>`;
+ o+=`<text class="tb" x="${X.t+14}" y="${y+26}">${t[0]}</text>`;
+ o+=lines(X.t+14,y+48,t.slice(1),"t");
+});
+const x0=X.s+W.s,x1=X.t-2;
+links.forEach(([i,j,c])=>{
+ const off=(j-i)*12,y0=Y[i]+off,y1=Y[j]-off*.4,m=(x0+x1)/2;
+ o+=`<path class="a d${c?" c":""}" d="M${x0} ${y0} C${m} ${y0} ${m} ${y1} ${x1} ${y1}" marker-end="url(${c?"#ahc":"#ah"})"/>`;
+});
+o+=`<line class="a d" x1="${X.t+W.t/2}" y1="${Y[1]+HT/2}" x2="${X.t+W.t/2}" y2="${Y[2]-HT/2-2}" marker-end="url(#ah)"/>`;
+o+=`<text class="tm" x="${X.t+W.t/2+8}" y="${(Y[1]+Y[2])/2+4}">buoyancy</text>`;
+o+=`<text class="tm" x="20" y="618">Diamond: site of one of the nine ecotype insertions or deletions (0.3–6.9 kb); none touches a coding exon.</text>`;
+document.getElementById("g").innerHTML=o;
+
+const cards=[
+ {n:"IGF-I",loc:"chr38 18.9–19.0 Mb",have:"Two intronic deletions in every siscowet, 3′UTR SNVs, a less methylated 2 kb stretch beside sequence siscowet lack. No protein change. Too few liver RNA reads to test expression. No effect on fat, weight or length among siblings.",guess:"A cis-regulatory change that alters IGF-I amount, timing or isoform, shifting how energy goes to length versus storage. It may show only in juveniles, in winter, or on a sparse diet.",test:"Plasma IGF-I and IGF-I isoforms in muscle and liver of juveniles by genotype; a reporter assay of the 2.7 kb intron 2 segment; methylation of that stretch in other tissues."},
+ {n:"MTMR5-, ANKRD16-, pendrin-like",loc:"chr38 19.8–20.1 Mb",flag:"The best lead: parent test puts fat in the top 3% of the genome (five parents).",have:"V164A in MTMR5-like and S295G in ANKRD16-like, both holding in the public genomes; three methylation windows differ, the largest at a 655 bp sequence siscowet lack. No cross SNP marks the haplotype.",guess:"MTMR5 (SBF1) steers lipid turnover through membrane traffic and autophagy; pendrin-like transport of iodide could set thyroid hormone output and so metabolic rate. Either would favour storing fat.",test:"Find a SNP that marks the haplotype in the crosses and retest fat; muscle and liver lipid, T3 and T4 by genotype in wild fish; model V164A on the MTMR5 structure."},
+ {n:"ift80, trim59",loc:"chr23 28.5–28.6 Mb",have:"V243M in ift80 and T387I in trim59, both new in siscowet; a 6.9 kb insertion in an ift80 intron; two ift80 windows less methylated in siscowet. Almost no RNA reads to test. Leans toward shorter fish, not significant.",guess:"IFT80 builds primary cilia: photoreceptors in dim deep water, hedgehog signalling in bone (body shape) and in fat-cell precursors. TRIM59 tunes innate immune signalling.",test:"ift80 expression in retina and eye size by genotype; genotype the 6.9 kb insertion in wild fish against capture depth; adipocyte differentiation in cells from each haplotype."},
+ {n:"ptprc (CD45)",loc:"chr10 43.8–43.9 Mb",have:"The strongest region in wild fish (Fst 0.45). Six protein changes hold, none in the phosphatase domains; eleven more mark only our hatchery leans. Alleles expressed alike; no methylation difference. No fat or growth effect beyond random windows.",guess:"Not a fat gene. Changes outside the catalytic domains could alter CD45 isoforms or dimerisation and so the T- and B-cell activation threshold, fitted to the parasites of deep or shallow prey.",test:"Parasite load by genotype in wild Lake Superior fish; map the six changes to the alternatively spliced exons and glycosylation sites; lymphocyte activation assays by genotype."}];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("cards").innerHTML=cards.map(c=>`<article class="card"><h3>${esc(c.n)}</h3><p class="loc">${esc(c.loc)}</p><dl>${c.flag?`<dt>Hint</dt><dd class="flag">${esc(c.flag)}</dd>`:""}<dt>What we have</dt><dd>${esc(c.have)}</dd><dt>The guess</dt><dd>${esc(c.guess)}</dd><dt>What would test it</dt><dd>${esc(c.test)}</dd></dl></article>`).join("");
+}
+</script>
+</body>
+</html>
