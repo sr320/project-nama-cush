@@ -1,0 +1,7 @@
+set	snvs	covered	holds	all_siscowet_allele	all_lean_allele	reversed	mixed	share_holding
+all near-fixed SNVs	10670	8283	2432	940	456	72	4383	0.29
+IGF-I, chr38 18.9-19.0 Mb	298	288	286	0	0	0	2	0.99
+chr38 19.8-20.1 Mb	308	301	279	14	0	0	8	0.93
+ptprc, chr10 43.8-43.9 Mb	199	185	172	13	0	0	0	0.93
+chr23 28.5-28.6 Mb	60	50	50	0	0	0	0	1.00
+outside the four regions	9805	7459	1645	913	456	72	4373	0.22

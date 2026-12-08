@@ -16,7 +16,7 @@ answer:
     haplotypes do to growth, fat or depth is not shown - two tests in 638 common-garden F1
     fish found no effect of any region on fat, weight or length, and argue against a large effect of
     the IGF1 region on fat. At IGF1 the differences leave the protein unchanged and there is no
-    rearrangement, and what differs at the gene is intronic insertions and deletions and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. A third region, chr23 at 28.5 Mb, also holds in the public and wild fish and carries two protein changes new in siscowet, in ift80 and trim59. Across all our near-fixed differences about 28% hold in the public genomes. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Liver methylation differs at few windows in these regions; where it could be tested inside one fish it mostly follows the haplotype, but not at any of the top regions. Public liver RNA-seq shows no expression difference by haplotype where it can be tested (ptprc, and a gene at chr1 69.5 Mb); IGF1 has too few reads over its differences to test, and the ecotype labels of those RNA-seq fish do not follow the haplotypes. The top regions are found again with the siscowet assembly as reference, which also shows what the lean reference could not - nine insertions or deletions of 0.3 to 6.9 kb at IGF1, chr38 19.97 Mb and ift80 that separate the ecotypes in our fish and the public genomes, two of them repeat insertions only siscowet carry. None touches a coding exon, and two of the methylation differences sit beside them.
+    rearrangement, and what differs at the gene is intronic insertions and deletions and SNVs in its 3'UTR, with more in the promoters and UTRs of its neighbours; at ptprc they change the protein at 17 places in our fish, none in its phosphatase domains, but only six of the 17 separate lean from siscowet in the public genomes. Beside IGF1, at chr38 19.8 to 20.1 Mb, two protein changes do hold in the public genomes. Neither ecotype's haplotype is the newer one at either gene. A third region, chr23 at 28.5 Mb, also holds in the public and wild fish and carries two protein changes new in siscowet, in ift80 and trim59. Across all our near-fixed differences about 28% hold in the public genomes. Scored on six lines of evidence, the ptprc region has five, chr38 19.8 to 20.1 Mb four and the IGF1 peak itself two. Liver methylation differs at few windows in these regions; where it could be tested inside one fish it mostly follows the haplotype, but not at any of the top regions. Public liver RNA-seq shows no expression difference by haplotype where it can be tested (ptprc, and a gene at chr1 69.5 Mb); IGF1 has too few reads over its differences to test, and the ecotype labels of those RNA-seq fish do not follow the haplotypes. The top regions are found again with the siscowet assembly as reference, in our fish and in the public genomes aligned to it, which also shows what the lean reference could not - nine insertions or deletions of 0.3 to 6.9 kb at IGF1, chr38 19.97 Mb and ift80 that separate the ecotypes in our fish and the public genomes, two of them repeat insertions only siscowet carry. None touches a coding exon, and two of the methylation differences sit beside them.
 # key_results: the strip at the top of Results - the few regions that hold up, each with the same
 # four questions. state: yes | no | partly | unknown. card: the claim of the card that opens when
 # the region is clicked (word for word). Revise with the answer above.
@@ -259,9 +259,16 @@ phases:
           assembly has near-fixed SNVs on each (380, 351, 219 and 77 over the regions with
           100 kb either side). So the signal does not come from the choice of reference.
           The ptprc region has no difference of 300 bp or more between the two assemblies.
-          Not yet done on this reference - the SNV check in the six public genomes, which
-          needs those genomes aligned to it.
-        evidence: analyses/04-siscowet-ref/regions_on_siscowet.contigs.tsv, regions_on_siscowet.indels.tsv; code/04.19-siscowet-ref-regions.py
+          The six public genomes were then aligned to the siscowet assembly and its 10,670
+          near-fixed SNVs classed as before. 29% of the covered SNVs hold, against 28% on
+          SaNama_1.0, and the four regions hold almost entirely - IGF-I 286 of 288, chr38
+          19.8 Mb 279 of 301, ptprc 172 of 185 and chr23 28.5 Mb 50 of 50. Outside them 22%
+          hold. The reference leaves one mark - sites where all six public fish carry the
+          reference's own allele are about twice as common as the opposite on each
+          assembly (11% against 5.5% here, 10% against 6% on SaNama_1.0) - and it does not
+          touch the sites that hold. Fewer sites are covered here, 78% against 91%, likely
+          because the unpurged assembly keeps duplicate copies.
+        evidence: analyses/04-siscowet-ref/regions_on_siscowet.contigs.tsv, regions_on_siscowet.indels.tsv, regions_on_siscowet.cores.tsv, public_classes.siscowet_prepurge.summary.tsv, public_classes.siscowet_prepurge.sites.tsv.gz; code/04.19-siscowet-ref-regions.py, 04.20-wgs-siscowet-ref-tillicum.sbatch, 04.23-public-classes-siscowet-ref.py
       - claim: Insertions and deletions of 300 bp or more at the top regions separate the ecotypes
         group: where
         verdict: supported
@@ -980,6 +987,19 @@ phases:
           only in bc2069, bc2070 and bc2071).
         evidence: analyses/02-deepvariant/stats.siscowet_prepurge.tsv; gannet variants/deepvariant/siscowet_prepurge/
     tables:
+    - title: Near-fixed SNVs of the siscowet-reference scan, by what the six public genomes carry when aligned to the siscowet assembly. Classes as in the SaNama_1.0 table.
+      card: The top regions are found again when the siscowet assembly is the reference
+      file: analyses/04-siscowet-ref/public_classes.siscowet_prepurge.summary.tsv
+      columns:
+        - {key: set, label: SNVs}
+        - {key: snvs, label: All, num: true}
+        - {key: covered, label: Covered, num: true}
+        - {key: holds, label: Hold, num: true}
+        - {key: all_siscowet_allele, label: All siscowet allele, num: true}
+        - {key: all_lean_allele, label: All lean allele, num: true}
+        - {key: reversed, label: Reversed, num: true}
+        - {key: mixed, label: Mixed, num: true}
+        - {key: share_holding, label: Share holding, num: true}
     - title: Insertions and deletions of 300 bp or more that separate lean from siscowet at the top regions. Read counts are with the sequence / without it, one pair per fish. Positions are on SaNama_1.0.
       card: Insertions and deletions of 300 bp or more at the top regions separate the ecotypes
       file: analyses/04-siscowet-ref/structural_differences_display.tsv
